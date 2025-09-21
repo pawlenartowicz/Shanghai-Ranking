@@ -1,0 +1,1001 @@
+name,region,region_code,year,Alumni,Award,HiCi,N&S,PUB,PCP,continent,total_score,rank
+Harvard University,United States,us,2023,100.0,92.6,100.0,100.0,100.0,86.7,North America,97.19,1
+Stanford University,United States,us,2023,45.6,88.1,73.6,82.8,67.5,58.0,North America,72.76,2
+Massachusetts Institute of Technology (MIT),United States,us,2023,72.5,81.1,54.7,71.8,55.0,73.8,North America,67.15,3
+University of Cambridge,United Kingdom,gb,2023,78.9,90.8,45.1,61.0,63.6,60.4,Europe,66.03,4
+University of California - Berkeley,United States,us,2023,65.8,76.5,52.6,64.3,53.1,57.3,North America,61.61,5
+Princeton University,United States,us,2023,61.7,100.0,32.9,50.4,39.4,76.7,North America,58.38,6
+University of Oxford,United Kingdom,gb,2023,49.9,59.7,51.4,57.6,71.4,48.5,Europe,57.86,7
+Columbia University,United States,us,2023,58.5,60.9,47.0,52.3,63.1,32.1,North America,53.72,8
+California Institute of Technology,United States,us,2023,56.1,63.4,28.7,57.3,37.6,100.0,North America,53.01,9
+University of Chicago,United States,us,2023,56.6,84.5,35.4,42.5,48.6,44.6,North America,52.32,10
+Yale University,United States,us,2023,50.7,49.6,46.1,53.9,59.2,38.8,North America,50.71,11
+Cornell University,United States,us,2023,40.9,44.2,44.1,55.0,59.0,45.4,North America,49.09,12
+University of California - Los Angeles,United States,us,2023,30.1,45.0,44.1,51.7,62.7,29.6,North America,46.67,13
+University of Pennsylvania,United States,us,2023,32.3,30.6,52.2,44.7,67.0,42.2,North America,46.35,14
+Paris-Saclay University,France,fr,2023,34.1,70.9,32.9,31.4,60.2,32.4,Europe,45.73,15
+Johns Hopkins University,United States,us,2023,37.0,34.6,49.7,39.7,70.1,29.9,North America,45.51,16
+University College London,United Kingdom,gb,2023,27.2,31.5,46.5,41.1,74.0,33.3,Europe,44.67,17
+University of Washington,United States,us,2023,22.8,34.9,43.6,52.3,65.6,25.8,North America,44.14,18
+University of California - San Diego,United States,us,2023,18.1,32.4,53.9,49.3,56.6,32.6,North America,43.51,19
+ETH Zurich,Switzerland,ch,2023,26.7,42.2,30.2,54.0,50.1,49.2,Europe,42.89,20
+University of California - San Francisco,United States,us,2023,0.0,41.9,45.1,54.9,56.4,31.2,North America,42.78,21
+Tsinghua University,China,cn,2023,9.1,0.0,55.4,44.1,77.6,28.5,Asia,39.18,22
+Imperial College London,United Kingdom,gb,2023,12.8,31.3,38.4,38.3,60.0,39.4,Europe,38.82,23
+University of Toronto,Canada,ca,2023,16.6,13.0,40.0,37.1,77.7,33.4,North America,38.56,24
+Washington University in St. Louis,United States,us,2023,20.9,27.4,46.1,37.9,49.0,37.1,North America,37.88,25
+University of Michigan-Ann Arbor,United States,us,2023,37.4,9.8,36.0,38.5,69.1,23.3,North America,36.75,26
+The University of Tokyo,Japan,jp,2023,36.6,23.5,19.7,46.1,63.5,23.6,Asia,36.58,27
+New York University,United States,us,2023,26.7,35.1,32.2,37.7,52.5,21.3,North America,36.3,28
+Peking University,China,cn,2023,10.5,0.0,36.0,41.1,81.3,29.6,Asia,35.69,29
+Northwestern University,United States,us,2023,12.8,25.8,37.2,37.0,53.6,28.2,North America,34.82,30
+University of North Carolina at Chapel Hill,United States,us,2023,7.4,21.9,41.6,34.1,55.3,33.6,North America,34.68,31
+University of Copenhagen,Denmark,dk,2023,18.9,20.6,28.7,35.9,59.3,34.0,Europe,34.19,32
+Zhejiang University,China,cn,2023,0.0,0.0,34.8,33.8,89.4,24.3,Asia,34.03,33
+Duke University,United States,us,2023,19.6,17.8,36.0,38.0,55.4,22.1,North America,33.61,34
+The University of Melbourne,Australia,au,2023,14.8,11.3,40.6,24.4,67.9,32.0,Oceania,33.52,36
+University of Wisconsin - Madison,United States,us,2023,28.2,31.3,26.3,30.0,54.9,22.1,North America,33.53,35
+Karolinska Institute,Sweden,se,2023,22.8,23.8,26.3,24.6,52.5,53.5,Europe,33.07,37
+The University of Edinburgh,United Kingdom,gb,2023,25.6,22.6,36.0,29.1,50.8,26.7,Europe,32.93,38
+Kyoto University,Japan,jp,2023,33.9,38.8,18.6,26.0,50.7,21.5,Asia,32.36,39
+Rockefeller University,United States,us,2023,15.7,57.6,23.7,41.9,14.0,33.2,North America,32.33,40
+PSL University,France,fr,2023,50.7,45.1,9.3,20.9,48.0,23.9,Europe,32.12,41
+The University of Manchester,United Kingdom,gb,2023,14.8,29.1,28.7,28.9,52.3,28.3,Europe,32.11,42
+The University of Texas at Austin,United States,us,2023,23.4,21.6,34.8,27.1,50.4,27.7,North America,31.89,43
+University of British Columbia,Canada,ca,2023,13.8,17.2,32.9,28.9,61.0,23.8,North America,31.76,45
+University of Minnesota - Twin Cities,United States,us,2023,26.2,15.0,36.6,26.4,56.6,22.3,North America,31.77,44
+Shanghai Jiao Tong University,China,cn,2023,0.0,0.0,30.2,27.1,87.8,26.4,Asia,31.66,47
+Sorbonne University,France,fr,2023,36.4,23.3,18.6,29.2,56.2,26.1,Europe,31.71,46
+The University of Texas Southwestern Medical Center at Dallas,United States,us,2023,17.4,31.4,31.6,36.6,35.8,26.6,North America,31.48,48
+University of Geneva,Switzerland,ch,2023,37.7,37.3,13.2,26.5,40.0,37.9,Europe,30.96,49
+University of Maryland - College Park,United States,us,2023,17.4,18.4,31.6,34.3,45.4,31.3,North America,30.81,50
+The University of Queensland,Australia,au,2023,11.7,0.0,44.6,24.9,59.9,36.1,Oceania,30.66,51
+University of Illinois at Urbana-Champaign,United States,us,2023,25.6,33.0,17.4,29.6,47.2,25.2,North America,30.52,52
+Utrecht University,Netherlands,nl,2023,20.9,17.2,34.8,22.6,53.7,27.6,Europe,30.51,53
+Swiss Federal Institute of Technology Lausanne,Switzerland,ch,2023,0.0,29.1,25.5,36.4,36.2,49.7,Europe,30.41,54
+Heidelberg University,Germany,de,2023,18.1,21.1,24.6,33.2,49.0,29.6,Europe,30.35,55
+Fudan University,China,cn,2023,0.0,0.0,34.2,31.0,73.1,26.1,Asia,30.27,56
+University of Colorado at Boulder,United States,us,2023,11.7,31.4,24.6,32.1,40.9,31.7,North America,30.14,57
+University of Southern California,United States,us,2023,0.0,29.1,32.9,25.3,50.0,25.1,North America,29.97,58
+King's College London,United Kingdom,gb,2023,23.4,16.8,34.8,18.8,53.0,27.9,Europe,29.81,61
+Technical University of Munich,Germany,de,2023,34.3,17.2,21.8,27.9,50.2,29.4,Europe,29.79,62
+University of Munich,Germany,de,2023,25.1,15.0,24.6,31.5,51.0,29.6,Europe,29.89,59
+University of Zurich,Switzerland,ch,2023,0.0,20.6,26.3,32.9,51.1,36.6,Europe,29.84,60
+University of California - Santa Barbara,United States,us,2023,13.8,36.0,20.8,34.4,30.9,35.4,North America,29.34,63
+University of Science and Technology of China,China,cn,2023,0.0,0.0,33.5,32.1,66.2,29.1,Asia,29.27,64
+University of California - Irvine,United States,us,2023,14.8,26.9,28.7,25.9,43.1,25.4,North America,28.94,65
+Vanderbilt University,United States,us,2023,13.8,26.1,27.9,18.6,46.8,33.1,North America,28.57,66
+University of Bonn,Germany,de,2023,30.5,33.0,21.8,20.9,38.1,26.9,Europe,28.5,67
+Weizmann Institute of Science,Israel,il,2023,16.6,15.0,34.2,39.2,22.7,45.3,Asia,28.41,68
+Université Paris Cité,France,fr,2023,14.0,10.1,30.2,27.1,55.4,23.5,Europe,28.31,69
+McGill University,Canada,ca,2023,30.1,0.0,28.7,29.1,54.4,26.7,North America,28.12,70
+National University of Singapore,Singapore,sg,2023,0.0,0.0,39.5,23.4,60.8,32.8,Asia,28.02,71
+The University of New South Wales,Australia,au,2023,0.0,0.0,37.8,24.7,60.6,32.1,Oceania,27.83,72
+Sun Yat-sen University,China,cn,2023,0.0,0.0,29.4,17.6,78.3,24.1,Asia,27.47,74
+University of Oslo,Norway,no,2023,25.1,29.1,17.4,15.9,48.8,28.1,Europe,27.56,73
+University of Sydney,Australia,au,2023,12.8,0.0,32.9,19.1,64.1,29.6,Oceania,27.46,75
+University of Groningen,Netherlands,nl,2023,12.8,22.6,22.8,19.7,51.1,27.6,Europe,27.28,76
+Monash University,Australia,au,2023,0.0,0.0,30.2,26.4,63.6,32.1,Oceania,27.25,77
+Aarhus University,Denmark,dk,2023,10.5,20.3,22.8,22.1,50.3,27.3,Europe,26.88,78
+Technion-Israel Institute of Technology,Israel,il,2023,22.2,34.9,13.2,22.8,31.4,39.4,Asia,26.62,79
+The University of Texas M. D. Anderson Cancer Center,United States,us,2023,0.0,13.8,36.6,20.0,34.0,53.1,North America,26.19,80
+University of Basel,Switzerland,ch,2023,21.6,14.1,17.4,31.1,37.1,39.2,Europe,26.02,81
+Uppsala University,Sweden,se,2023,20.3,20.6,17.4,21.7,46.1,26.5,Europe,25.84,82
+University of Pittsburgh,United States,us,2023,16.6,0.0,32.2,25.0,53.9,18.4,North America,25.72,83
+Ghent University,Belgium,be,2023,0.0,9.2,32.9,18.6,51.4,32.7,Europe,25.69,84
+The Australian National University,Australia,au,2023,12.8,17.4,22.8,25.1,41.1,30.8,Oceania,25.64,85
+KU Leuven,Belgium,be,2023,0.0,0.0,30.2,26.6,55.1,31.1,Europe,25.49,87
+The Hebrew University of Jerusalem,Israel,il,2023,30.1,26.1,11.4,20.7,39.6,29.4,Asia,25.51,86
+Erasmus University Rotterdam,Netherlands,nl,2023,13.8,13.0,27.9,14.9,48.0,32.3,Europe,25.37,89
+The University of Hong Kong,China-Hong Kong,hk,2023,0.0,0.0,41.1,21.6,51.0,26.7,Asia,25.41,88
+University of Bristol,United Kingdom,gb,2023,5.2,13.0,27.1,28.2,42.1,27.1,Europe,25.31,90
+Huazhong University of Science and Technology,China,cn,2023,0.0,0.0,24.6,17.9,72.8,21.6,Asia,25.22,92
+University of Alberta,Canada,ca,2023,10.5,16.0,23.7,16.3,52.0,26.4,North America,25.29,91
+Nanyang Technological University,Singapore,sg,2023,0.0,0.0,42.1,20.5,48.5,29.1,Asia,25.13,93
+Seoul National University,South Korea,kr,2023,15.7,0.0,19.7,22.8,62.6,24.6,Asia,25.05,94
+Central South University,China,cn,2023,0.0,0.0,27.1,10.1,74.1,23.0,Asia,24.56,95
+Nanjing University,China,cn,2023,0.0,0.0,25.5,24.3,60.5,24.9,Asia,24.55,96
+Purdue University - West Lafayette,United States,us,2023,11.7,20.9,17.4,21.7,45.5,22.7,North America,24.54,97
+Brown University,United States,us,2023,24.0,18.2,13.2,20.9,41.2,33.1,North America,24.41,99
+McMaster University,Canada,ca,2023,18.1,17.2,27.1,11.3,41.9,30.3,North America,24.34,100
+Stockholm University,Sweden,se,2023,20.9,22.6,16.1,22.3,38.0,25.6,Europe,24.45,98
+Arizona State University,United States,us,2023,0.0,18.4,20.8,16.9,39.4,17.7,North America,20.87,150
+Beijing Institute of Technology,China,cn,2023,0.0,0.0,34.2,12.0,53.3,21.2,Asia,22.02,129
+Boston University,United States,us,2023,10.5,10.6,21.8,20.3,46.9,21.1,North America,23.08,115
+Carnegie Mellon University,United States,us,2023,29.1,27.6,11.4,20.4,29.0,27.3,North America,23.32,111
+City University of Hong Kong,China-Hong Kong,hk,2023,0.0,0.0,35.4,16.7,45.4,29.2,Asia,22.42,125
+Emory University,United States,us,2023,0.0,0.0,26.3,22.5,48.9,28.9,North America,22.43,124
+Harbin Institute of Technology,China,cn,2023,0.0,0.0,27.1,12.8,65.8,22.7,Asia,23.41,110
+Jilin University,China,cn,2023,0.0,0.0,22.8,13.5,60.5,15.9,Asia,20.95,149
+King Saud University,Saudi Arabia,sa,2023,0.0,0.0,41.1,5.6,57.6,21.5,Asia,23.01,116
+Leiden University,Netherlands,nl,2023,14.8,0.0,30.9,20.1,47.6,26.5,Europe,23.85,105
+Mayo Clinic College of Medicine and Science,United States,us,2023,0.0,0.0,37.8,17.7,44.8,26.3,North America,22.69,119
+Moscow State University,Russia,ru,2023,38.1,29.1,0.0,11.9,46.0,26.7,Europe,23.88,104
+Icahn School of Medicine at Mount Sinai,United States,us,2023,0.0,0.0,36.6,27.3,39.0,17.8,North America,22.36,126
+Nagoya University,Japan,jp,2023,27.2,23.5,6.6,20.2,39.7,18.7,Asia,22.59,121
+Norwegian University of Science and Technology - NTNU,Norway,no,2023,11.7,19.5,14.7,15.5,42.1,19.7,Europe,21.5,140
+Radboud University Nijmegen,Netherlands,nl,2023,15.7,0.0,24.6,19.6,45.7,28.9,Europe,22.44,123
+Rice University,United States,us,2023,14.8,19.9,22.8,23.4,26.8,34.3,North America,23.49,109
+Rutgers - The State University of New Jersey - New Brunswick,United States,us,2023,7.4,16.0,20.8,18.6,41.4,15.5,North America,21.65,137
+Sapienza University of Rome,Italy,it,2023,14.8,22.6,6.6,14.5,48.4,19.8,Europe,21.88,131
+Shandong University,China,cn,2023,0.0,0.0,20.8,12.5,67.2,17.4,Asia,21.84,132
+Sichuan University,China,cn,2023,0.0,0.0,23.7,11.2,73.0,20.8,Asia,23.66,108
+Soochow University,China,cn,2023,0.0,0.0,34.2,9.0,53.5,18.3,Asia,21.17,144
+South China University of Technology,China,cn,2023,0.0,0.0,28.7,9.8,56.1,20.6,Asia,20.98,148
+Southern University of Science and Technology,China,cn,2023,0.0,0.0,24.6,18.8,44.2,36.0,Asia,21.12,145
+Southeast University,China,cn,2023,0.0,0.0,25.5,9.3,63.1,20.1,Asia,21.59,138
+The Chinese University of Hong Kong,China-Hong Kong,hk,2023,0.0,13.0,18.6,11.8,51.1,23.5,Asia,21.25,142
+The Ohio State University - Columbus,United States,us,2023,10.5,0.0,17.4,20.9,57.5,15.7,North America,21.78,134
+Pennsylvania State University - University Park,United States,us,2023,9.1,0.0,21.8,33.1,46.2,14.2,North America,22.55,122
+The University of Glasgow,United Kingdom,gb,2023,14.8,0.0,24.6,21.5,40.8,24.7,Europe,21.33,141
+The University of Western Australia,Australia,au,2023,19.6,13.0,25.5,13.5,43.7,32.1,Oceania,24.31,102
+Tianjin University,China,cn,2023,0.0,0.0,27.9,9.8,60.7,20.6,Asia,21.74,136
+University of Electronic Science and Technology of China,China,cn,2023,0.0,0.0,32.9,11.3,50.6,21.0,Asia,21.06,147
+Université Grenoble Alpes,France,fr,2023,11.7,13.0,17.4,22.9,41.6,19.8,Europe,22.13,128
+Université libre de Bruxelles (ULB),Belgium,be,2023,18.1,24.4,14.7,18.9,30.0,34.4,Europe,22.85,117
+University of Amsterdam,Netherlands,nl,2023,0.0,0.0,32.2,20.3,48.8,23.6,Europe,22.62,120
+University of Bern,Switzerland,ch,2023,11.7,0.0,17.4,23.6,42.9,32.3,Europe,21.18,143
+University of California - Davis,United States,us,2023,12.8,0.0,23.7,25.4,50.2,21.1,North America,23.25,113
+University of Florida,United States,us,2023,15.7,0.0,23.7,19.1,56.9,22.5,North America,23.76,106
+University of Freiburg,Germany,de,2023,20.9,14.6,16.1,23.5,35.6,21.6,Europe,22.21,127
+University of Gothenburg,Sweden,se,2023,0.0,14.1,25.5,16.0,41.9,22.9,Europe,21.79,133
+University of Helsinki,Finland,fi,2023,15.7,16.0,17.4,19.0,48.8,25.2,Europe,24.33,101
+University of Lausanne,Switzerland,ch,2023,16.6,16.0,17.4,21.2,33.8,24.3,Europe,21.77,135
+University of Liverpool,United Kingdom,gb,2023,14.8,9.2,17.4,18.7,42.6,25.0,Europe,21.56,139
+University of Nottingham,United Kingdom,gb,2023,18.9,18.4,17.4,15.0,42.1,23.0,Europe,22.77,118
+University of Sao Paulo,Brazil,br,2023,0.0,0.0,18.6,14.7,67.8,17.3,South America,21.95,130
+University of Utah,United States,us,2023,0.0,10.6,13.2,24.0,47.0,21.1,North America,21.07,146
+University of Vienna,Austria,at,2023,16.6,16.8,19.7,22.9,36.1,29.2,Europe,23.68,107
+University of Warwick,United Kingdom,gb,2023,12.8,27.6,13.2,18.2,37.7,26.4,Europe,23.26,112
+Wuhan University,China,cn,2023,0.0,0.0,27.1,17.3,65.3,19.5,Asia,23.89,103
+Xi'an Jiaotong University,China,cn,2023,0.0,0.0,18.6,16.4,70.6,20.3,Asia,23.15,114
+Aix Marseille University,France,fr,2023,11.7,0.0,18.6,21.5,48.1,19.0,Europe,20.71,154
+Baylor College of Medicine,United States,us,2023,0.0,0.0,23.7,23.6,38.7,16.3,North America,18.83,189
+Beihang University,China,cn,2023,0.0,0.0,20.8,14.3,51.2,17.6,Asia,19.02,182
+Beijing Normal University,China,cn,2023,14.8,0.0,13.2,12.7,51.2,18.3,Asia,18.73,191
+Cardiff University,United Kingdom,gb,2023,0.0,15.0,19.7,17.8,35.9,22.3,Europe,19.91,170
+Case Western Reserve University,United States,us,2023,30.1,9.2,17.4,14.2,34.6,25.5,North America,20.64,156
+Delft University of Technology,Netherlands,nl,2023,10.5,0.0,18.6,26.8,39.2,22.4,Europe,20.21,161
+Georgia Institute of Technology,United States,us,2023,11.7,0.0,23.7,18.0,38.4,28.2,North America,20.01,166
+Goethe University Frankfurt,Germany,de,2023,31.8,0.0,16.1,18.9,35.9,21.2,Europe,19.48,176
+Hunan University,China,cn,2023,0.0,0.0,37.2,10.4,45.9,20.8,Asia,20.78,152
+Indiana University Bloomington,United States,us,2023,15.7,18.4,16.1,13.2,35.1,19.0,North America,20.03,163
+King Abdulaziz University,Saudi Arabia,sa,2023,0.0,0.0,37.2,4.5,49.8,17.3,Asia,20.03,163
+London School of Economics and Political Science,United Kingdom,gb,2023,22.2,15.0,11.4,0.0,29.5,29.7,Europe,16.37,233
+London School of Hygiene & Tropical Medicine,United Kingdom,gb,2023,5.2,0.0,27.9,14.1,33.4,34.6,Europe,19.06,181
+Lund University,Sweden,se,2023,18.1,0.0,16.1,17.4,46.4,22.3,Europe,20.02,165
+Michigan State University,United States,us,2023,7.4,0.0,21.8,17.8,47.0,18.3,North America,19.89,171
+Nankai University,China,cn,2023,0.0,0.0,28.7,15.7,45.2,19.4,Asia,19.86,172
+Northwestern Polytechnical University,China,cn,2023,0.0,0.0,26.3,10.6,51.7,18.3,Asia,19.55,174
+Osaka University,Japan,jp,2023,17.4,0.0,13.2,18.0,45.9,15.3,Asia,18.69,192
+Shenzhen University,China,cn,2023,0.0,0.0,19.7,12.1,52.2,18.6,Asia,18.66,193
+Sungkyunkwan University,South Korea,kr,2023,0.0,0.0,20.8,14.3,46.0,22.4,Asia,18.46,196
+Technical University of Denmark,Denmark,dk,2023,13.8,9.2,20.8,18.7,36.6,20.7,Europe,20.51,159
+Texas A&M University,United States,us,2023,0.0,0.0,17.4,19.3,47.4,17.9,North America,18.61,195
+The Hong Kong Polytechnic University,China-Hong Kong,hk,2023,0.0,0.0,23.7,8.4,50.8,21.6,Asia,18.74,190
+The University of Adelaide,Australia,au,2023,12.8,0.0,29.4,12.2,39.3,31.3,Oceania,20.59,157
+The University of Sheffield,United Kingdom,gb,2023,16.6,11.3,16.1,17.3,39.5,22.7,Europe,20.77,153
+Tokyo Institute of Technology,Japan,jp,2023,11.7,27.6,6.6,11.7,31.2,22.9,Asia,18.88,187
+Tongji University,China,cn,2023,0.0,0.0,14.7,11.3,64.7,20.6,Asia,20.2,162
+Tufts University,United States,us,2023,17.4,14.6,17.4,12.3,29.1,24.5,North America,18.87,188
+University of Arizona,United States,us,2023,13.8,0.0,16.1,25.7,44.2,21.2,North America,20.7,155
+University of Birmingham,United Kingdom,gb,2023,16.6,6.5,14.7,18.2,44.1,22.1,Europe,20.57,158
+University of California - Santa Cruz,United States,us,2023,0.0,0.0,32.2,24.7,24.6,33.1,North America,19.61,173
+University of Cologne,Germany,de,2023,0.0,9.2,17.4,22.3,37.1,20.5,Europe,19.25,180
+University of Exeter,United Kingdom,gb,2023,0.0,0.0,27.1,24.1,37.3,25.4,Europe,20.24,160
+University of Goettingen,Germany,de,2023,29.6,0.0,13.2,24.3,32.5,20.5,Europe,19.01,183
+University of Leeds,United Kingdom,gb,2023,15.7,0.0,17.4,19.3,42.5,21.0,Europe,19.51,175
+University of Massachusetts Amherst,United States,us,2023,12.8,0.0,22.8,18.6,32.2,22.4,North America,18.24,199
+University of Milan,Italy,it,2023,15.7,0.0,16.1,12.6,47.0,21.9,Europe,18.9,185
+University of Montpellier,France,fr,2023,9.1,0.0,11.4,20.9,43.7,22.4,Europe,18.35,198
+University of Montreal,Canada,ca,2023,10.5,0.0,14.7,17.7,47.8,23.1,North America,19.4,177
+University of Padua,Italy,it,2023,0.0,0.0,18.6,15.8,49.3,22.3,Europe,18.97,184
+University of Pisa,Italy,it,2023,19.6,20.6,6.6,7.0,36.7,23.0,Europe,18.44,197
+University of Southampton,United Kingdom,gb,2023,0.0,0.0,21.8,19.0,40.3,24.3,Europe,18.65,194
+University of Strasbourg,France,fr,2023,26.2,30.2,0.0,17.9,32.0,21.8,Europe,20.82,151
+University of Tuebingen,Germany,de,2023,20.9,0.0,17.4,23.3,37.9,21.6,Europe,19.97,167
+University of Waterloo,Canada,ca,2023,0.0,13.8,24.6,10.5,39.7,22.4,North America,19.96,168
+Vrije Universiteit Amsterdam,Netherlands,nl,2023,0.0,0.0,25.5,17.9,43.9,24.8,Europe,19.94,169
+Wageningen University & Research,Netherlands,nl,2023,0.0,0.0,30.2,14.8,37.7,28.5,Europe,19.39,178
+Xiamen University,China,cn,2023,0.0,0.0,20.8,15.4,51.5,17.9,Asia,19.33,179
+Zhengzhou University,China,cn,2023,0.0,0.0,14.7,7.5,63.5,17.5,Asia,18.89,186
+Beijing University of Chemical Technology,China,cn,2023,0.0,0.0,20.8,7.8,34.8,18.3,Asia,14.51,294
+Capital Medical University,China,cn,2023,0.0,0.0,0.0,8.2,53.6,30.7,Asia,15.43,263
+Catholic University of Louvain,Belgium,be,2023,9.1,11.9,18.6,11.0,27.0,24.8,Europe,17.09,218
+China Agricultural University,China,cn,2023,0.0,0.0,26.3,9.5,44.9,20.0,Asia,18.14,201
+China Medical University (Taichung),China-Taiwan,tw,2023,0.0,0.0,20.8,2.5,39.0,32.5,Asia,15.71,251
+China University of Geosciences,China,cn,2023,0.0,0.0,18.6,9.1,41.1,16.8,Asia,15.44,262
+Chongqing University,China,cn,2023,0.0,0.0,17.4,4.8,55.7,17.3,Asia,17.31,216
+Claude Bernard University Lyon 1,France,fr,2023,9.1,0.0,11.4,20.0,36.8,19.4,Europe,16.49,232
+Curtin University,Australia,au,2023,0.0,0.0,19.7,14.7,37.9,29.9,Oceania,17.45,212
+Dalian University of Technology,China,cn,2023,0.0,0.0,18.6,5.9,51.9,15.4,Asia,16.82,225
+Deakin University,Australia,au,2023,0.0,0.0,22.8,8.6,41.1,25.5,Oceania,17.05,220
+East China Normal University,China,cn,2023,0.0,0.0,17.4,13.6,41.4,15.9,Asia,16.07,241
+Ecole Normale Superieure - Lyon,France,fr,2023,15.7,18.4,6.6,5.9,19.4,37.9,Europe,15.42,264
+Florida State University,United States,us,2023,0.0,0.0,14.7,15.8,34.0,19.4,North America,14.84,284
+Fuzhou University,China,cn,2023,0.0,0.0,21.8,6.8,37.8,15.5,Asia,14.83,285
+George Mason University,United States,us,2023,0.0,29.1,6.6,10.2,27.2,18.8,North America,16.5,231
+Hanyang University,South Korea,kr,2023,0.0,0.0,16.1,8.0,39.1,21.3,Asia,14.77,287
+Hokkaido University,Japan,jp,2023,10.5,15.0,6.6,14.5,39.1,15.7,Asia,17.66,206
+Jiangsu University,China,cn,2023,0.0,0.0,18.6,2.7,46.3,15.7,Asia,15.09,276
+Jinan University,China,cn,2023,0.0,0.0,13.2,9.4,46.4,16.7,Asia,15.47,260
+King Abdullah University of Science and Technology,Saudi Arabia,sa,2023,0.0,0.0,27.1,13.8,27.9,17.8,Asia,15.54,259
+Korea Advanced Institute of Science and Technology,South Korea,kr,2023,0.0,0.0,11.4,20.8,33.6,26.6,Asia,15.82,246
+Korea University,South Korea,kr,2023,0.0,0.0,17.4,11.9,46.5,21.9,Asia,17.35,215
+KTH Royal Institute of Technology,Sweden,se,2023,0.0,13.0,6.6,12.9,33.3,25.6,Europe,15.72,250
+Lanzhou University,China,cn,2023,0.0,0.0,11.4,9.9,45.6,16.5,Asia,15.03,278
+Maastricht University,Netherlands,nl,2023,0.0,0.0,13.2,8.6,41.6,26.3,Europe,15.31,271
+Macquarie University,Australia,au,2023,0.0,0.0,9.3,14.5,38.0,25.8,Oceania,14.94,280
+Medical University of Vienna,Austria,at,2023,7.4,0.0,14.7,17.5,34.8,25.4,Europe,16.68,227
+Nanjing Medical University,China,cn,2023,0.0,0.0,9.3,9.6,49.4,24.5,Asia,16.11,239
+NanJing Tech University,China,cn,2023,0.0,0.0,19.7,12.2,36.9,14.5,Asia,15.21,274
+National Taiwan University,China-Taiwan,tw,2023,10.5,0.0,13.2,8.2,48.8,19.2,Asia,17.01,222
+Newcastle University,United Kingdom,gb,2023,0.0,0.0,13.2,16.7,37.9,20.0,Europe,15.56,255
+North Carolina State University - Raleigh,United States,us,2023,0.0,0.0,14.7,12.0,37.8,17.4,North America,14.64,290
+Northeastern University (Boston),United States,us,2023,0.0,0.0,18.6,15.8,29.6,18.1,North America,14.61,292
+Oregon Health and Science University,United States,us,2023,0.0,0.0,16.1,19.4,33.8,19.5,North America,15.81,247
+Oregon State University,United States,us,2023,7.4,0.0,13.2,18.3,31.1,22.1,North America,15.47,260
+Peking Union Medical College,China,cn,2023,0.0,0.0,11.4,7.5,47.1,30.4,Asia,16.24,236
+Polytechnic University of Milan,Italy,it,2023,5.2,13.0,6.6,8.4,34.1,19.2,Europe,14.86,283
+Qingdao University,China,cn,2023,0.0,0.0,17.4,3.7,43.3,15.1,Asia,14.39,300
+Queen Mary University of London,United Kingdom,gb,2023,15.7,0.0,13.2,15.8,36.6,23.0,Europe,16.99,223
+Queen's University,Canada,ca,2023,12.8,19.5,9.3,9.0,32.1,23.3,North America,17.59,209
+RWTH Aachen University,Germany,de,2023,0.0,0.0,11.4,19.0,40.5,19.9,Europe,16.17,237
+Shanghai University,China,cn,2023,0.0,0.0,17.4,7.3,44.1,13.6,Asia,15.12,275
+Swinburne University of Technology,Australia,au,2023,0.0,0.0,21.8,10.8,28.9,30.9,Oceania,15.39,266
+Taif University,Saudi Arabia,sa,2023,0.0,0.0,20.8,0.0,42.5,20.4,Asia,14.7,289
+Technical University of Berlin,Germany,de,2023,12.8,0.0,14.7,14.7,29.0,15.8,Europe,14.54,293
+Tel Aviv University,Israel,il,2023,0.0,0.0,6.6,20.8,47.3,26.6,Asia,17.6,208
+The George Washington University,United States,us,2023,10.5,0.0,9.3,14.4,34.9,20.2,North America,14.79,286
+The University of Auckland,New Zealand,nz,2023,12.8,0.0,17.4,7.9,40.4,22.9,Oceania,16.71,226
+The University of Calgary,Canada,ca,2023,0.0,0.0,20.8,13.9,45.2,20.3,North America,18.01,203
+Tohoku University,Japan,jp,2023,13.8,0.0,14.7,15.9,45.4,15.3,Asia,18.11,202
+Trinity College Dublin,Ireland,ie,2023,12.8,11.3,18.6,12.1,31.7,17.8,Europe,17.8,204
+TU Dresden,Germany,de,2023,0.0,0.0,23.7,14.9,39.2,20.8,Europe,17.64,207
+Ulsan National Institute of Science and Technology,South Korea,kr,2023,0.0,0.0,20.8,17.2,22.5,32.6,Asia,15.36,270
+University of Massachusetts Chan Medical School,United States,us,2023,0.0,18.4,14.7,18.6,21.7,19.1,North America,16.59,229
+National Autonomous University of Mexico,Mexico,mx,2023,11.7,0.0,0.0,11.4,47.3,21.3,North America,15.04,277
+University of Science and Technology Beijing,China,cn,2023,0.0,0.0,14.7,8.6,46.2,18.4,Asia,15.74,249
+The University of Texas Health Science Center at Houston,United States,us,2023,0.0,14.1,9.3,12.0,29.9,14.2,North America,14.48,295
+University of Aberdeen,United Kingdom,gb,2023,0.0,11.3,20.8,8.4,26.1,24.4,Europe,15.76,248
+University of Antwerp,Belgium,be,2023,0.0,0.0,14.7,9.1,34.0,28.5,Europe,14.41,298
+University of Barcelona,Spain,es,2023,0.0,0.0,19.7,13.7,46.7,21.9,Europe,18.21,200
+University of Bologna,Italy,it,2023,0.0,0.0,11.4,9.8,48.3,18.1,Europe,15.71,251
+University of Bordeaux,France,fr,2023,12.8,0.0,11.4,18.4,35.2,18.1,Europe,16.09,240
+University of Buenos Aires,Argentina,ar,2023,11.7,20.6,6.6,6.3,30.1,16.6,South America,15.55,258
+University of California - Riverside,United States,us,2023,11.7,0.0,17.4,19.9,30.4,23.6,North America,17.07,219
+University of Cape Town,South Africa,za,2023,16.6,0.0,11.4,12.8,35.1,17.5,Africa,15.27,273
+University of Cincinnati,United States,us,2023,0.0,0.0,13.2,12.9,38.2,15.6,North America,14.42,297
+University of Colorado at Denver,United States,us,2023,0.0,0.0,9.3,20.4,44.0,15.3,North America,16.27,234
+University of Delaware,United States,us,2023,9.1,15.0,9.3,10.7,29.3,17.9,North America,15.56,255
+University of East Anglia,United Kingdom,gb,2023,22.2,0.0,17.4,12.9,24.8,23.3,Europe,15.57,254
+University of Erlangen-Nuremberg,Germany,de,2023,0.0,0.0,14.7,16.8,37.3,18.7,Europe,15.63,253
+University of Granada,Spain,es,2023,0.0,0.0,19.7,6.9,38.4,16.3,Europe,14.63,291
+University of Hamburg,Germany,de,2023,13.8,0.0,11.4,18.4,34.9,18.2,Europe,16.14,238
+University of Iowa,United States,us,2023,0.0,0.0,14.7,15.5,39.0,15.5,North America,15.39,266
+Kiel University,Germany,de,2023,7.4,9.2,17.4,11.2,27.7,15.6,Europe,15.4,265
+University of Leipzig,Germany,de,2023,9.1,9.2,13.2,11.1,33.5,16.9,Europe,16.0,242
+University of Lisbon,Portugal,pt,2023,0.0,6.5,11.4,12.5,47.8,18.0,Portugal,17.44,213
+University of Lorraine,France,fr,2023,10.5,13.0,11.4,9.5,33.1,14.0,Europe,15.85,245
+University of Mainz,Germany,de,2023,0.0,6.5,13.2,19.6,33.1,17.7,Europe,16.25,235
+University of Manitoba,Canada,ca,2023,10.5,0.0,19.7,5.9,33.1,19.6,North America,14.75,288
+University of Missouri - Columbia,United States,us,2023,7.4,13.8,11.4,9.6,33.4,15.9,North America,15.97,243
+University of Muenster,Germany,de,2023,18.1,9.2,9.3,19.9,31.5,17.9,Europe,17.58,210
+University of Naples Federico II,Italy,it,2023,0.0,0.0,9.3,9.4,46.2,18.9,Europe,14.87,282
+University of Nebraska - Lincoln,United States,us,2023,14.8,0.0,13.2,12.6,30.0,17.7,North America,14.41,298
+University of Ottawa,Canada,ca,2023,0.0,0.0,19.7,11.9,42.7,21.9,North America,17.05,220
+University of Porto,Portugal,pt,2023,0.0,0.0,11.4,11.1,44.1,20.6,Portugal,15.38,268
+University of Rochester,United States,us,2023,31.0,5.3,0.0,17.2,33.7,15.6,North America,15.9,244
+University of Sussex,United Kingdom,gb,2023,0.0,20.3,14.7,12.8,26.4,23.5,Europe,17.19,217
+University of Tasmania,Australia,au,2023,0.0,0.0,19.7,13.2,30.1,26.9,Oceania,15.29,272
+University of Technology Sydney,Australia,au,2023,0.0,0.0,25.5,9.1,38.5,28.2,Oceania,17.44,213
+University of Tennessee - Knoxville,United States,us,2023,9.1,0.0,14.7,11.2,36.7,19.4,North America,15.37,269
+University of Tsukuba,Japan,jp,2023,0.0,17.6,0.0,14.6,34.8,16.1,Asia,15.01,279
+University of Turin,Italy,it,2023,12.8,0.0,14.7,9.8,41.9,19.9,Europe,16.55,230
+University of Virginia,United States,us,2023,0.0,0.0,11.4,23.4,41.1,16.7,North America,16.85,224
+University of Wollongong,Australia,au,2023,0.0,0.0,13.2,13.2,32.4,26.7,Oceania,14.43,296
+University of Wuerzburg,Germany,de,2023,18.1,0.0,16.1,21.2,31.8,18.7,Europe,17.5,211
+Virginia Commonwealth University,United States,us,2023,9.1,13.0,11.4,6.6,32.1,14.0,North America,14.93,281
+Virginia Polytechnic Institute and State University,United States,us,2023,10.5,0.0,16.1,15.1,37.8,17.6,North America,16.61,228
+Wuhan University of Technology,China,cn,2023,0.0,0.0,21.8,7.4,41.6,14.0,Asia,15.56,255
+Yonsei University,South Korea,kr,2023,0.0,0.0,13.2,11.5,53.0,22.4,Asia,17.78,205
+Aalborg University,Denmark,dk,2023,0.0,0.0,17.4,5.0,34.6,16.8,Europe,13.08,353
+Aalto University,Finland,fi,2023,0.0,0.0,11.4,13.0,30.0,14.9,Europe,12.37,387
+Autonomous University of Barcelona,Spain,es,2023,0.0,0.0,0.0,10.4,41.8,22.3,Europe,12.67,376
+Autonomous University of Madrid,Spain,es,2023,0.0,0.0,9.3,11.2,35.7,19.3,Europe,13.17,347
+Beijing University of Technology,China,cn,2023,0.0,0.0,9.3,7.1,40.9,15.1,Asia,12.97,361
+Brandeis University,United States,us,2023,18.1,11.3,0.0,14.2,15.0,24.2,North America,12.33,390
+Cairo University,Egypt,eg,2023,17.4,0.0,0.0,3.2,40.7,18.3,Africa,12.35,389
+Charles University in Prague,Czech Republic,cz,2023,0.0,0.0,6.6,11.1,41.5,18.9,Europe,13.73,331
+China University of Geosciences Beijing,China,cn,2023,0.0,0.0,13.2,4.8,33.8,20.5,Asia,12.41,384
+Colorado State University,United States,us,2023,0.0,0.0,13.2,15.3,33.9,18.8,North America,14.36,302
+Complutense University of Madrid,Spain,es,2023,16.6,0.0,0.0,9.5,42.1,15.2,Europe,13.5,339
+Dalhousie University,Canada,ca,2023,11.7,0.0,9.3,12.0,33.0,20.1,North America,14.04,321
+Dartmouth College,United States,us,2023,19.6,0.0,9.3,11.0,26.5,21.9,North America,13.51,338
+Durham University,United Kingdom,gb,2023,0.0,0.0,11.4,12.8,31.9,18.8,Europe,13.1,352
+East China University of Science and Technology,China,cn,2023,0.0,0.0,19.7,6.1,37.6,16.3,Asia,14.31,304
+Flinders University,Australia,au,2023,14.8,0.0,6.6,7.6,29.7,25.2,Oceania,12.78,367
+Griffith University,Australia,au,2023,0.0,0.0,6.6,14.9,37.4,24.0,Oceania,14.18,313
+Guangdong University of Technology,China,cn,2023,0.0,0.0,14.7,1.4,38.6,14.2,Asia,12.36,388
+Guangxi University,China,cn,2023,0.0,0.0,11.4,6.3,39.3,15.1,Asia,12.91,362
+Heinrich Heine University Duesseldorf,Germany,de,2023,10.5,0.0,16.1,11.2,29.8,15.7,Europe,14.04,321
+The Hong Kong University of Science and Technology,China-Hong Kong,hk,2023,0.0,0.0,14.7,9.9,34.1,18.6,Asia,13.6,336
+Huazhong Agricultural University,China,cn,2023,0.0,0.0,16.1,8.0,36.6,16.5,Asia,13.79,330
+Indian Institute of Science,India,in,2023,0.0,0.0,9.3,6.8,39.0,17.5,Asia,12.77,369
+Indiana University-Purdue University at Indianapolis,United States,us,2023,0.0,0.0,14.7,8.2,36.0,13.7,North America,13.15,349
+Institut Polytechnique de Paris,France,fr,2023,20.3,15.4,0.0,8.9,24.2,25.9,Europe,14.32,303
+James Cook University,Australia,au,2023,0.0,0.0,16.1,14.4,24.3,27.5,Oceania,13.71,332
+Jiangnan University,China,cn,2023,0.0,0.0,9.3,5.0,41.4,15.2,Asia,12.66,378
+Karlsruhe Institute of Technology (KIT),Germany,de,2023,0.0,0.0,13.2,9.4,36.4,17.2,Europe,13.52,337
+Keio University,Japan,jp,2023,0.0,0.0,11.4,17.5,32.6,16.7,Asia,13.97,325
+Kyushu University,Japan,jp,2023,0.0,0.0,6.6,14.1,39.0,14.3,Asia,13.37,342
+La Trobe University,Australia,au,2023,0.0,0.0,13.2,11.1,33.6,27.3,Oceania,14.31,304
+Lancaster University,United Kingdom,gb,2023,0.0,0.0,9.3,12.6,29.4,18.8,Europe,12.14,398
+Laval University,Canada,ca,2023,0.0,0.0,11.4,7.5,36.1,16.9,North America,12.69,374
+Linkoping University,Sweden,se,2023,0.0,0.0,13.2,10.6,32.0,19.1,Europe,13.07,354
+Nanchang University,China,cn,2023,0.0,0.0,16.1,5.7,42.0,15.0,Asia,14.26,310
+Nanjing Agricultural University,China,cn,2023,0.0,0.0,14.7,9.1,38.8,17.3,Asia,14.25,311
+Nanjing University of Aeronautics and Astronautics,China,cn,2023,0.0,0.0,16.1,1.4,44.5,16.7,Asia,14.07,320
+Nanjing University of Information Science & Technology,China,cn,2023,0.0,0.0,11.4,3.8,38.6,14.9,Asia,12.25,394
+Nanjing University of Science and Technology,China,cn,2023,0.0,0.0,17.4,4.1,41.9,15.6,Asia,14.24,312
+National Cheng Kung University,China-Taiwan,tw,2023,0.0,0.0,13.2,6.7,36.1,18.1,Asia,13.01,357
+Northeastern University (Shenyang),China,cn,2023,0.0,0.0,13.2,0.0,48.0,17.3,Asia,13.97,325
+Northwest A&F University,China,cn,2023,0.0,0.0,11.4,7.2,38.1,13.3,Asia,12.67,376
+Ocean University of China,China,cn,2023,0.0,0.0,9.3,9.2,39.9,15.8,Asia,13.26,345
+Okinawa Institute of Science and Technology Graduate University,Japan,jp,2023,0.0,20.6,9.3,11.1,13.5,12.3,Asia,12.13,399
+Paul Sabatier University (Toulouse 3),France,fr,2023,0.0,0.0,14.7,15.8,31.3,16.7,Europe,14.03,323
+Pohang University of Science and Technology,South Korea,kr,2023,0.0,0.0,6.6,14.1,25.9,29.9,Asia,12.31,392
+Pompeu Fabra University,Spain,es,2023,0.0,0.0,9.3,15.8,26.0,36.6,Europe,13.88,328
+Princess Nourah bint Abdulrahman University,Saudi Arabia,sa,2023,0.0,0.0,17.4,0.0,36.0,17.2,Asia,12.4,386
+Queen's University Belfast,United Kingdom,gb,2023,16.6,0.0,9.3,8.4,29.9,18.9,Europe,13.07,354
+Queensland University of Technology,Australia,au,2023,0.0,0.0,17.4,5.6,36.4,22.3,Oceania,14.11,316
+RMIT University,Australia,au,2023,0.0,0.0,13.2,8.2,34.1,22.3,Oceania,13.33,343
+ShanghaiTech University,China,cn,2023,0.0,0.0,0.0,21.6,25.9,26.9,Asia,12.19,397
+Simon Fraser University,Canada,ca,2023,0.0,0.0,9.3,14.5,29.5,17.6,North America,12.42,383
+University at Buffalo - the State University of New York,United States,us,2023,0.0,0.0,13.2,9.4,33.5,15.6,North America,12.78,367
+Stony Brook University,United States,us,2023,0.0,0.0,9.3,15.1,31.9,14.9,North America,12.75,372
+Swedish University of Agricultural Sciences,Sweden,se,2023,0.0,0.0,13.2,10.9,27.4,28.5,Europe,13.15,349
+The University of Georgia,United States,us,2023,0.0,0.0,11.4,12.6,38.7,17.5,North America,14.29,307
+The University of Reading,United Kingdom,gb,2023,0.0,0.0,14.7,11.0,26.3,21.6,Europe,12.56,380
+Sao Paulo State University,Brazil,br,2023,0.0,0.0,6.6,4.1,41.4,18.1,South America,12.23,395
+National and Kapodistrian University of Athens,Greece,gr,2023,0.0,0.0,11.4,7.7,36.9,17.0,Europe,12.9,363
+University College Cork,Ireland,ie,2023,0.0,0.0,25.5,9.3,24.3,15.7,Europe,13.39,341
+University College Dublin,Ireland,ie,2023,0.0,0.0,11.4,11.1,34.3,16.3,Europe,12.99,358
+University of Belgrade,Serbia,rs,2023,0.0,0.0,9.3,4.5,38.6,17.2,Europe,12.2,396
+University of Bergen,Norway,no,2023,0.0,0.0,9.3,17.0,33.4,19.8,Europe,13.92,327
+Ruhr University Bochum,Germany,de,2023,0.0,0.0,11.4,11.5,33.0,15.8,Europe,12.76,371
+University of Central Florida,United States,us,2023,0.0,0.0,11.4,12.1,29.8,17.5,North America,12.41,384
+University of Connecticut,United States,us,2023,10.5,0.0,13.2,14.1,31.9,14.1,North America,14.3,306
+University of Duisburg-Essen,Germany,de,2023,0.0,0.0,14.7,10.9,30.9,15.5,Europe,12.85,366
+University of Florence,Italy,it,2023,0.0,0.0,11.4,9.2,39.7,20.2,Europe,14.08,319
+University of Hawaii at Manoa,United States,us,2023,0.0,0.0,14.7,13.7,30.1,19.5,North America,13.65,334
+University of Houston,United States,us,2023,0.0,0.0,13.2,14.1,34.4,20.4,North America,14.38,301
+University of Illinois at Chicago,United States,us,2023,0.0,0.0,6.6,12.7,38.7,15.7,North America,13.17,347
+University of Innsbruck,Austria,at,2023,0.0,6.5,11.4,17.9,23.9,22.0,Europe,14.14,315
+University of Kansas,United States,us,2023,16.6,0.0,9.3,11.7,35.0,14.1,North America,14.27,309
+University of Kentucky,United States,us,2023,9.1,0.0,6.6,5.9,36.1,16.3,North America,12.26,393
+University of Leicester,United Kingdom,gb,2023,0.0,0.0,13.2,11.6,30.9,23.0,Europe,13.44,340
+University of Liege,Belgium,be,2023,5.2,0.0,6.6,13.1,29.2,24.2,Europe,12.72,373
+University of Lille,France,fr,2023,0.0,0.0,9.3,9.4,36.6,13.9,Europe,12.45,381
+University of Macau,China-Macau,mo,2023,0.0,0.0,13.2,2.0,35.2,26.0,Asia,12.68,375
+University of Maryland - Baltimore,United States,us,2023,0.0,0.0,11.4,13.8,35.2,16.0,North America,13.68,333
+University of Miami,United States,us,2023,0.0,0.0,9.3,12.6,38.1,20.2,North America,14.02,324
+University of Milano-Bicocca,Italy,it,2023,0.0,0.0,11.4,7.2,34.2,23.1,Europe,12.87,364
+University of Saskatchewan,Canada,ca,2023,7.4,0.0,13.2,9.0,30.0,18.1,North America,12.99,358
+University of South Florida,United States,us,2023,0.0,0.0,11.4,13.6,35.6,17.0,North America,13.82,329
+University of Southern Denmark,Denmark,dk,2023,0.0,0.0,13.2,10.2,38.2,17.9,Europe,14.11,316
+University of St Andrews,United Kingdom,gb,2023,9.1,0.0,11.4,16.0,23.8,21.2,Europe,13.27,344
+University of Stuttgart,Germany,de,2023,17.4,0.0,9.3,12.6,24.3,13.5,Europe,12.33,390
+University of Surrey,United Kingdom,gb,2023,0.0,0.0,17.4,5.8,29.6,24.2,Europe,12.98,360
+University of the Witwatersrand,South Africa,za,2023,16.6,0.0,6.6,12.8,35.2,17.1,Africa,14.29,307
+Toulouse Capitole University,France,fr,2023,0.0,27.6,0.0,0.0,9.7,32.3,Europe,10.69,488
+University of Turku,Finland,fi,2023,0.0,0.0,9.3,11.8,33.3,15.7,Europe,12.45,381
+University of Valencia,Spain,es,2023,0.0,0.0,11.4,9.2,41.3,17.3,Europe,14.11,316
+University of Victoria,Canada,ca,2023,0.0,0.0,16.1,10.3,27.4,18.7,North America,12.63,379
+University of York,United Kingdom,gb,2023,0.0,0.0,9.3,14.3,31.5,20.5,Europe,13.07,354
+Vienna University of Technology,Austria,at,2023,0.0,0.0,9.3,18.9,23.4,25.4,Europe,12.86,365
+Vrije Universiteit Brussel (VUB),Belgium,be,2023,12.8,0.0,6.6,9.9,29.4,26.8,Europe,13.14,351
+Western Sydney University,Australia,au,2023,0.0,0.0,16.1,9.6,30.1,24.9,Oceania,13.65,334
+Western University,Canada,ca,2023,0.0,0.0,14.7,6.1,39.9,20.2,North America,14.16,314
+Yangzhou University,China,cn,2023,0.0,0.0,11.4,4.5,41.2,13.5,Asia,12.77,369
+Zhejiang University of Technology,China,cn,2023,0.0,0.0,14.7,6.9,37.7,13.9,Asia,13.25,346
+Albert Einstein College of Medicine,United States,us,2023,0.0,0.0,6.6,16.1,26.7,13.7,North America,11.25,452
+Bar-Ilan University,Israel,il,2023,0.0,0.0,11.4,8.1,27.4,18.8,Asia,11.26,450
+Chalmers University of Technology,Sweden,se,2023,0.0,0.0,9.3,11.2,27.4,21.2,Europe,11.7,422
+China University of Mining and Technology,China,cn,2023,0.0,0.0,9.3,1.4,40.8,15.5,Asia,11.85,412
+China University of Petroleum (East China),China,cn,2023,0.0,0.0,13.2,1.4,36.1,16.1,Asia,11.75,418
+CUNY Graduate School and University Center,United States,us,2023,0.0,0.0,11.4,9.2,22.1,28.8,North America,11.42,439
+Drexel University,United States,us,2023,0.0,0.0,13.2,8.4,26.5,21.0,North America,11.72,419
+Eindhoven University of Technology,Netherlands,nl,2023,0.0,0.0,11.4,10.2,28.4,20.4,Europe,12.04,403
+Federal University of Minas Gerais,Brazil,br,2023,0.0,0.0,6.6,8.1,36.1,16.2,South America,11.78,414
+Georgetown University,United States,us,2023,0.0,0.0,9.3,7.5,30.1,19.0,North America,11.28,447
+Guangzhou Medical University,China,cn,2023,0.0,0.0,9.3,4.6,33.8,17.3,Asia,11.27,449
+Guangzhou University,China,cn,2023,0.0,0.0,9.3,4.5,34.3,13.3,Asia,10.95,472
+Hainan University,China,cn,2023,0.0,0.0,9.3,3.2,34.3,12.1,Asia,10.57,498
+Hannover Medical School,Germany,de,2023,0.0,0.0,11.4,8.4,27.7,13.4,Europe,10.84,481
+Henan University,China,cn,2023,0.0,0.0,9.3,7.9,33.6,11.2,Asia,11.28,447
+Hiroshima University,Japan,jp,2023,0.0,0.0,6.6,8.7,33.5,14.1,Asia,11.17,457
+Hohai University,China,cn,2023,0.0,0.0,6.6,0.0,40.7,14.6,Asia,10.92,476
+Humanitas University,Italy,it,2023,0.0,0.0,9.3,5.6,16.9,42.5,Europe,10.61,495
+Iowa State University,United States,us,2023,0.0,0.0,9.3,8.7,32.6,15.2,North America,11.64,426
+Istanbul University,Turkey,tr,2023,17.4,0.0,0.0,5.9,35.4,16.4,Europe,11.64,426
+Jagiellonian University,Poland,pl,2023,9.1,0.0,0.0,9.7,34.1,10.4,Europe,10.71,487
+King Fahd University of Petroleum & Minerals,Saudi Arabia,sa,2023,0.0,0.0,16.1,0.0,27.5,21.3,Asia,10.85,479
+King Khalid University,Saudi Arabia,sa,2023,0.0,0.0,0.0,1.4,42.3,18.2,Asia,10.56,499
+Kunming University of Science and Technology,China,cn,2023,0.0,0.0,6.6,7.5,35.1,11.5,Asia,10.99,468
+Kyung Hee University,South Korea,kr,2023,0.0,0.0,9.3,5.4,37.0,17.4,Asia,12.08,402
+Kyungpook National University,South Korea,kr,2023,0.0,0.0,6.6,7.2,35.1,16.3,Asia,11.41,440
+Louisiana State University - Baton Rouge,United States,us,2023,0.0,0.0,6.6,10.2,30.1,17.1,North America,11.09,461
+Macau University of Science and Technology,China-Macau,mo,2023,0.0,0.0,13.2,3.5,25.9,22.0,Asia,10.72,485
+Masaryk University,Czech Republic,cz,2023,0.0,0.0,6.6,9.7,28.1,21.0,Europe,10.98,469
+Murdoch University,Australia,au,2023,0.0,0.0,13.2,6.6,22.2,26.6,Oceania,11.06,464
+Nanjing Forestry University,China,cn,2023,0.0,0.0,9.3,2.3,39.3,16.1,Asia,11.79,413
+Nanjing Normal University,China,cn,2023,0.0,0.0,6.6,5.9,34.4,12.7,Asia,10.65,493
+National Tsing Hua University,China-Taiwan,tw,2023,11.7,0.0,6.6,5.9,27.3,17.2,Asia,10.85,479
+National Yang Ming Chiao Tung University,China-Taiwan,tw,2023,0.0,0.0,0.0,6.8,41.2,20.8,Asia,11.68,425
+Northern Arizona University,United States,us,2023,0.0,0.0,16.1,12.2,18.3,17.0,North America,11.02,466
+Polytechnic University of Valencia,Spain,es,2023,0.0,0.0,13.2,6.3,29.3,15.0,Europe,11.26,450
+Pusan National University,South Korea,kr,2023,0.0,0.0,6.6,8.2,34.7,16.1,Asia,11.51,435
+Renmin University of China,China,cn,2023,0.0,0.0,6.6,0.0,32.0,13.9,Asia,9.11,624
+Rensselaer Polytechnic Institute,United States,us,2023,11.7,0.0,9.3,11.4,15.6,22.6,North America,10.69,488
+Saint Petersburg State University,Russia,ru,2023,23.4,0.0,0.0,7.6,30.0,15.1,Europe,11.37,444
+Sejong University,South Korea,kr,2023,0.0,0.0,9.3,4.8,28.7,21.7,Asia,10.73,483
+Shandong University of Science and Technology,China,cn,2023,0.0,0.0,13.2,2.5,33.9,13.1,Asia,11.23,453
+University of Shanghai for Science and Technology,China,cn,2023,0.0,0.0,13.2,3.5,33.0,14.4,Asia,11.38,443
+South China Agricultural University,China,cn,2023,0.0,0.0,11.4,6.3,34.0,12.4,Asia,11.58,432
+South China Normal University,China,cn,2023,0.0,0.0,9.3,4.6,34.6,11.7,Asia,10.87,477
+Southern Medical University,China,cn,2023,0.0,0.0,0.0,3.2,44.1,21.4,Asia,11.6,429
+Southwest Jiaotong University,China,cn,2023,0.0,0.0,6.6,4.5,41.9,13.8,Asia,11.98,406
+Stellenbosch University,South Africa,za,2023,0.0,0.0,6.6,9.6,31.3,14.4,Africa,10.94,474
+Swansea University,United Kingdom,gb,2023,0.0,0.0,11.4,6.4,25.0,20.2,Europe,10.58,496
+Technical University Darmstadt,Germany,de,2023,12.8,0.0,6.6,10.5,25.7,12.9,Europe,11.13,459
+Temple University,United States,us,2023,0.0,0.0,13.2,8.1,31.0,12.3,North America,11.69,423
+The University of Dundee,United Kingdom,gb,2023,0.0,0.0,16.1,11.3,20.0,22.3,Europe,11.71,420
+The University of Newcastle - Australia,Australia,au,2023,0.0,0.0,9.3,4.5,32.4,23.5,Oceania,11.59,430
+Catholic University of the Sacred Heart,Italy,it,2023,0.0,0.0,13.2,2.0,32.9,21.5,Europe,11.77,417
+Federal University of Rio Grande do Sul,Brazil,br,2023,0.0,0.0,6.6,5.4,34.1,15.1,South America,10.73,483
+University of Natural Resources and Life Sciences - Vienna,Austria,at,2023,0.0,0.0,14.7,5.6,20.9,29.6,Europe,11.2,456
+University of South Carolina - Columbia,United States,us,2023,0.0,0.0,9.3,7.5,32.5,15.3,North America,11.39,441
+The University of Texas Medical Branch at Galveston,United States,us,2023,0.0,0.0,11.4,13.1,19.9,17.8,North America,10.66,492
+University of Alabama at Birmingham,United States,us,2023,0.0,0.0,0.0,10.2,38.5,13.6,North America,11.1,460
+University of Aveiro,Portugal,pt,2023,0.0,0.0,13.2,3.9,29.7,23.3,Portugal,11.69,423
+University of Bari,Italy,it,2023,0.0,0.0,11.4,6.2,32.4,19.6,Europe,11.96,408
+University of Bath,United Kingdom,gb,2023,0.0,0.0,9.3,9.6,28.6,19.3,Europe,11.43,438
+University of Campinas,Brazil,br,2023,0.0,0.0,6.6,5.9,38.4,17.0,South America,11.88,411
+University of Canterbury,New Zealand,nz,2023,0.0,0.0,13.2,11.0,22.3,22.1,Oceania,11.51,435
+University of Chile,Chile,cl,2023,5.2,0.0,6.6,10.3,31.3,14.6,South America,11.62,428
+University of Coimbra,Portugal,pt,2023,0.0,0.0,6.6,8.2,32.3,18.0,Portugal,11.22,454
+University of Côte d'Azur,France,fr,2023,0.0,0.0,9.3,15.2,26.8,17.5,Europe,12.01,404
+University of Essex,United Kingdom,gb,2023,18.1,0.0,6.6,5.2,23.1,17.9,Europe,10.58,496
+University of Genoa,Italy,it,2023,0.0,0.0,11.4,5.6,33.6,20.0,Europe,12.12,400
+University of Jena,Germany,de,2023,0.0,0.0,9.3,10.6,27.5,13.3,Europe,10.81,482
+University of Kent,United Kingdom,gb,2023,18.9,0.0,9.3,5.0,22.6,18.7,Europe,11.14,458
+University of Malaya,Malaysia,my,2023,0.0,0.0,11.4,2.9,35.6,16.1,Asia,11.59,430
+University of Marburg,Germany,de,2023,7.4,0.0,9.3,13.3,25.9,13.4,Europe,11.78,414
+University of Minho,Portugal,pt,2023,0.0,0.0,11.4,6.1,27.3,17.2,Portugal,10.68,490
+University of Notre Dame,United States,us,2023,11.7,0.0,9.3,9.1,27.5,17.5,North America,12.1,401
+University of Oregon,United States,us,2023,5.2,0.0,6.6,15.5,24.9,18.6,North America,11.78,414
+University of Otago,New Zealand,nz,2023,0.0,0.0,6.6,11.3,31.8,20.6,Oceania,12.0,405
+University of Oulu,Finland,fi,2023,10.5,0.0,6.6,7.0,29.1,13.6,Europe,10.95,472
+University of Pavia,Italy,it,2023,0.0,0.0,11.4,6.7,30.3,22.4,Europe,11.92,410
+University of Potsdam,Germany,de,2023,0.0,0.0,9.3,14.1,28.1,14.1,Europe,11.71,420
+University of Pretoria,South Africa,za,2023,0.0,0.0,9.3,7.2,31.2,14.4,Africa,10.98,469
+University of Regensburg,Germany,de,2023,0.0,0.0,9.3,17.0,23.3,13.0,Europe,11.22,454
+University of Rennes,France,fr,2023,0.0,0.0,6.6,8.8,30.7,17.5,Europe,10.97,471
+University of Tehran,Iran,ir,2023,11.7,0.0,0.0,4.1,40.7,18.0,Asia,11.93,409
+University of the Basque Country,Spain,es,2023,0.0,0.0,0.0,12.9,34.3,16.4,Europe,11.08,462
+University of Trento,Italy,it,2023,0.0,0.0,13.2,6.6,27.2,21.8,Europe,11.58,432
+University of Twente,Netherlands,nl,2023,0.0,0.0,13.2,6.2,28.9,18.3,Europe,11.49,437
+University of Ulm,Germany,de,2023,0.0,0.0,14.7,10.7,27.4,14.2,Europe,11.98,406
+University of Vermont,United States,us,2023,12.8,0.0,6.6,8.6,23.9,19.5,North America,11.05,465
+University of Warsaw,Poland,pl,2023,18.9,0.0,0.0,11.4,30.4,10.8,Europe,11.33,445
+University of Zagreb,Croatia,hr,2023,0.0,0.0,6.6,6.6,34.2,15.2,Europe,11.0,467
+The University of Texas Health Science Center at San Antonio,United States,us,2023,0.0,0.0,16.1,7.2,23.2,17.7,North America,11.07,463
+Utah State University,United States,us,2023,12.8,0.0,6.6,9.1,23.6,15.8,North America,10.72,485
+Victoria University of Wellington,New Zealand,nz,2023,10.5,0.0,6.6,10.3,24.8,20.0,Oceania,11.39,441
+Vita-Salute San Raffaele University,Italy,it,2023,0.0,0.0,11.4,5.0,21.2,33.4,Europe,10.86,478
+Washington State University,United States,us,2023,0.0,0.0,13.2,8.9,27.3,14.5,North America,11.33,445
+Xidian University,China,cn,2023,0.0,0.0,9.3,1.4,40.1,13.7,Asia,11.53,434
+York University,Canada,ca,2023,0.0,0.0,9.3,7.5,29.7,13.7,North America,10.67,491
+Yunnan University,China,cn,2023,0.0,0.0,6.6,9.5,32.4,12.4,Asia,10.94,474
+Zhejiang Normal University,China,cn,2023,0.0,0.0,14.7,4.6,28.0,11.8,Asia,10.64,494
+Anhui Medical University,China,cn,2023,0.0,0.0,0.0,5.4,35.0,18.0,Asia,9.88,543
+Anhui University,China,cn,2023,0.0,0.0,6.6,3.8,31.9,11.6,Asia,9.62,567
+Aristotle University of Thessaloniki,Greece,gr,2023,0.0,0.0,6.6,3.5,33.1,14.6,Europe,10.1,525
+Australian Catholic University,Australia,au,2023,0.0,0.0,16.1,1.4,19.0,21.6,Oceania,9.46,587
+Beijing Jiaotong University,China,cn,2023,0.0,0.0,9.3,0.0,36.4,14.0,Asia,10.54,502
+Ben-Gurion University of the Negev,Israel,il,2023,0.0,0.0,0.0,8.1,32.2,19.4,Asia,10.0,531
+Binghamton University,United States,us,2023,0.0,16.0,0.0,6.3,17.3,16.3,North America,9.55,578
+Boston College,United States,us,2023,0.0,0.0,9.3,13.3,21.3,15.9,North America,10.37,512
+Brigham Young University,United States,us,2023,7.4,0.0,6.6,8.1,23.2,12.2,North America,9.54,581
+Carleton University,Canada,ca,2023,0.0,0.0,11.4,5.7,26.5,15.5,North America,10.27,515
+Central China Normal University,China,cn,2023,0.0,0.0,13.2,2.5,28.2,12.3,Asia,10.01,530
+Chang'an University,China,cn,2023,0.0,0.0,9.3,1.4,32.9,12.1,Asia,9.93,540
+China University of Petroleum - Beijing,China,cn,2023,0.0,0.0,6.6,5.0,31.1,16.6,Asia,10.2,520
+The Chinese University of Hong Kong - Shenzhen,China,cn,2023,0.0,0.0,11.4,6.9,20.0,19.1,Asia,9.57,576
+Chulalongkorn University,Thailand,th,2023,0.0,0.0,6.6,2.5,32.8,14.5,Asia,9.83,551
+COMSATS University Islamabad,Pakistan,pk,2023,0.0,0.0,0.0,3.2,37.0,16.0,Asia,9.64,563
+Concordia University,Canada,ca,2023,0.0,0.0,9.3,5.0,26.3,14.6,North America,9.58,575
+Duke-NUS Medical School,Singapore,sg,2023,0.0,0.0,11.4,12.3,20.0,11.2,Asia,9.86,545
+Eotvos Lorand University,Hungary,hu,2023,10.5,0.0,6.6,8.4,25.9,12.5,Europe,10.48,505
+Federal University of Rio de Janeiro,Brazil,br,2023,0.0,0.0,0.0,6.2,35.3,15.4,South America,9.84,550
+Florida International University,United States,us,2023,0.0,0.0,6.6,8.1,28.7,16.4,North America,10.32,513
+Georgia State University,United States,us,2023,0.0,0.0,9.3,4.5,27.2,16.6,North America,9.86,545
+Hangzhou Dianzi University,China,cn,2023,0.0,0.0,11.4,1.4,28.9,12.9,Asia,9.63,565
+Harbin Engineering University,China,cn,2023,0.0,0.0,9.3,0.0,32.1,12.9,Asia,9.57,576
+Hefei University of Technology,China,cn,2023,0.0,0.0,6.6,1.4,36.6,13.0,Asia,10.22,519
+Hunan Normal University,China,cn,2023,0.0,0.0,9.3,3.7,29.7,11.6,Asia,9.7,560
+Kansas State University,United States,us,2023,0.0,0.0,9.3,5.2,25.2,16.9,North America,9.63,565
+Kobe University,Japan,jp,2023,13.8,0.0,0.0,9.2,28.5,13.4,Asia,10.26,516
+Leibniz University Hannover,Germany,de,2023,0.0,0.0,9.3,9.6,24.9,12.2,Europe,9.98,536
+Medical University of Innsbruck,Austria,at,2023,0.0,0.0,11.4,6.6,21.6,26.3,Europe,10.55,501
+Medical University of South Carolina,United States,us,2023,0.0,0.0,6.6,2.5,26.3,34.3,North America,10.51,503
+Mississippi State University,United States,us,2023,0.0,0.0,9.3,7.7,24.6,16.7,North America,9.99,535
+Moscow Institute of Physics and Technology,Russia,ru,2023,20.3,0.0,0.0,7.2,24.4,12.6,Europe,9.61,569
+Nanjing University of Posts and Telecommunications,China,cn,2023,0.0,0.0,11.4,4.6,30.4,12.0,Asia,10.48,505
+University of Galway,Ireland,ie,2023,0.0,0.0,9.3,7.5,24.4,11.7,Europe,9.41,596
+National University of Malaysia,Malaysia,my,2023,0.0,0.0,6.6,2.9,32.6,14.4,Asia,9.86,545
+National University of Defense Technology,China,cn,2023,0.0,0.0,0.0,4.8,35.2,15.3,Asia,9.53,582
+Ningbo University,China,cn,2023,0.0,0.0,0.0,2.5,38.6,15.0,Asia,9.72,559
+Northwest University,China,cn,2023,0.0,0.0,0.0,10.8,33.2,13.2,Asia,10.12,523
+North-West University,South Africa,za,2023,10.5,0.0,6.6,5.9,24.5,11.6,Africa,9.61,569
+Okayama University,Japan,jp,2023,0.0,0.0,9.3,10.9,25.9,12.9,Asia,10.51,503
+Oklahoma State University,United States,us,2023,0.0,0.0,9.3,5.6,26.3,15.9,North America,9.83,551
+Prince Sattam Bin Abdulaziz University,Saudi Arabia,sa,2023,0.0,0.0,0.0,0.0,38.8,16.7,Asia,9.43,592
+Qatar University,Qatar,qa,2023,0.0,0.0,14.7,2.9,27.6,13.5,Asia,10.39,510
+Rush University,United States,us,2023,0.0,0.0,11.4,5.0,24.6,14.7,North America,9.67,562
+Saarland University,Germany,de,2023,0.0,0.0,9.3,7.7,24.3,11.7,Europe,9.43,592
+Saint Louis University,United States,us,2023,0.0,9.2,6.6,6.7,20.8,12.1,North America,9.87,544
+Scuola Normale Superiore - Pisa,Italy,it,2023,15.7,0.0,0.0,5.1,14.8,44.0,Europe,9.95,538
+Shaanxi Normal University,China,cn,2023,0.0,0.0,11.4,1.4,30.5,11.7,Asia,9.83,551
+Southwest University,China,cn,2023,0.0,0.0,0.0,2.5,38.7,11.3,Asia,9.37,597
+Southwestern University of Finance and Economics,China,cn,2023,0.0,0.0,6.6,0.0,25.0,12.9,Asia,7.61,792
+St George's - University of London,United Kingdom,gb,2023,0.0,0.0,11.4,3.2,18.0,34.2,Europe,9.94,539
+Stockholm School of Economics,Sweden,se,2023,0.0,14.6,0.0,0.0,10.0,42.2,Europe,9.14,615
+Tampere University,Finland,fi,2023,0.0,0.0,6.6,7.7,31.0,14.1,Europe,10.47,507
+Tehran University of Medical Sciences,Iran,ir,2023,0.0,0.0,0.0,3.2,36.1,15.6,Asia,9.42,594
+Texas Tech University,United States,us,2023,0.0,0.0,9.3,5.6,30.1,15.6,North America,10.56,499
+The City College of New York,United States,us,2023,27.2,0.0,6.6,6.7,14.5,19.7,North America,10.25,518
+The University of Texas at Dallas,United States,us,2023,12.8,0.0,0.0,12.1,23.5,20.0,North America,10.4,508
+The University of Texas at San Antonio,United States,us,2023,0.0,0.0,9.3,6.4,24.5,15.5,North America,9.59,574
+Thomas Jefferson University,United States,us,2023,0.0,0.0,6.6,4.2,25.6,27.0,North America,9.98,536
+Tianjin Medical University,China,cn,2023,0.0,0.0,0.0,3.2,33.5,21.8,Asia,9.52,583
+Tulane University,United States,us,2023,0.0,0.0,6.6,8.8,26.8,13.9,North America,9.83,551
+The University of New Mexico - Albuquerque,United States,us,2023,0.0,0.0,0.0,12.2,29.9,13.3,North America,9.75,557
+Università Della Svizzera Italiana,Switzerland,ch,2023,0.0,0.0,9.3,13.6,14.3,24.9,Europe,9.93,540
+University of Alicante,Spain,es,2023,0.0,0.0,9.3,7.0,24.0,15.5,Europe,9.61,569
+University of Arkansas at Fayetteville,United States,us,2023,0.0,0.0,6.6,7.3,25.5,15.7,North America,9.45,589
+University of Bayreuth,Germany,de,2023,0.0,0.0,6.6,14.7,21.0,11.4,Europe,9.6,573
+University of California-Merced,United States,us,2023,0.0,0.0,11.4,10.5,18.0,23.1,North America,10.29,514
+University of Catania,Italy,it,2023,0.0,0.0,9.3,4.1,28.5,17.2,Europe,10.1,525
+University of Eastern Finland,Finland,fi,2023,0.0,0.0,6.6,6.4,28.7,13.0,Europe,9.64,563
+University of Fribourg,Switzerland,ch,2023,0.0,0.0,14.7,6.2,18.9,18.9,Europe,9.85,549
+University of Graz,Austria,at,2023,12.8,0.0,6.6,7.0,19.4,18.6,Europe,9.74,558
+University of Guelph,Canada,ca,2023,0.0,0.0,6.6,5.0,29.0,17.4,North America,9.86,545
+University of Johannesburg,South Africa,za,2023,0.0,0.0,0.0,7.0,33.4,14.7,Africa,9.55,578
+University of Konstanz,Germany,de,2023,0.0,0.0,6.6,16.9,20.6,11.8,Europe,10.0,531
+University of KwaZulu-Natal,South Africa,za,2023,0.0,0.0,0.0,12.3,30.6,14.2,Africa,10.0,531
+University of Maine,United States,us,2023,0.0,16.0,0.0,7.9,15.4,18.4,North America,9.7,560
+University of Navarra,Spain,es,2023,0.0,0.0,11.4,6.7,23.8,11.7,Europe,9.55,578
+University of Nevada - Reno,United States,us,2023,0.0,0.0,6.6,10.5,23.3,17.1,North America,9.79,555
+University of Nevada-Las Vegas,United States,us,2023,0.0,0.0,6.6,11.2,21.6,15.8,North America,9.46,587
+University of North Texas,United States,us,2023,0.0,0.0,9.3,6.1,26.7,17.2,North America,10.14,522
+University of Oklahoma - Oklahoma City,United States,us,2023,0.0,0.0,11.4,3.7,18.5,27.6,North America,9.48,584
+University of Palermo,Italy,it,2023,0.0,0.0,6.6,4.1,29.3,16.2,Europe,9.62,567
+University of Parma,Italy,it,2023,0.0,0.0,11.4,1.4,25.4,18.3,Europe,9.47,586
+University of Perugia,Italy,it,2023,0.0,0.0,6.6,5.6,27.1,19.0,Europe,9.76,556
+University of Roma - Tor Vergata,Italy,it,2023,0.0,0.0,0.0,9.1,32.2,20.0,Europe,10.26,516
+University of Rostock,Germany,de,2023,0.0,0.0,9.3,13.5,21.4,11.6,Europe,10.0,531
+University of Salamanca,Spain,es,2023,0.0,0.0,9.3,8.1,25.4,15.5,Europe,10.11,524
+University of Sherbrooke,Canada,ca,2023,0.0,0.0,6.6,12.0,24.4,13.3,North America,9.93,540
+University of South Australia,Australia,au,2023,0.0,0.0,9.3,4.5,26.4,19.9,Oceania,10.03,528
+University of Strathclyde,United Kingdom,gb,2023,0.0,0.0,6.6,6.8,27.6,18.2,Europe,10.02,529
+University of Verona,Italy,it,2023,0.0,0.0,11.4,3.2,26.1,20.5,Europe,10.19,521
+University of Vigo,Spain,es,2023,0.0,0.0,9.3,4.1,25.4,16.8,Europe,9.44,591
+Vilnius University,Lithuania,lt,2023,7.4,0.0,6.6,7.6,23.8,11.4,Europe,9.48,584
+Wake Forest University,United States,us,2023,0.0,0.0,9.3,2.9,28.8,12.2,North America,9.42,594
+Wenzhou Medical University,China,cn,2023,0.0,0.0,0.0,7.1,35.9,14.8,Asia,10.08,527
+West Virginia University,United States,us,2023,0.0,0.0,9.3,8.5,27.1,14.0,North America,10.38,511
+Westlake University,China,cn,2023,0.0,0.0,9.3,15.2,17.4,10.7,Asia,9.45,589
+Xi'an University of Technology,China,cn,2023,0.0,0.0,6.6,0.0,34.2,14.5,Asia,9.61,569
+Yeungnam University,South Korea,kr,2023,0.0,0.0,13.2,1.4,28.8,17.2,Asia,10.4,508
+Addis Ababa University,Ethiopia,et,2023,16.6,0.0,0.0,5.4,23.0,11.4,Africa,8.48,679
+Ain Shams University,Egypt,eg,2023,0.0,0.0,0.0,4.4,31.3,13.6,Africa,8.5,675
+Alexandria University,Egypt,eg,2023,11.7,0.0,0.0,2.5,31.0,13.9,Africa,9.26,608
+Amirkabir University of Technology,Iran,ir,2023,0.0,0.0,9.3,0.0,26.7,12.2,Asia,8.42,683
+Asia University,China-Taiwan,tw,2023,0.0,0.0,6.6,1.4,24.8,22.8,Asia,8.84,645
+Auburn University,United States,us,2023,0.0,0.0,0.0,7.0,29.1,14.5,North America,8.67,665
+Bangor University,United Kingdom,gb,2023,10.5,0.0,9.3,4.5,16.3,22.0,Europe,9.27,606
+Baylor University,United States,us,2023,0.0,0.0,9.3,6.1,22.9,14.8,North America,9.14,615
+Beijing University of Posts and Telecommunications,China,cn,2023,0.0,0.0,9.3,0.0,31.0,13.0,Asia,9.36,598
+Brescia University,Italy,it,2023,0.0,0.0,6.6,3.8,24.0,20.5,Europe,8.93,638
+Chang Gung University,China-Taiwan,tw,2023,0.0,0.0,0.0,2.0,32.7,23.0,Asia,9.24,609
+Changzhou University,China,cn,2023,0.0,0.0,9.3,1.4,25.6,11.7,Asia,8.43,682
+Charles Darwin University,Australia,au,2023,0.0,0.0,6.6,3.7,17.8,32.8,Oceania,8.9,642
+Chiang Mai University,Thailand,th,2023,0.0,0.0,6.6,4.1,28.6,12.8,Asia,9.14,615
+Chiba University,Japan,jp,2023,0.0,0.0,0.0,10.0,26.9,13.2,Asia,8.7,660
+China Medical University (Shenyang),China,cn,2023,0.0,0.0,0.0,2.0,32.4,18.3,Asia,8.71,659
+China University of Mining & Technology-Beijing,China,cn,2023,0.0,0.0,6.6,0.0,28.6,17.4,Asia,8.78,651
+Chongqing Medical University,China,cn,2023,0.0,0.0,0.0,2.0,37.0,14.2,Asia,9.22,610
+Chonnam National University,South Korea,kr,2023,0.0,0.0,0.0,7.7,30.7,14.7,Asia,9.15,614
+Clemson University,United States,us,2023,0.0,0.0,0.0,8.6,27.2,15.3,North America,8.69,661
+Czech University of Life Sciences Prague,Czech Republic,cz,2023,0.0,0.0,6.6,3.5,20.1,23.8,Europe,8.42,683
+Dalian Maritime University,China,cn,2023,0.0,0.0,9.3,1.4,28.0,12.6,Asia,9.0,633
+Edith Cowan University,Australia,au,2023,0.0,0.0,6.6,2.5,23.0,23.7,Oceania,8.79,647
+Ewha Womans University,South Korea,kr,2023,0.0,0.0,6.6,5.0,25.9,14.4,Asia,8.94,637
+Fujian Agriculture and Forestry University,China,cn,2023,0.0,0.0,0.0,10.5,27.6,11.7,Asia,8.79,647
+Fujian Medical University,China,cn,2023,0.0,0.0,0.0,2.0,35.3,14.5,Asia,8.91,640
+Fujian Normal University,China,cn,2023,0.0,0.0,6.6,4.5,25.7,9.8,Asia,8.34,696
+Guizhou University,China,cn,2023,0.0,0.0,0.0,3.2,36.3,11.8,Asia,9.08,627
+Harbin Medical University,China,cn,2023,0.0,0.0,0.0,1.4,30.2,20.8,Asia,8.4,688
+Hasselt University,Belgium,be,2023,0.0,0.0,9.3,4.1,18.6,26.0,Europe,9.0,633
+Henan Normal University,China,cn,2023,0.0,0.0,6.6,4.4,26.0,9.4,Asia,8.34,696
+Hong Kong Baptist University,China-Hong Kong,hk,2023,0.0,0.0,6.6,6.9,25.0,16.3,Asia,9.33,602
+Indian Institute of Technology Kharagpur,India,in,2023,0.0,0.0,6.6,0.0,28.9,12.7,Asia,8.37,692
+Indian Institute of Technology Delhi,India,in,2023,0.0,0.0,0.0,5.4,30.0,13.1,Asia,8.39,689
+INHA University,South Korea,kr,2023,0.0,0.0,6.6,3.8,25.6,15.2,Asia,8.72,658
+Kitasato University,Japan,jp,2023,0.0,13.8,0.0,5.2,18.6,10.2,Asia,8.54,673
+Konkuk University,South Korea,kr,2023,0.0,0.0,6.6,4.8,25.7,13.7,Asia,8.79,647
+Liverpool John Moores University,United Kingdom,gb,2023,0.0,0.0,6.6,8.0,21.3,12.4,Europe,8.42,683
+Loughborough University,United Kingdom,gb,2023,0.0,0.0,6.6,4.3,26.7,16.1,Europe,9.13,621
+Mahidol University,Thailand,th,2023,0.0,0.0,0.0,5.6,33.8,14.7,Asia,9.35,600
+Mansoura University,Egypt,eg,2023,0.0,0.0,0.0,1.4,33.1,14.3,Africa,8.33,698
+Marche Polytechnic University,Italy,it,2023,0.0,0.0,9.3,3.4,21.1,19.2,Europe,8.68,662
+Medical University of Graz,Austria,at,2023,0.0,6.5,0.0,3.8,22.4,23.9,Europe,8.93,638
+Nanjing University of Chinese Medicine,China,cn,2023,0.0,0.0,6.6,5.1,27.0,13.3,Asia,9.07,628
+Nantong University,China,cn,2023,0.0,0.0,0.0,3.8,32.9,11.5,Asia,8.49,678
+National Polytechnic Institute,Mexico,mx,2023,0.0,0.0,0.0,4.3,32.4,14.1,North America,8.75,654
+National Sun Yat-Sen University,China-Taiwan,tw,2023,0.0,0.0,9.3,3.0,24.1,18.2,Asia,9.1,625
+National Taiwan University of Science and Technology,China-Taiwan,tw,2023,0.0,0.0,9.3,1.4,23.1,18.7,Asia,8.63,668
+Naval Medical University,China,cn,2023,0.0,0.0,6.6,6.7,27.0,12.3,Asia,9.29,604
+NOVA University Lisbon,Portugal,pt,2023,0.0,0.0,6.6,7.2,24.3,15.0,Portugal,9.12,623
+Osaka Metropolitan University,Japan,jp,2023,14.8,0.0,0.0,3.8,25.8,12.1,Asia,8.61,671
+Palacký University Olomouc,Czech Republic,cz,2023,0.0,0.0,6.6,6.6,21.8,20.5,Europe,9.05,631
+Polytechnic University of Turin,Italy,it,2023,0.0,0.0,0.0,5.9,28.0,17.8,Europe,8.56,672
+Pontifical Catholic University of Chile,Chile,cl,2023,0.0,0.0,0.0,9.4,29.6,13.4,South America,9.14,615
+San Diego State University,United States,us,2023,0.0,0.0,6.6,5.0,24.4,15.7,North America,8.77,653
+Semmelweis University,Hungary,hu,2023,0.0,0.0,9.3,6.9,22.1,10.7,Europe,8.73,656
+Shandong Agricultural University,China,cn,2023,0.0,0.0,9.3,5.2,25.4,11.6,Asia,9.14,615
+Shandong Normal University,China,cn,2023,0.0,0.0,9.3,1.4,29.2,11.6,Asia,9.14,615
+Shinshu University,Japan,jp,2023,0.0,0.0,9.3,6.1,20.4,12.0,Asia,8.36,694
+University at Albany (State University of New York),United States,us,2023,0.0,0.0,6.6,5.0,22.4,17.4,North America,8.54,673
+SUNY Downstate Health Sciences University,United States,us,2023,0.0,14.1,0.0,4.8,14.7,16.6,North America,8.38,690
+Taipei Medical University,China-Taiwan,tw,2023,0.0,0.0,0.0,2.9,29.6,19.2,Asia,8.42,683
+The University of Alabama - Tuscaloosa,United States,us,2023,0.0,0.0,0.0,7.2,29.0,14.3,North America,8.67,665
+The University of Texas at Arlington,United States,us,2023,0.0,0.0,6.6,4.1,23.2,16.3,North America,8.41,687
+Tokyo University of Science,Japan,jp,2023,11.7,0.0,6.6,5.7,20.4,10.2,Asia,8.73,656
+Umea University,Sweden,se,2023,0.0,0.0,0.0,9.7,29.1,15.5,Europe,9.31,603
+University of Arkansas for Medical Sciences,United States,us,2023,0.0,0.0,6.6,3.5,20.2,27.2,North America,8.78,651
+University of Campania Luigi Vanvitelli,Italy,it,2023,0.0,0.0,6.6,2.5,28.2,18.8,Europe,9.34,601
+Universitat Jaume I,Spain,es,2023,0.0,0.0,11.4,1.4,20.1,18.9,Europe,8.47,680
+University of Alaska - Fairbanks,United States,us,2023,0.0,0.0,9.3,8.7,16.1,22.4,North America,9.06,629
+University of Bremen,Germany,de,2023,0.0,0.0,0.0,14.3,24.6,12.2,Europe,9.0,633
+University of Castilla–La Mancha,Spain,es,2023,0.0,0.0,6.6,2.9,25.0,15.5,Europe,8.45,681
+University of Clermont Auvergne,France,fr,2023,0.0,0.0,6.6,4.5,25.5,13.6,Europe,8.68,662
+University of Delhi,India,in,2023,0.0,0.0,6.6,2.5,26.8,11.9,Asia,8.37,692
+University of Ferrara,Italy,it,2023,0.0,0.0,6.6,5.2,24.6,19.9,Europe,9.27,606
+University of Giessen,Germany,de,2023,0.0,0.0,6.6,5.7,26.5,12.0,Europe,8.96,636
+University of Greenwich,United Kingdom,gb,2023,16.6,0.0,6.6,4.3,16.0,13.2,Europe,8.36,694
+University of Haifa,Israel,il,2023,0.0,0.0,0.0,6.1,28.5,19.8,Asia,8.9,642
+University of Halle-Wittenberg,Germany,de,2023,0.0,0.0,0.0,12.2,23.7,11.5,Europe,8.33,698
+University of Health Sciences Turkey,Turkey,tr,2023,0.0,0.0,0.0,1.4,33.3,14.4,Europe,8.38,690
+University of Iceland,Iceland,is,2023,0.0,0.0,6.6,11.4,21.2,10.7,Europe,8.91,640
+University of Ljubljana,Slovenia,si,2023,0.0,0.0,0.0,4.5,33.2,15.2,Europe,9.06,629
+University of Luebeck,Germany,de,2023,0.0,0.0,13.2,6.6,19.2,10.4,Europe,8.84,645
+University of Luxembourg,Luxembourg,lu,2023,0.0,0.0,13.2,5.6,21.6,11.1,Europe,9.19,612
+University of New Hampshire,United States,us,2023,0.0,0.0,6.6,8.1,19.8,16.0,North America,8.5,675
+University of Oviedo,Spain,es,2023,0.0,0.0,6.6,6.3,25.8,13.5,Europe,9.09,626
+University of Plymouth,United Kingdom,gb,2023,0.0,0.0,9.3,7.8,19.4,18.3,Europe,9.13,621
+University of Santiago Compostela,Spain,es,2023,0.0,0.0,0.0,9.2,29.2,15.0,Europe,9.18,613
+University of Science - Malaysia,Malaysia,my,2023,0.0,0.0,0.0,2.9,33.1,14.3,Asia,8.63,668
+University of Seville,Spain,es,2023,0.0,0.0,0.0,5.5,34.3,13.3,Europe,9.29,604
+University of Siena,Italy,it,2023,0.0,0.0,6.6,6.6,23.4,18.9,Europe,9.21,611
+University of the Balearic Islands,Spain,es,2023,0.0,0.0,9.3,4.9,20.1,18.8,Europe,8.74,655
+University of Toledo,United States,us,2023,0.0,0.0,9.3,8.2,18.3,16.3,North America,8.79,647
+University of Trieste,Italy,it,2023,0.0,0.0,0.0,8.6,24.7,20.1,Europe,8.67,665
+University of Tromso,Norway,no,2023,0.0,0.0,6.6,6.1,26.5,15.2,Europe,9.36,598
+University of Ulsan,South Korea,kr,2023,0.0,0.0,0.0,5.6,31.5,15.9,Asia,9.01,632
+University of Zaragoza,Spain,es,2023,0.0,0.0,0.0,6.7,30.7,14.2,Europe,8.9,642
+Wayne State University,United States,us,2023,0.0,0.0,0.0,5.7,30.5,14.4,North America,8.68,662
+Wenzhou University,China,cn,2023,0.0,0.0,9.3,2.0,25.7,12.2,Asia,8.62,670
+Yanshan University,China,cn,2023,0.0,0.0,0.0,6.8,29.7,12.0,Asia,8.5,675
+Air Force Medical University,China,cn,2023,0.0,0.0,0.0,6.3,27.3,12.0,Asia,7.92,745
+Al-Azhar University,Egypt,eg,2023,0.0,0.0,0.0,2.0,30.7,13.3,Africa,7.87,751
+American University of Beirut,Lebanon,lb,2023,0.0,0.0,11.4,2.0,19.8,9.9,Asia,7.63,789
+Army Medical University,China,cn,2023,0.0,0.0,0.0,9.2,26.2,12.0,Asia,8.28,705
+Banaras Hindu University,India,in,2023,0.0,0.0,6.6,2.5,25.1,11.2,Asia,7.96,739
+Beijing Forestry University,China,cn,2023,0.0,0.0,0.0,3.7,30.1,14.0,Asia,8.16,710
+Bielefeld University,Germany,de,2023,0.0,0.0,6.6,4.2,24.0,10.9,Europe,8.05,726
+Brno University of Technology,Czech Republic,cz,2023,0.0,0.0,6.6,4.1,19.7,16.0,Europe,7.68,784
+Brunel University London,United Kingdom,gb,2023,0.0,0.0,6.6,2.0,23.1,16.2,Europe,7.96,739
+Catholic University of Korea,South Korea,kr,2023,0.0,0.0,0.0,2.5,28.6,13.7,Asia,7.59,796
+Changsha University of Science and Technology,China,cn,2023,0.0,0.0,9.3,0.0,24.4,9.8,Asia,7.72,779
+Chung-Ang University,South Korea,kr,2023,0.0,0.0,0.0,3.2,29.0,14.5,Asia,7.89,749
+Chungbuk National University,South Korea,kr,2023,0.0,0.0,6.6,2.5,23.4,14.8,Asia,7.98,736
+Chungnam National University,South Korea,kr,2023,0.0,0.0,0.0,2.5,30.1,15.7,Asia,8.09,718
+Copenhagen Business School,Denmark,dk,2023,0.0,0.0,9.3,0.0,18.5,10.1,Europe,6.57,934
+Donghua University,China,cn,2023,0.0,0.0,0.0,1.4,31.8,14.6,Asia,8.1,716
+Federal University of Parana,Brazil,br,2023,0.0,0.0,0.0,2.5,30.5,13.2,South America,7.92,745
+Federal University of Santa Catarina,Brazil,br,2023,0.0,0.0,0.0,3.7,28.5,12.4,South America,7.68,784
+Federal University of Sao Paulo,Brazil,br,2023,0.0,0.0,0.0,3.5,29.3,12.7,South America,7.83,758
+Foshan University,China,cn,2023,0.0,0.0,9.3,2.9,21.1,11.9,Asia,7.85,753
+Hacettepe University,Turkey,tr,2023,0.0,0.0,0.0,2.5,31.2,13.5,Europe,8.09,718
+Hebei University of Technology,China,cn,2023,0.0,0.0,0.0,1.4,31.5,12.3,Asia,7.81,761
+Heilongjiang University,China,cn,2023,0.0,0.0,13.2,1.4,18.7,9.1,Asia,7.57,798
+HSE University,Russia,ru,2023,0.0,0.0,0.0,0.0,26.7,13.0,Europe,6.64,921
+Indian Institute of Technology Madras,India,in,2023,0.0,0.0,0.0,2.9,29.0,12.5,Asia,7.63,789
+INSA Toulouse,France,fr,2023,0.0,0.0,11.4,4.5,11.8,22.2,Europe,7.76,768
+Istanbul Technical University,Turkey,tr,2023,0.0,0.0,6.6,2.5,25.9,11.6,Europe,8.16,710
+Jawaharlal Nehru University,India,in,2023,13.8,0.0,6.6,2.5,18.0,9.3,Asia,7.73,774
+Jeonbuk National University,South Korea,kr,2023,0.0,0.0,0.0,4.2,28.7,14.9,Asia,8.07,724
+Juntendo University,Japan,jp,2023,0.0,0.0,6.6,5.0,23.2,10.6,Asia,8.02,731
+Kent State University,United States,us,2023,0.0,0.0,9.3,3.8,19.2,12.8,North America,7.74,771
+Kindai University,Japan,jp,2023,0.0,0.0,9.3,5.4,20.6,10.0,Asia,8.06,725
+Massey University,New Zealand,nz,2023,0.0,0.0,0.0,4.5,25.8,16.7,Oceania,7.73,774
+Medical College of Wisconsin,United States,us,2023,0.0,0.0,0.0,8.7,26.5,11.4,North America,8.18,709
+Memorial University of Newfoundland,Canada,ca,2023,0.0,0.0,6.6,5.0,21.7,12.6,North America,7.92,745
+National Chung Hsing University,China-Taiwan,tw,2023,0.0,0.0,0.0,3.5,26.7,15.7,Asia,7.61,792
+National Yunlin University of Science and Technology,China-Taiwan,tw,2023,0.0,0.0,11.4,1.4,18.7,18.4,Asia,8.14,713
+New Jersey Institute of Technology,United States,us,2023,0.0,0.0,6.6,7.7,16.4,17.9,North America,7.93,744
+North China Electric Power University,China,cn,2023,0.0,0.0,0.0,0.0,33.5,12.5,Asia,7.95,741
+Norwegian University of Life Sciences,Norway,no,2023,0.0,0.0,6.6,6.1,18.5,17.4,Europe,7.98,736
+Nottingham Trent University,United Kingdom,gb,2023,0.0,0.0,6.6,1.4,21.8,16.4,Europe,7.6,795
+Novosibirsk State University,Russia,ru,2023,12.8,0.0,0.0,4.3,22.6,10.7,Europe,7.73,774
+Ohio University,United States,us,2023,12.8,0.0,0.0,8.4,17.2,14.1,North America,7.81,761
+Old Dominion University,United States,us,2023,0.0,0.0,6.6,6.7,19.5,14.4,North America,8.0,734
+Orebro University,Sweden,se,2023,0.0,0.0,6.6,3.0,21.6,18.4,Europe,8.08,721
+Polytechnic University of Catalonia,Spain,es,2023,0.0,0.0,0.0,5.3,25.6,14.6,Europe,7.64,788
+Polytechnic University of Madrid,Spain,es,2023,0.0,0.0,0.0,6.3,28.5,13.0,Europe,8.26,706
+Qufu Normal University,China,cn,2023,0.0,0.0,9.3,1.4,22.9,9.6,Asia,7.68,784
+Rutgers University-Newark,United States,us,2023,0.0,0.0,6.6,7.7,18.6,15.0,North America,8.08,721
+Shahid Beheshti University of Medical Sciences,Iran,ir,2023,0.0,0.0,0.0,3.2,29.4,12.7,Asia,7.79,765
+Shandong First Medical University,China,cn,2023,0.0,0.0,0.0,2.5,31.3,12.9,Asia,8.05,726
+Shantou University,China,cn,2023,0.0,0.0,0.0,4.8,26.8,13.8,Asia,7.7,783
+Shanxi University,China,cn,2023,0.0,0.0,0.0,6.9,28.3,10.6,Asia,8.1,716
+Sharif University of Technology,Iran,ir,2023,14.8,0.0,0.0,2.9,24.4,11.5,Asia,8.09,718
+Sichuan Agricultural University,China,cn,2023,0.0,0.0,0.0,4.8,30.3,10.2,Asia,8.04,728
+Skolkovo Institute of Science and Technology,Russia,ru,2023,0.0,0.0,9.3,8.9,17.3,9.3,Europe,8.03,730
+Southern Methodist University,United States,us,2023,10.5,0.0,6.6,3.5,16.2,15.3,North America,7.84,754
+Syracuse University,United States,us,2023,0.0,0.0,0.0,11.3,22.3,12.3,North America,7.95,741
+Taiyuan University of Technology,China,cn,2023,0.0,0.0,0.0,4.5,31.6,10.7,Asia,8.29,701
+Tarbiat Modares University,Iran,ir,2023,0.0,0.0,0.0,3.8,29.0,12.6,Asia,7.82,759
+Technical University of Braunschweig,Germany,de,2023,11.7,0.0,0.0,7.4,20.4,10.0,Europe,7.73,774
+The Open University,United Kingdom,gb,2023,0.0,0.0,6.6,9.1,18.6,11.1,Europe,7.97,738
+The Royal Veterinary College,United Kingdom,gb,2023,0.0,0.0,6.6,9.8,13.0,23.1,Europe,8.19,708
+Tilburg University,Netherlands,nl,2023,0.0,0.0,0.0,0.0,24.1,16.7,Europe,6.49,951
+Tokyo Medical and Dental University,Japan,jp,2023,0.0,0.0,0.0,8.2,24.4,14.8,Asia,8.0,734
+University of Engineering and Technology (UET),Pakistan,pk,2023,0.0,0.0,0.0,1.4,30.7,13.2,Asia,7.74,771
+University of Maryland - Baltimore County,United States,us,2023,0.0,0.0,6.6,9.6,16.3,16.1,North America,8.11,715
+University of Tennessee Health Science Center,United States,us,2023,0.0,0.0,9.3,4.8,20.2,10.8,North America,7.94,743
+Universitat de Lleida,Spain,es,2023,0.0,0.0,9.3,2.5,17.2,20.0,Europe,7.8,763
+Universiti Teknologi Malaysia,Malaysia,my,2023,0.0,0.0,6.6,0.0,26.6,11.8,Asia,7.82,759
+University of Brasília,Brazil,br,2023,0.0,0.0,0.0,5.0,27.7,12.1,South America,7.75,770
+University of Burgundy,France,fr,2023,0.0,0.0,0.0,5.5,27.4,15.7,Europe,8.15,712
+University of Crete,Greece,gr,2023,0.0,0.0,6.6,8.0,19.9,9.6,Europe,7.86,752
+University of Cyprus,Cyprus,cy,2023,0.0,0.0,6.6,2.0,20.9,19.4,Europe,7.84,754
+University of Extremadura,Spain,es,2023,0.0,0.0,6.6,3.2,23.2,15.2,Europe,8.12,714
+University of Hull,United Kingdom,gb,2023,13.8,0.0,0.0,6.1,17.7,19.4,Europe,8.08,721
+University of Idaho,United States,us,2023,0.0,0.0,6.6,7.5,16.8,15.4,North America,7.72,779
+University of Jinan,China,cn,2023,0.0,0.0,9.3,2.0,22.6,8.5,Asia,7.63,789
+University of Jyvaskyla,Finland,fi,2023,0.0,0.0,0.0,8.5,25.2,11.4,Europe,7.88,750
+University of La Laguna,Spain,es,2023,0.0,0.0,0.0,11.0,23.1,14.7,Europe,8.29,701
+University of Murcia,Spain,es,2023,0.0,0.0,0.0,5.7,26.0,13.8,Europe,7.72,779
+University of Nantes,France,fr,2023,0.0,0.0,6.6,8.1,21.1,11.3,Europe,8.29,701
+University of Oklahoma - Norman,United States,us,2023,0.0,0.0,0.0,4.5,26.9,13.9,North America,7.67,787
+University of Patras,Greece,gr,2023,0.0,0.0,6.6,3.5,23.3,10.5,Europe,7.73,774
+University of Regina,Canada,ca,2023,0.0,0.0,9.3,5.6,17.1,15.1,North America,7.91,748
+University of Stirling,United Kingdom,gb,2023,0.0,0.0,6.6,7.0,17.0,16.4,Europe,7.76,768
+University of Szeged,Hungary,hu,2023,0.0,9.2,0.0,2.9,21.7,10.2,Europe,7.78,766
+University of Tabriz,Iran,ir,2023,0.0,0.0,6.6,1.4,25.5,11.4,Asia,7.84,754
+University of Tartu,Estonia,ee,2023,0.0,0.0,0.0,10.0,24.5,11.4,Europe,8.04,728
+University of the Punjab,Pakistan,pk,2023,12.8,0.0,0.0,1.4,26.3,12.0,Asia,8.02,731
+University of the Sunshine Coast,Australia,au,2023,0.0,0.0,6.6,5.2,18.3,22.8,Oceania,8.3,700
+University of Udine,Italy,it,2023,0.0,0.0,6.6,3.2,19.9,16.7,Europe,7.61,792
+University of Wisconsin-Milwaukee,United States,us,2023,9.1,0.0,0.0,6.3,20.8,14.1,North America,7.74,771
+University of Wyoming,United States,us,2023,0.0,0.0,6.6,7.0,19.9,15.9,North America,8.29,701
+University Rovira i Virgili,Spain,es,2023,0.0,0.0,0.0,5.6,22.5,21.6,Europe,7.78,766
+Ural Federal University,Russia,ru,2023,0.0,0.0,0.0,2.5,31.8,13.7,Europe,8.23,707
+Vellore Institute of Technology,India,in,2023,0.0,0.0,0.0,0.0,32.1,13.8,Asia,7.8,763
+Waseda University,Japan,jp,2023,0.0,0.0,0.0,6.8,27.2,12.1,Asia,8.01,733
+Zhejiang Chinese Medical University,China,cn,2023,0.0,0.0,6.6,1.4,24.4,12.4,Asia,7.72,779
+Zhejiang Sci-Tech University,China,cn,2023,0.0,0.0,0.0,4.8,28.8,11.2,Asia,7.84,754
+AGH University of Krakow,Poland,pl,2023,0.0,0.0,0.0,1.4,26.7,11.2,Europe,6.74,898
+Ajou University,South Korea,kr,2023,0.0,0.0,0.0,2.5,24.3,14.9,Asia,6.85,882
+Aligarh Muslim University,India,in,2023,0.0,0.0,6.6,2.5,21.1,9.6,Asia,7.0,861
+Amherst College,United States,us,2023,24.6,0.0,0.0,4.4,7.5,21.4,North America,6.98,865
+Anhui University of Technology,China,cn,2023,0.0,0.0,9.3,0.0,20.2,9.8,Asia,6.88,876
+Ankara University,Turkey,tr,2023,0.0,0.0,0.0,3.8,26.1,11.4,Europe,7.12,846
+AUT University,New Zealand,nz,2023,0.0,0.0,6.6,2.7,20.5,14.9,Oceania,7.45,811
+Bournemouth University,United Kingdom,gb,2023,0.0,0.0,6.6,5.4,16.9,12.5,Europe,7.03,858
+Chengdu University of Technology,China,cn,2023,0.0,0.0,0.0,0.0,29.0,11.1,Asia,6.91,873
+China Pharmaceutical University,China,cn,2023,0.0,0.0,0.0,5.0,24.3,13.1,Asia,7.17,843
+Chongqing University of Posts and Telecommunications,China,cn,2023,0.0,0.0,6.6,0.0,23.1,10.3,Asia,6.97,866
+Colorado School of Mines,United States,us,2023,0.0,0.0,0.0,8.3,17.6,22.2,North America,7.4,817
+Cranfield University,United Kingdom,gb,2023,0.0,0.0,6.6,2.9,17.6,17.9,Europe,7.21,837
+Czech Technical University in Prague,Czech Republic,cz,2023,5.2,0.0,0.0,3.4,21.9,13.3,Europe,6.91,873
+Dongguk University,South Korea,kr,2023,0.0,0.0,0.0,2.0,25.4,13.3,Asia,6.81,887
+Federal University of Santa Maria,Brazil,br,2023,0.0,0.0,6.6,1.4,23.0,10.3,South America,7.23,835
+Federal University of Sao Carlos,Brazil,br,2023,0.0,0.0,0.0,4.4,25.5,11.2,South America,7.1,850
+Federal University of Viçosa,Brazil,br,2023,0.0,0.0,6.6,2.0,22.8,10.2,South America,7.3,828
+Fluminense Federal University,Brazil,br,2023,0.0,0.0,6.6,3.8,20.3,9.3,South America,7.07,852
+Fordham University,United States,us,2023,0.0,0.0,6.6,3.8,16.9,13.1,North America,6.77,892
+Free University of Bozen-Bolzano,Italy,it,2023,0.0,0.0,9.3,1.4,14.6,24.5,Europe,7.51,804
+Gachon University,South Korea,kr,2023,0.0,0.0,0.0,2.0,27.6,15.1,Asia,7.43,813
+The Graduate University for Advanced Studies,Japan,jp,2023,0.0,0.0,0.0,11.1,18.5,9.3,Asia,6.85,882
+Graz University of Technology,Austria,at,2023,0.0,0.0,0.0,5.6,19.7,19.3,Europe,6.99,863
+Guangzhou University of Chinese Medicine,China,cn,2023,0.0,0.0,0.0,2.0,26.9,11.0,Asia,6.88,876
+Gwangju Institute of Science and Technology,South Korea,kr,2023,0.0,0.0,0.0,5.5,17.6,22.5,Asia,6.87,880
+Hallym University,South Korea,kr,2023,0.0,0.0,0.0,3.5,23.2,14.2,Asia,6.76,894
+Hangzhou Normal University,China,cn,2023,0.0,0.0,0.0,2.9,26.6,11.1,Asia,7.01,859
+Hebei Medical University,China,cn,2023,0.0,0.0,0.0,0.0,28.4,16.7,Asia,7.35,822
+Homi Bhabha National Institute,India,in,2023,0.0,0.0,0.0,4.8,26.7,11.7,Asia,7.47,810
+Hunan Agricultural University,China,cn,2023,0.0,0.0,6.6,1.4,23.2,10.3,Asia,7.27,830
+Johannes Kepler University Linz,Austria,at,2023,0.0,0.0,0.0,6.3,18.9,18.8,Europe,6.92,870
+Kanazawa University,Japan,jp,2023,0.0,0.0,0.0,8.1,23.2,12.7,Asia,7.53,801
+Kangwon National University,South Korea,kr,2023,0.0,0.0,0.0,3.5,24.4,13.0,Asia,6.88,876
+Kaohsiung Medical University,China-Taiwan,tw,2023,0.0,0.0,0.0,0.0,27.5,20.2,Asia,7.52,802
+Keele University,United Kingdom,gb,2023,0.0,0.0,6.6,4.8,18.1,16.4,Europe,7.54,800
+Khalifa University,United Arab Emirates,ae,2023,0.0,0.0,6.6,1.4,23.9,10.7,Asia,7.45,811
+King Faisal University,Saudi Arabia,sa,2023,0.0,0.0,0.0,3.9,25.3,11.0,Asia,6.94,868
+Liaocheng University,China,cn,2023,0.0,0.0,6.6,1.4,22.7,9.3,Asia,7.07,852
+Liaoning University of Technology,China,cn,2023,0.0,0.0,18.6,0.0,10.6,12.6,Asia,7.1,850
+Lincoln University,New Zealand,nz,2023,0.0,0.0,6.6,5.0,13.0,26.3,Oceania,7.55,799
+Manipal Academy of Higher Education,India,in,2023,0.0,0.0,0.0,1.4,27.3,11.8,Asia,6.92,870
+Nagasaki University,Japan,jp,2023,10.5,0.0,0.0,4.1,21.8,11.5,Asia,7.38,818
+National Central University,China-Taiwan,tw,2023,0.0,0.0,0.0,3.8,22.9,15.2,Asia,6.86,881
+National Technical University of Athens,Greece,gr,2023,0.0,0.0,6.6,1.4,22.0,9.9,Europe,6.99,863
+Northeast Agricultural University,China,cn,2023,0.0,0.0,0.0,2.5,27.5,11.9,Asia,7.19,841
+Northeast Forestry University,China,cn,2023,0.0,0.0,0.0,1.4,27.7,12.5,Asia,7.07,852
+Northeast Normal University,China,cn,2023,0.0,0.0,0.0,2.9,26.9,10.5,Asia,7.01,859
+Northumbria University,United Kingdom,gb,2023,0.0,0.0,0.0,5.3,26.2,12.0,Europe,7.5,806
+Prince of Songkla University,Thailand,th,2023,0.0,0.0,6.6,1.4,22.9,10.3,Asia,7.21,837
+Qassim University,Saudi Arabia,sa,2023,0.0,0.0,0.0,0.0,27.9,12.0,Asia,6.78,891
+Qilu University of Technology,China,cn,2023,0.0,0.0,0.0,1.4,29.7,10.6,Asia,7.28,829
+Qingdao University of Science and Technology,China,cn,2023,0.0,0.0,0.0,0.0,28.4,11.1,Asia,6.79,889
+Royal Holloway - University of London,United Kingdom,gb,2023,0.0,0.0,0.0,9.5,19.3,16.0,Europe,7.36,821
+School for Advanced Studies in the Social Sciences,France,fr,2023,14.8,0.0,0.0,0.0,11.4,22.3,Europe,5.99,993
+Shanghai Normal University,China,cn,2023,0.0,0.0,0.0,8.1,22.8,9.4,Asia,7.12,846
+Shanghai Ocean University,China,cn,2023,0.0,0.0,0.0,2.5,24.5,14.8,Asia,6.88,876
+Southwest Petroleum University,China,cn,2023,0.0,0.0,0.0,2.0,28.7,11.1,Asia,7.25,834
+SRM INSTITUTE OF SCIENCE AND TECHNOLOGY,India,in,2023,0.0,0.0,0.0,1.4,29.4,12.7,Asia,7.43,813
+Suzhou University of Science and Technology,China,cn,2023,0.0,0.0,6.6,0.0,23.2,10.1,Asia,6.97,866
+The Education University of Hong Kong,China-Hong Kong,hk,2023,0.0,0.0,6.6,0.0,21.7,15.6,Asia,7.22,836
+The University of Tokushima,Japan,jp,2023,12.8,0.0,0.0,7.2,17.6,11.3,Asia,7.37,820
+The University of Waikato,New Zealand,nz,2023,0.0,0.0,6.6,2.5,18.8,18.0,Oceania,7.38,818
+Tianjin University of Technology,China,cn,2023,0.0,0.0,6.6,3.8,21.1,9.6,Asia,7.26,831
+Umm Al-Qura University,Saudi Arabia,sa,2023,0.0,0.0,0.0,0.0,30.2,13.0,Asia,7.34,824
+Union College,United States,us,2023,14.8,0.0,0.0,4.5,6.0,31.7,North America,6.75,896
+United Arab Emirates University,United Arab Emirates,ae,2023,0.0,0.0,0.0,5.2,25.1,11.0,Asia,7.16,844
+Paris-East Créteil University,France,fr,2023,0.0,0.0,6.6,3.2,20.5,9.4,Europe,7.0,861
+University of Veterinary Medicine - Vienna,Austria,at,2023,0.0,0.0,0.0,4.1,15.6,28.8,Europe,6.82,885
+University of Cagliari,Italy,it,2023,0.0,0.0,0.0,2.5,23.8,15.8,Europe,6.84,884
+University of Calabria,Italy,it,2023,0.0,0.0,6.6,0.0,21.0,16.7,Europe,7.19,841
+University of Canberra,Australia,au,2023,0.0,0.0,0.0,2.5,22.2,21.3,Oceania,7.07,852
+University of Eastern Piedmont,Italy,it,2023,0.0,0.0,6.6,3.5,17.8,19.3,Europe,7.51,804
+University of Girona,Spain,es,2023,0.0,0.0,0.0,4.4,21.3,19.8,Europe,7.12,846
+University of Jaen,Spain,es,2023,0.0,0.0,6.6,1.4,19.0,15.2,Europe,6.92,870
+University of Jordan,Jordan,jo,2023,0.0,0.0,6.6,3.2,22.2,10.1,Asia,7.41,816
+University of Kassel,Germany,de,2023,0.0,0.0,11.4,3.2,17.2,9.0,Europe,7.26,831
+University of Limerick,Ireland,ie,2023,0.0,0.0,9.3,3.5,20.0,9.6,Europe,7.52,802
+University of Louisville,United States,us,2023,0.0,0.0,0.0,5.0,26.0,13.8,North America,7.58,797
+University of Malaga,Spain,es,2023,0.0,0.0,0.0,4.3,26.4,13.4,Europe,7.48,809
+University of Messina,Italy,it,2023,0.0,0.0,0.0,2.9,25.9,16.6,Europe,7.42,815
+University of Missouri-Kansas City,United States,us,2023,0.0,0.0,6.6,3.4,18.9,14.8,North America,7.26,831
+University of Modena and Reggio Emilia,Italy,it,2023,0.0,0.0,0.0,2.0,25.9,17.5,Europe,7.33,826
+University of Mons,Belgium,be,2023,0.0,0.0,6.6,3.5,14.5,22.9,Europe,7.21,837
+University of Nebraska Medical Center,United States,us,2023,0.0,0.0,0.0,4.3,22.5,16.8,North America,7.04,857
+University of Oldenburg,Germany,de,2023,0.0,0.0,0.0,9.9,19.8,9.5,Europe,6.89,875
+University of Salerno,Italy,it,2023,0.0,0.0,0.0,2.5,26.1,16.3,Europe,7.35,822
+University of Salzburg,Austria,at,2023,0.0,0.0,6.6,2.0,18.5,19.2,Europe,7.34,824
+University Savoie Mont Blanc,France,fr,2023,0.0,0.0,0.0,8.0,17.9,16.4,Europe,6.82,885
+University of South China,China,cn,2023,0.0,0.0,0.0,1.4,26.8,11.5,Asia,6.79,889
+University of Texas at El Paso,United States,us,2023,0.0,0.0,6.6,6.7,16.9,14.6,North America,7.5,806
+University of Thessaly,Greece,gr,2023,0.0,0.0,6.6,3.2,21.8,9.9,Europe,7.31,827
+University of Wuppertal,Germany,de,2023,0.0,0.0,6.6,7.2,16.0,8.1,Europe,6.77,892
+University Putra Malaysia,Malaysia,my,2023,0.0,0.0,0.0,1.4,29.7,12.8,Asia,7.5,806
+Western Norway University of Applied Sciences,Norway,no,2023,0.0,0.0,9.3,3.2,15.9,14.5,Europe,7.13,845
+Wroclaw Medical University,Poland,pl,2023,0.0,0.0,6.6,0.0,21.5,14.9,Europe,7.11,849
+Wuhan University of Science and Technology,China,cn,2023,0.0,0.0,0.0,2.0,27.5,10.4,Asia,6.94,868
+Xi'an University of Architecture and Technology,China,cn,2023,0.0,0.0,0.0,0.0,28.5,11.1,Asia,6.81,887
+Yokohama City University,Japan,jp,2023,0.0,0.0,0.0,9.7,21.3,10.1,Asia,7.21,837
+Zagazig University,Egypt,eg,2023,0.0,0.0,0.0,0.0,29.1,12.5,Africa,7.07,852
+Adam Mickiewicz University,Poland,pl,2023,0.0,0.0,0.0,4.5,23.3,8.6,Europe,6.42,959
+Al Jouf University,Saudi Arabia,sa,2023,0.0,0.0,0.0,0.0,26.8,11.6,Asia,6.52,942
+Beijing Technology and Business University,China,cn,2023,0.0,0.0,0.0,1.4,25.6,12.8,Asia,6.68,911
+Beni-Suef University,Egypt,eg,2023,0.0,0.0,6.6,0.0,20.6,9.3,Africa,6.37,967
+Bond University,Australia,au,2023,0.0,0.0,6.6,2.0,13.7,20.5,Oceania,6.51,945
+Budapest University of Technology and Economics,Hungary,hu,2023,9.1,0.0,0.0,3.8,20.2,9.3,Europe,6.64,921
+Carlos III University of Madrid,Spain,es,2023,0.0,0.0,0.0,4.6,20.6,14.7,Europe,6.51,945
+Chengdu University,China,cn,2023,0.0,0.0,0.0,0.0,27.9,11.4,Asia,6.72,907
+China Three Gorges University,China,cn,2023,0.0,0.0,6.6,0.0,21.8,9.4,Asia,6.62,924
+City - University of London,United Kingdom,gb,2023,0.0,0.0,6.6,1.4,18.4,13.2,Europe,6.6,930
+Comenius University in Bratislava,Slovakia,sk,2023,0.0,0.0,0.0,4.8,22.4,9.9,Europe,6.43,958
+Dalian Medical University,China,cn,2023,0.0,0.0,0.0,1.4,23.9,15.2,Asia,6.58,931
+Dalian Polytechnic University,China,cn,2023,0.0,0.0,6.6,0.0,19.4,11.6,Asia,6.36,969
+Dublin City University,Ireland,ie,2023,0.0,0.0,6.6,4.1,18.6,8.7,Europe,6.73,901
+Ege University,Turkey,tr,2023,0.0,0.0,0.0,2.9,24.2,10.5,Europe,6.47,954
+Erciyes University,Turkey,tr,2023,0.0,0.0,6.6,0.0,21.8,9.8,Europe,6.66,913
+Federal University of Ceara,Brazil,br,2023,0.0,0.0,0.0,4.3,23.7,10.4,South America,6.64,921
+Federal University of Goiás,Brazil,br,2023,0.0,0.0,0.0,4.8,22.3,9.8,South America,6.4,964
+Federal University of Pernambuco,Brazil,br,2023,0.0,0.0,0.0,2.0,25.7,11.1,South America,6.65,916
+Ferdowsi University of Mashhad,Iran,ir,2023,0.0,0.0,0.0,1.4,24.9,10.8,Asia,6.34,974
+Gazi University,Turkey,tr,2023,0.0,0.0,0.0,2.0,25.2,10.9,Europe,6.53,940
+Gdansk University of Technology,Poland,pl,2023,0.0,0.0,6.6,0.0,20.5,12.9,Europe,6.71,908
+Guangdong University of Foreign Studies,China,cn,2023,0.0,0.0,6.6,0.0,15.9,8.1,Asia,5.31,998
+Guangxi Medical University,China,cn,2023,0.0,0.0,0.0,2.0,26.1,9.3,Asia,6.55,938
+Gyeongsang National University,South Korea,kr,2023,0.0,0.0,0.0,2.0,24.6,12.9,Asia,6.61,929
+Hebei University,China,cn,2023,0.0,0.0,0.0,2.0,26.4,9.8,Asia,6.66,913
+Henan University of Science and Technology,China,cn,2023,0.0,0.0,0.0,2.7,25.0,8.2,Asia,6.36,969
+Heriot-Watt University,United Kingdom,gb,2023,0.0,0.0,0.0,6.0,18.8,16.9,Europe,6.65,916
+Huaqiao University,China,cn,2023,0.0,0.0,0.0,5.6,23.3,9.5,Asia,6.73,901
+Indian Institute of Technology Kanpur,India,in,2023,0.0,0.0,0.0,3.5,23.5,10.2,Asia,6.42,959
+Indian Institute of Technology Roorkee,India,in,2023,0.0,0.0,0.0,0.0,26.1,11.2,Asia,6.34,974
+Iran University of Science & Technology,Iran,ir,2023,0.0,0.0,0.0,0.0,26.6,11.4,Asia,6.46,956
+Jiangsu University of Science and Technology,China,cn,2023,0.0,0.0,0.0,0.0,26.3,10.7,Asia,6.33,978
+Khon Kaen University,Thailand,th,2023,0.0,0.0,0.0,2.0,24.4,10.6,Asia,6.34,974
+Rey Juan Carlos University,Spain,es,2023,0.0,0.0,0.0,5.6,20.2,14.9,Europe,6.65,916
+Kumamoto University,Japan,jp,2023,0.0,0.0,0.0,5.9,20.7,12.3,Asia,6.55,938
+Linnaeus University,Sweden,se,2023,0.0,0.0,6.6,3.8,16.8,12.2,Europe,6.66,913
+London Business School,United Kingdom,gb,2023,0.0,0.0,6.6,0.0,9.7,21.7,Europe,5.43,995
+Loyola University Chicago,United States,us,2023,0.0,0.0,0.0,4.4,20.8,15.3,North America,6.57,934
+Manchester Metropolitan University,United Kingdom,gb,2023,0.0,0.0,0.0,4.8,22.2,10.0,Europe,6.4,964
+Medical University of Warsaw,Poland,pl,2023,0.0,0.0,0.0,2.9,23.3,13.4,Europe,6.58,931
+Metropolitan Autonomous University,Mexico,mx,2023,0.0,0.0,6.6,2.0,18.6,8.6,North America,6.3,988
+Montana State University - Bozeman,United States,us,2023,0.0,0.0,0.0,7.7,17.1,14.1,North America,6.37,967
+Montpellier Business School,France,fr,2023,0.0,0.0,11.4,0.0,10.5,7.6,Europe,5.14,1000
+National Research Nuclear University MEPhI (Moscow Engineering Physics Institute),Russia,ru,2023,9.1,0.0,0.0,3.5,19.9,9.1,Europe,6.5,948
+National University of Colombia,Colombia,co,2023,0.0,0.0,0.0,3.8,23.4,10.2,South America,6.46,956
+National University of Sciences and Technology Pakistan,Pakistan,pk,2023,0.0,0.0,0.0,0.0,26.8,11.6,Asia,6.52,942
+NHH - Norwegian School of Economics,Norway,no,2023,11.7,0.0,0.0,0.0,10.3,21.2,Europe,5.35,997
+Nicolaus Copernicus University,Poland,pl,2023,0.0,0.0,0.0,5.2,23.0,10.1,Europe,6.65,916
+Niigata University,Japan,jp,2023,0.0,0.0,0.0,3.8,22.4,10.3,Asia,6.27,990
+Quaid-i-Azam University,Pakistan,pk,2023,0.0,0.0,0.0,1.4,25.6,11.0,Asia,6.5,948
+Royal College of Surgeons - Ireland,Ireland,ie,2023,0.0,0.0,6.6,3.8,18.4,8.6,Europe,6.62,924
+Saitama University,Japan,jp,2023,13.8,0.0,0.0,7.1,12.7,13.7,Asia,6.71,908
+Sechenov University,Russia,ru,2023,0.0,0.0,0.0,3.9,23.8,10.4,Europe,6.58,931
+Shandong University of Finance and Economics,China,cn,2023,0.0,0.0,6.6,0.0,16.1,8.3,Asia,5.37,996
+Shanghai University of Finance and Economics,China,cn,2023,0.0,0.0,0.0,0.0,21.1,13.2,Asia,5.54,994
+Shanghai University of Traditional Chinese Medicine,China,cn,2023,0.0,0.0,0.0,0.0,25.6,14.0,Asia,6.52,942
+Shanxi Medical University,China,cn,2023,0.0,0.0,0.0,0.0,24.4,14.3,Asia,6.31,984
+Shihezi University,China,cn,2023,0.0,0.0,0.0,2.0,24.3,10.0,Asia,6.26,991
+Shiraz University of Medical Science,Iran,ir,2023,0.0,0.0,0.0,2.5,24.0,10.4,Asia,6.34,974
+Singapore University of Technology & Design,Singapore,sg,2023,0.0,0.0,9.3,4.3,15.5,8.0,Asia,6.62,924
+Southern Cross University,Australia,au,2023,0.0,0.0,0.0,7.3,15.1,21.9,Oceania,6.67,912
+SUNY College of Environmental Science and Forestry,United States,us,2023,0.0,0.0,6.6,5.9,9.3,20.3,North America,6.39,966
+SUNY Upstate Medical University,United States,us,2023,0.0,0.0,6.6,3.8,15.5,11.7,North America,6.35,972
+Swarthmore College,United States,us,2023,23.4,0.0,0.0,2.5,8.3,20.3,North America,6.53,940
+Tokyo University of Agriculture and Technology,Japan,jp,2023,0.0,0.0,0.0,6.9,17.3,15.8,Asia,6.42,959
+University of North Carolina at Greensboro,United States,us,2023,0.0,0.0,0.0,6.6,18.7,12.7,North America,6.33,978
+Universidad Andrés Bello,Chile,cl,2023,0.0,0.0,6.6,2.9,18.7,8.6,South America,6.5,948
+Universidad de Cadiz,Spain,es,2023,0.0,0.0,0.0,5.6,19.3,13.2,Europe,6.3,988
+Universidad Pablo de Olavide,Spain,es,2023,0.0,0.0,0.0,6.4,17.3,20.0,Europe,6.74,898
+Universidade Federal de Pelotas,Brazil,br,2023,0.0,0.0,6.6,1.4,19.2,8.8,South America,6.32,980
+University of Alcalá,Spain,es,2023,0.0,0.0,0.0,4.1,22.3,14.5,Europe,6.73,901
+University of Arkansas at Little Rock,United States,us,2023,0.0,0.0,0.0,0.0,21.4,20.4,North America,6.32,980
+University of Calcutta,India,in,2023,17.4,0.0,0.0,2.0,18.2,9.5,Asia,6.73,901
+University of Cantabria,Spain,es,2023,0.0,0.0,0.0,4.1,19.7,15.5,Europe,6.31,984
+University of Central Lancashire,United Kingdom,gb,2023,0.0,0.0,9.3,5.0,14.3,8.5,Europe,6.57,934
+University of Chieti-Pescara,Italy,it,2023,0.0,0.0,0.0,4.6,20.9,16.0,Europe,6.7,910
+University of Concepcion,Chile,cl,2023,0.0,0.0,0.0,5.9,22.7,10.1,South America,6.73,901
+University of Cordoba,Spain,es,2023,0.0,0.0,0.0,2.5,22.9,15.7,Europe,6.65,916
+University of Ghana,Ghana,gh,2023,0.0,0.0,0.0,5.0,22.4,9.9,Africa,6.47,954
+University of Hertfordshire,United Kingdom,gb,2023,0.0,0.0,6.6,3.7,16.7,9.5,Europe,6.35,972
+University of Lahore,Pakistan,pk,2023,0.0,0.0,0.0,1.4,25.0,10.8,Asia,6.36,969
+University of Lincoln,United Kingdom,gb,2023,0.0,0.0,0.0,7.0,16.8,15.6,Europe,6.32,980
+University of New England,Australia,au,2023,0.0,0.0,0.0,4.8,17.8,19.9,Oceania,6.51,945
+University of Novi Sad,Serbia,rs,2023,0.0,0.0,0.0,2.0,25.0,10.8,Europe,6.48,953
+University of Poitiers,France,fr,2023,10.5,0.0,0.0,5.2,17.9,10.9,Europe,6.76,894
+University of Portsmouth,United Kingdom,gb,2023,0.0,0.0,0.0,6.3,21.6,11.7,Europe,6.75,896
+University of Quebec Montreal,Canada,ca,2023,0.0,0.0,0.0,2.9,24.2,12.0,North America,6.62,924
+University of Sfax,Tunisia,tn,2023,0.0,0.0,0.0,2.0,24.3,10.5,Africa,6.31,984
+University of Sharjah,United Arab Emirates,ae,2023,0.0,0.0,0.0,1.4,24.8,10.7,Asia,6.31,984
+University of South Africa,South Africa,za,2023,13.8,0.0,0.0,0.0,20.3,9.7,Africa,6.41,963
+University of Southern Queensland,Australia,au,2023,0.0,0.0,0.0,3.0,20.7,19.9,Oceania,6.73,901
+University of Valladolid,Spain,es,2023,0.0,0.0,0.0,3.2,22.1,12.0,Europe,6.26,991
+Warsaw University of Technology,Poland,pl,2023,0.0,0.0,0.0,2.5,24.5,10.9,Europe,6.49,951
+Xiangtan University,China,cn,2023,0.0,0.0,0.0,3.2,25.3,10.4,Asia,6.74,898
+Xinjiang University,China,cn,2023,0.0,0.0,0.0,0.0,27.0,10.2,Asia,6.42,959
+Xuzhou Medical University,China,cn,2023,0.0,0.0,0.0,2.0,24.5,13.2,Asia,6.62,924
+Yangtze University,China,cn,2023,0.0,0.0,0.0,1.4,25.5,9.4,Asia,6.32,980
+Yeshiva University,United States,us,2023,0.0,0.0,6.6,8.3,9.6,16.7,North America,6.57,934
+Zhongnan University of Economics and Law,China,cn,2023,0.0,0.0,0.0,0.0,21.0,10.1,Asia,5.21,999

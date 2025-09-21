@@ -1,0 +1,501 @@
+name,region,region_code,year,Alumni,Award,HiCi,N&S,PUB,PCP,continent,total_score,rank
+Harvard University,United States,us,2015,100.0,100.0,100.0,100.0,100.0,76.6,North America,97.66,1
+Stanford University,United States,us,2015,40.7,89.6,80.1,70.1,70.6,53.8,North America,71.53,2
+Massachusetts Institute of Technology (MIT),United States,us,2015,68.2,80.7,60.6,73.1,61.1,68.0,North America,68.72,3
+University of California - Berkeley,United States,us,2015,65.1,79.4,66.1,65.6,67.9,56.5,North America,67.96,4
+University of Cambridge,United Kingdom,gb,2015,77.1,96.6,50.8,55.6,66.4,55.8,Europe,67.17,5
+Princeton University,United States,us,2015,53.3,93.4,57.1,43.0,42.4,70.3,North America,59.54,6
+California Institute of Technology,United States,us,2015,49.5,66.7,49.3,56.4,44.0,100.0,North America,58.23,7
+Columbia University,United States,us,2015,63.5,65.9,52.1,51.9,68.8,33.2,North America,57.41,8
+University of Chicago,United States,us,2015,59.8,86.3,49.0,42.9,49.8,42.0,North America,55.78,9
+University of Oxford,United Kingdom,gb,2015,49.7,54.9,52.3,51.9,70.9,43.1,Europe,55.28,10
+Yale University,United States,us,2015,47.6,50.4,51.0,58.8,63.0,37.8,North America,53.18,11
+University of California - Los Angeles,United States,us,2015,29.5,47.1,52.3,47.2,70.7,31.6,North America,49.57,12
+Cornell University,United States,us,2015,42.0,49.8,50.4,45.3,59.9,40.2,North America,49.3,13
+University of California - San Diego,United States,us,2015,19.2,35.5,56.6,55.1,62.9,36.6,North America,47.6,14
+University of Washington,United States,us,2015,21.2,31.6,53.0,51.7,71.9,29.3,North America,46.69,15
+Johns Hopkins University,United States,us,2015,37.7,33.6,44.0,44.9,70.2,28.8,North America,45.19,16
+University of Pennsylvania,United States,us,2015,31.6,33.8,49.6,39.6,67.7,37.4,North America,45.04,17
+University College London,United Kingdom,gb,2015,28.1,36.2,38.5,40.6,71.7,32.7,Europe,43.48,18
+University of California - San Francisco,United States,us,2015,0.0,39.9,46.8,53.5,59.5,34.9,North America,43.43,19
+Swiss Federal Institute of Technology Zurich,Switzerland,ch,2015,29.5,35.5,38.4,45.9,55.7,46.3,Europe,42.68,20
+The University of Tokyo,Japan,jp,2015,30.8,14.1,41.9,48.6,70.8,28.8,Asia,41.04,21
+University of Michigan-Ann Arbor,United States,us,2015,34.4,0.0,56.2,41.3,75.9,25.6,North America,40.68,22
+The Imperial College of Science - Technology and Medicine,United Kingdom,gb,2015,14.5,35.8,44.2,34.5,62.0,38.0,Europe,40.55,23
+University of Wisconsin - Madison,United States,us,2015,30.8,34.8,40.2,35.7,62.5,24.6,North America,40.18,24
+University of Toronto,Canada,ca,2015,19.9,17.2,38.8,38.6,79.1,29.3,North America,39.66,25
+Kyoto University,Japan,jp,2015,31.6,37.2,33.6,32.6,59.0,23.5,Asia,37.99,26
+New York University,United States,us,2015,28.1,31.9,35.2,40.3,56.2,23.3,North America,37.86,28
+Northwestern University,United States,us,2015,15.4,22.1,50.3,37.0,58.1,28.8,North America,37.92,27
+University of Illinois at Urbana-Champaign,United States,us,2015,29.9,36.2,34.9,32.4,55.5,28.6,North America,37.65,29
+University of Minnesota - Twin Cities,United States,us,2015,29.5,16.3,47.3,32.5,64.0,26.2,North America,37.59,30
+Duke University,United States,us,2015,15.4,14.9,50.2,39.0,61.7,23.9,North America,37.09,31
+Washington University in St. Louis,United States,us,2015,22.9,24.9,40.7,41.8,50.5,26.0,North America,36.47,32
+Rockefeller University,United States,us,2015,17.0,59.8,30.3,40.9,19.0,39.6,North America,35.66,33
+University of Colorado at Boulder,United States,us,2015,12.6,34.1,37.1,36.0,45.0,34.2,North America,35.12,34
+University of Copenhagen,Denmark,dk,2015,21.8,18.8,28.0,34.0,63.2,39.2,Europe,34.9,35
+Pierre and Marie Curie University - Paris 6,France,fr,2015,33.6,27.4,25.8,29.8,59.2,23.9,Europe,34.19,36
+The University of Texas at Austin,United States,us,2015,16.2,16.3,38.6,37.5,56.0,26.6,North America,33.96,37
+University of California - Santa Barbara,United States,us,2015,14.5,39.1,38.7,27.5,37.3,38.0,North America,33.77,38
+University of North Carolina at Chapel Hill,United States,us,2015,8.9,16.3,39.8,33.5,61.2,25.6,North America,33.61,39
+University of British Columbia,Canada,ca,2015,15.4,18.8,32.8,32.0,63.0,24.2,North America,33.28,40
+The University of Manchester,United Kingdom,gb,2015,18.5,32.6,27.1,26.1,56.2,25.6,Europe,32.81,42
+University of Paris-Sud (Paris 11),France,fr,2015,30.3,54.3,16.8,17.4,47.3,26.6,Europe,32.85,41
+University of Maryland - College Park,United States,us,2015,19.2,20.0,33.0,31.6,52.7,26.5,North America,32.03,43
+The University of Melbourne,Australia,au,2015,17.0,13.3,28.6,25.3,66.9,30.2,Oceania,31.54,44
+The University of Texas Southwestern Medical Center at Dallas,United States,us,2015,18.5,34.5,31.1,35.6,35.8,22.4,North America,31.49,45
+Heidelberg University,Germany,de,2015,19.9,25.3,23.7,29.4,51.7,34.2,Europe,31.43,46
+The University of Edinburgh,United Kingdom,gb,2015,20.5,24.9,25.8,30.5,51.9,25.9,Europe,31.26,47
+Karolinska Institute,Sweden,se,2015,22.4,26.6,24.8,23.5,50.8,37.4,Europe,31.12,48
+University of Southern California,United States,us,2015,0.0,31.7,35.6,22.1,53.2,20.3,North America,30.55,49
+University of California - Irvine,United States,us,2015,0.0,29.3,34.3,28.9,45.3,27.5,North America,30.31,50
+Technical University Munich,Germany,de,2015,34.8,21.6,22.3,23.2,48.3,32.3,Europe,29.79,51
+University of Munich,Germany,de,2015,25.6,19.1,20.3,28.9,50.7,32.6,Europe,29.62,52
+Vanderbilt University,United States,us,2015,15.4,29.0,28.4,21.8,51.0,19.0,North America,29.48,53
+University of Zurich,Switzerland,ch,2015,5.1,24.0,27.1,29.0,51.6,25.4,Europe,29.39,54
+King's College London,United Kingdom,gb,2015,21.2,21.0,29.5,18.2,54.3,25.6,Europe,29.28,55
+Utrecht University,Netherlands,nl,2015,22.9,20.0,29.1,25.4,46.0,26.9,Europe,29.08,56
+University of California - Davis,United States,us,2015,0.0,0.0,41.0,33.0,58.0,26.0,North America,29.0,57
+University of Geneva,Switzerland,ch,2015,27.1,28.2,21.4,27.6,38.1,29.4,Europe,28.71,58
+University of Oslo,Norway,no,2015,28.1,32.6,15.9,18.2,49.1,26.9,Europe,28.66,59
+Pennsylvania State University - University Park,United States,us,2015,10.3,0.0,41.6,31.6,53.4,22.4,North America,28.59,60
+Carnegie Mellon University,United States,us,2015,31.6,31.6,28.6,15.2,34.3,34.4,North America,28.54,62
+Purdue University - West Lafayette,United States,us,2015,13.6,23.1,27.7,25.1,49.0,22.4,North America,28.58,61
+Uppsala University,Sweden,se,2015,17.8,27.4,18.4,24.6,49.8,27.1,Europe,28.53,63
+McGill University,Canada,ca,2015,32.8,0.0,22.8,27.3,59.3,26.8,North America,27.84,65
+Rutgers - The State University of New Jersey - New Brunswick,United States,us,2015,10.3,18.8,34.5,24.8,44.6,22.9,North America,27.86,64
+University of Bristol,United Kingdom,gb,2015,7.3,16.3,25.7,32.4,45.5,29.3,Europe,27.64,66
+The Hebrew University of Jerusalem,Israel,il,2015,32.0,28.2,19.6,21.5,37.6,29.1,Asia,27.49,69
+The Ohio State University - Columbus,United States,us,2015,12.6,0.0,38.3,22.8,60.9,18.9,North America,27.55,67
+University of Helsinki,Finland,fi,2015,12.6,16.3,25.2,22.4,51.8,31.3,Europe,27.53,68
+University of Pittsburgh - Pittsburgh Campus,United States,us,2015,18.5,0.0,39.8,19.2,59.6,18.3,North America,27.4,70
+Ghent University,Belgium,be,2015,5.1,13.3,26.9,18.3,57.5,34.5,Europe,27.16,71
+Ecole Normale Superieure - Paris,France,fr,2015,48.9,28.0,6.2,19.5,26.4,60.5,Europe,26.96,72
+Aarhus University,Denmark,dk,2015,11.5,22.1,12.3,25.8,51.8,31.0,Europe,26.65,73
+Boston University,United States,us,2015,11.5,11.5,29.1,26.3,49.5,21.8,North America,26.61,74
+Brown University,United States,us,2015,14.5,13.3,26.2,25.1,43.6,32.8,North America,26.37,75
+University of Groningen,Netherlands,nl,2015,0.0,18.8,23.0,21.0,52.6,32.7,Europe,26.35,76
+Nagoya University,Japan,jp,2015,29.0,25.3,16.8,17.7,44.3,23.1,Asia,26.03,79
+Stockholm University,Sweden,se,2015,24.1,27.4,18.1,19.4,40.4,25.6,Europe,26.03,79
+Technion-Israel Institute of Technology,Israel,il,2015,23.5,37.6,15.2,18.3,33.3,28.2,Asia,26.05,78
+The Australian National University,Australia,au,2015,13.6,19.2,24.8,20.1,45.1,29.1,Oceania,26.11,77
+The University of Queensland,Australia,au,2015,12.6,0.0,22.0,24.0,63.2,29.3,Oceania,26.03,79
+Leiden University,Netherlands,nl,2015,17.8,9.4,25.7,22.0,46.9,32.9,Europe,25.87,82
+University of Florida,United States,us,2015,17.0,0.0,30.9,21.0,58.7,17.3,North America,25.55,83
+Rice University,United States,us,2015,16.2,21.7,28.1,22.8,29.2,34.3,North America,25.41,84
+Osaka University,Japan,jp,2015,8.9,0.0,31.6,26.7,51.7,21.7,Asia,25.06,85
+Moscow State University,Russia,ru,2015,41.4,33.0,0.0,7.7,46.4,31.3,Europe,24.69,86
+The University of Western Australia,Australia,au,2015,13.6,14.1,24.1,14.5,47.5,28.9,Oceania,24.29,88
+University of Basel,Switzerland,ch,2015,19.2,16.3,17.4,21.4,39.2,35.0,Europe,24.28,89
+University of Strasbourg,France,fr,2015,25.1,28.8,15.9,19.0,34.6,21.7,Europe,24.34,87
+KU Leuven,Belgium,be,2015,0.0,0.0,30.1,18.6,56.6,30.4,Europe,24.1,90
+University of Arizona,United States,us,2015,14.5,0.0,27.2,27.5,48.4,20.3,North America,24.1,90
+University of Warwick,United Kingdom,gb,2015,0.0,29.8,23.7,14.0,39.3,26.8,Europe,24.04,92
+Arizona State University,United States,us,2015,0.0,20.0,22.2,25.5,42.6,19.1,North America,23.97,93
+University of California - Santa Cruz,United States,us,2015,0.0,0.0,37.9,33.9,29.0,37.6,North America,23.92,94
+University of Utah,United States,us,2015,0.0,11.5,26.5,25.5,46.7,18.7,North America,23.91,95
+McMaster University,Canada,ca,2015,12.6,18.8,23.2,15.1,44.5,22.5,North America,23.83,96
+University of Bonn,Germany,de,2015,15.4,19.8,17.4,21.1,39.8,25.9,Europe,23.75,97
+VU University Amsterdam,Netherlands,nl,2015,0.0,0.0,27.8,18.0,55.5,33.3,Europe,23.59,98
+Michigan State University,United States,us,2015,8.9,0.0,30.7,21.8,50.6,18.9,North America,23.4,99
+Texas A&M University,United States,us,2015,0.0,0.0,34.3,22.7,49.5,20.9,North America,23.39,100
+Aix Marseille University,France,fr,2015,13.6,0.0,15.2,20.3,50.1,27.6,Europe,21.24,132
+Baylor College of Medicine,United States,us,2015,0.0,0.0,23.7,29.2,39.7,19.9,North America,20.51,137
+Case Western Reserve University,United States,us,2015,30.3,10.9,15.9,19.0,39.7,22.9,North America,22.42,116
+Emory University,United States,us,2015,0.0,0.0,28.4,22.0,51.3,18.0,North America,22.14,118
+Georgia Institute of Technology,United States,us,2015,12.6,0.0,30.3,22.4,43.2,28.1,North America,23.25,104
+Icahn School of Medicine at Mount Sinai,United States,us,2015,0.0,0.0,26.8,25.0,36.6,21.5,North America,19.83,146
+Indiana University Bloomington,United States,us,2015,10.3,21.6,18.5,21.9,39.6,20.2,North America,23.37,101
+London School of Economics and Political Science,United Kingdom,gb,2015,19.9,16.3,15.2,0.0,31.2,28.7,Europe,17.4,185
+Lund University,Sweden,se,2015,21.2,0.0,22.5,16.3,49.7,21.2,Europe,21.94,119
+Mayo Medical School,United States,us,2015,0.0,0.0,35.4,12.8,46.5,29.5,North America,21.89,121
+Monash University,Australia,au,2015,0.0,0.0,18.4,22.6,58.6,25.5,Oceania,22.47,114
+National University of Singapore,Singapore,sg,2015,0.0,0.0,19.3,20.3,59.5,32.2,Asia,23.04,109
+Norwegian University of Science and Technology - NTNU,Norway,no,2015,13.6,21.0,10.1,12.9,36.4,20.0,Europe,19.44,149
+Peking University,China,cn,2015,0.0,0.0,11.2,21.5,64.0,19.5,Asia,21.29,130
+Radboud University Nijmegen,Netherlands,nl,2015,16.2,0.0,12.3,19.3,50.4,32.2,Europe,21.24,132
+Seoul National University,South Korea,kr,2015,0.0,0.0,12.3,17.9,67.1,23.5,Asia,21.81,122
+Shanghai Jiao Tong University,China,cn,2015,0.0,0.0,12.6,10.6,68.5,23.0,Asia,20.64,135
+Swiss Federal Institute of Technology Lausanne,Switzerland,ch,2015,0.0,0.0,26.1,29.2,41.8,38.4,Europe,23.26,103
+Technical University of Denmark,Denmark,dk,2015,5.1,11.5,21.1,14.6,39.0,23.4,Europe,20.09,143
+The University of Glasgow,United Kingdom,gb,2015,7.3,0.0,24.9,18.5,42.1,22.9,Europe,20.12,142
+The University of New South Wales,Australia,au,2015,0.0,0.0,20.2,17.8,58.6,23.9,Oceania,21.71,124
+The University of Sheffield,United Kingdom,gb,2015,17.8,13.3,18.4,17.5,42.8,21.7,Europe,22.35,117
+The University of Texas M. D. Anderson Cancer Center,United States,us,2015,0.0,0.0,28.2,21.4,41.3,32.4,North America,21.42,128
+Tohoku University,Japan,jp,2015,14.5,0.0,23.9,21.0,52.2,21.6,Asia,23.03,110
+Tsinghua University,China,cn,2015,10.3,0.0,10.0,26.8,63.8,20.2,Asia,23.17,107
+Tufts University,United States,us,2015,18.5,16.3,20.1,15.4,34.9,25.7,North America,21.76,123
+Université libre de Bruxelles (ULB),Belgium,be,2015,19.9,26.6,11.3,11.8,32.7,30.4,Europe,21.51,127
+University of Alberta,Canada,ca,2015,11.5,0.0,23.9,19.2,54.2,22.5,North America,22.86,113
+University of Amsterdam,Netherlands,nl,2015,5.1,0.0,20.8,18.8,53.3,28.2,Europe,21.91,120
+University of Birmingham,United Kingdom,gb,2015,18.5,9.4,20.8,12.7,44.7,20.5,Europe,21.42,128
+University of California - Riverside,United States,us,2015,12.6,0.0,24.7,23.9,32.2,27.5,North America,20.17,141
+University of Frankfurt,Germany,de,2015,30.3,0.0,19.6,21.2,37.7,25.3,Europe,21.26,131
+University of Freiburg,Germany,de,2015,18.5,18.8,13.0,24.4,37.9,25.3,Europe,23.2,106
+University of Goettingen,Germany,de,2015,30.8,14.9,13.1,20.0,38.9,25.6,Europe,23.02,111
+University of Leeds,United Kingdom,gb,2015,17.0,0.0,18.4,18.4,42.5,19.8,Europe,19.54,148
+University of Liverpool,United Kingdom,gb,2015,17.0,13.3,14.9,18.6,41.2,22.5,Europe,21.55,126
+University of Massachusetts Amherst,United States,us,2015,13.6,0.0,32.0,16.9,35.5,23.2,North America,20.56,136
+University of Massachusetts Chan Medical School,United States,us,2015,0.0,20.0,15.9,24.9,27.4,23.9,North America,20.03,144
+University of Montreal,Canada,ca,2015,11.5,0.0,17.2,17.3,50.6,21.7,North America,20.34,140
+University of Muenster,Germany,de,2015,19.2,13.3,14.8,14.7,36.0,22.2,Europe,19.9,145
+University of Nottingham,United Kingdom,gb,2015,11.5,20.0,19.1,15.9,45.9,20.1,Europe,23.34,102
+University of Rochester,United States,us,2015,24.6,7.7,25.2,20.8,39.0,20.8,North America,23.08,108
+University of Sao Paulo,Brazil,br,2015,0.0,0.0,12.2,12.1,72.0,15.5,South America,20.81,134
+University of Southampton,United Kingdom,gb,2015,0.0,0.0,24.6,19.5,46.2,24.3,Europe,20.49,138
+University of Sydney,Australia,au,2015,14.5,0.0,9.6,18.1,64.7,25.3,Oceania,22.46,115
+University of Virginia,United States,us,2015,0.0,0.0,27.0,27.7,43.7,19.1,North America,21.59,125
+University of Wageningen,Netherlands,nl,2015,0.0,0.0,24.1,19.8,42.0,33.0,Europe,20.48,139
+University Paris Diderot - Paris 7,France,fr,2015,11.5,9.4,14.9,30.2,45.0,19.5,Europe,23.0,112
+Weizmann Institute of Science,Israel,il,2015,17.8,16.3,17.0,34.7,26.8,25.1,Asia,23.25,104
+Zhejiang University,China,cn,2015,0.0,0.0,7.1,13.5,68.5,19.9,Asia,19.81,147
+Cardiff University,United Kingdom,gb,2015,0.0,16.3,13.6,17.8,39.2,20.3,Europe,19.41,151
+Catholic University of Louvain,Belgium,be,2015,10.3,13.3,15.9,9.1,37.4,26.9,Europe,18.86,158
+Erasmus University Rotterdam,Netherlands,nl,2015,0.0,14.9,22.0,8.0,33.6,26.4,Europe,18.34,167
+Fudan University,China,cn,2015,0.0,0.0,12.2,13.1,56.1,21.5,Asia,18.43,165
+George Mason University,United States,us,2015,0.0,31.9,5.1,8.9,28.7,18.5,North America,16.77,195
+Hokkaido University,Japan,jp,2015,11.5,16.3,7.2,15.6,42.2,18.7,Asia,19.28,155
+Iowa State University,United States,us,2015,0.0,0.0,20.1,17.1,39.3,19.8,North America,17.28,189
+Joseph Fourier University (Grenoble 1),France,fr,2015,0.0,14.9,16.3,21.9,32.9,18.2,Europe,19.02,157
+King Abdulaziz University,Saudi Arabia,sa,2015,0.0,0.0,29.1,7.2,47.0,13.4,Asia,18.0,170
+King Saud University,Saudi Arabia,sa,2015,0.0,0.0,32.5,5.9,42.5,14.1,Asia,17.59,180
+Nanyang Technological University,Singapore,sg,2015,0.0,0.0,11.2,10.5,50.5,26.2,Asia,17.06,190
+National Taiwan University,China-Taiwan,tw,2015,11.5,0.0,13.9,11.6,55.5,19.4,Asia,19.29,154
+North Carolina State University - Raleigh,United States,us,2015,0.0,0.0,25.2,12.8,41.2,19.1,North America,17.75,174
+Oregon Health and Science University,United States,us,2015,0.0,0.0,20.8,22.1,34.6,22.4,North America,17.74,175
+Oregon State University,United States,us,2015,10.3,0.0,23.0,21.2,34.7,22.7,North America,19.08,156
+Queen Mary University of London,United Kingdom,gb,2015,17.8,0.0,18.1,13.7,32.1,20.7,Europe,16.63,197
+Sapienza University of Rome,Italy,it,2015,11.5,13.3,5.1,12.1,52.0,17.8,Europe,19.43,150
+Sun Yat-sen University,China,cn,2015,0.0,0.0,8.7,9.9,54.9,17.9,Asia,16.49,200
+Tel Aviv University,Israel,il,2015,0.0,0.0,20.7,14.8,48.1,26.4,Asia,19.36,152
+The Chinese University of Hong Kong,China-Hong Kong,hk,2015,0.0,14.1,15.1,5.2,43.1,22.0,Asia,17.7,176
+The University of Adelaide,Australia,au,2015,14.5,0.0,16.3,12.9,42.0,25.7,Oceania,18.26,169
+The University of Georgia,United States,us,2015,0.0,0.0,20.6,16.7,42.1,18.1,North America,17.69,177
+The University of Hong Kong,China-Hong Kong,hk,2015,0.0,0.0,17.5,14.2,43.9,22.5,Asia,17.37,186
+Tokyo Institute of Technology,Japan,jp,2015,12.6,0.0,15.9,15.3,37.8,24.0,Asia,17.46,183
+Trinity College Dublin,Ireland,ie,2015,10.3,13.3,12.3,13.1,31.0,19.0,Europe,16.87,193
+University of Barcelona,Spain,es,2015,0.0,0.0,15.1,11.7,51.6,18.7,Europe,17.55,181
+University of Bern,Switzerland,ch,2015,12.6,0.0,16.3,19.2,41.3,26.9,Europe,19.31,153
+University of Buenos Aires,Argentina,ar,2015,14.5,24.0,0.0,9.7,34.9,21.7,South America,17.34,187
+University of Cologne,Germany,de,2015,0.0,11.5,8.6,19.3,37.1,21.5,Europe,17.45,184
+University of Delaware,United States,us,2015,10.3,16.3,20.1,10.0,30.8,19.0,North America,18.37,166
+University of Exeter,United Kingdom,gb,2015,0.0,0.0,17.8,18.4,34.9,23.5,Europe,16.57,198
+University of Gothenburg,Sweden,se,2015,0.0,15.4,12.3,14.5,41.3,19.7,Europe,18.67,160
+University of Hamburg,Germany,de,2015,11.5,0.0,13.9,21.7,36.6,22.1,Europe,17.8,172
+University of Hawaii at Manoa,United States,us,2015,0.0,0.0,20.1,22.9,36.0,18.7,North America,17.67,178
+University of Illinois at Chicago,United States,us,2015,0.0,0.0,21.0,14.5,43.7,17.8,North America,17.62,179
+University of Iowa,United States,us,2015,0.0,0.0,20.3,18.8,44.7,17.5,North America,18.51,163
+Kiel University,Germany,de,2015,10.3,13.3,13.8,13.7,29.7,18.8,Europe,17.01,191
+University of Miami,United States,us,2015,0.0,0.0,22.0,14.7,39.5,14.8,North America,16.72,196
+University of Milan,Italy,it,2015,17.0,0.0,14.2,9.6,46.3,21.2,Europe,17.84,171
+University of Padua,Italy,it,2015,0.0,0.0,11.3,16.1,48.2,22.0,Europe,17.32,188
+University of Paris Descartes (Paris 5),France,fr,2015,11.5,9.4,12.2,13.5,40.1,15.7,Europe,17.76,173
+University of Pisa,Italy,it,2015,13.6,23.1,7.2,6.5,37.0,22.1,Europe,18.33,168
+University of Science and Technology of China,China,cn,2015,0.0,0.0,15.9,13.9,50.8,25.5,Asia,18.67,160
+University of Sussex,United Kingdom,gb,2015,0.0,22.4,15.2,12.1,30.3,26.4,Europe,18.64,162
+University of Tennessee - Knoxville,United States,us,2015,10.3,0.0,17.9,14.2,39.2,15.1,North America,16.8,194
+University of Tuebingen,Germany,de,2015,22.4,0.0,12.2,17.4,41.1,23.7,Europe,18.75,159
+University of Turin,Italy,it,2015,15.4,0.0,16.2,8.5,40.0,20.2,Europe,16.5,199
+University of Vienna,Austria,at,2015,13.6,0.0,15.9,21.1,36.5,23.9,Europe,18.45,164
+University of Wuerzburg,Germany,de,2015,19.2,0.0,18.9,15.0,33.3,21.1,Europe,17.47,182
+Virginia Commonwealth University,United States,us,2015,10.3,14.1,15.9,7.8,34.3,14.6,North America,16.91,192
+Autonomous University of Barcelona,Spain,es,2015,0.0,0.0,5.0,12.9,44.5,20.2,Europe,14.5,256
+Autonomous University of Madrid,Spain,es,2015,0.0,0.0,11.3,9.9,39.3,17.3,Europe,13.83,272
+Beijing Normal University,China,cn,2015,15.4,0.0,5.0,7.9,38.8,16.1,Asia,13.49,288
+Brandeis University,United States,us,2015,19.2,0.0,8.6,18.8,18.4,24.8,North America,13.56,285
+Charles University in Prague,Czech Republic,cz,2015,8.9,0.0,0.0,9.0,43.9,19.7,Europe,13.44,290
+City University of Hong Kong,China-Hong Kong,hk,2015,0.0,0.0,18.1,1.5,38.5,22.1,Asia,13.83,272
+Claude Bernard University Lyon 1,France,fr,2015,10.3,0.0,0.0,18.8,40.2,14.8,Europe,14.31,259
+Colorado State University,United States,us,2015,0.0,0.0,20.3,14.2,36.2,20.1,North America,16.15,210
+Complutense University of Madrid,Spain,es,2015,19.2,0.0,0.0,8.6,42.8,12.4,Europe,13.44,290
+Curtin University,Australia,au,2015,0.0,0.0,8.7,12.0,37.1,23.3,Oceania,13.89,270
+Dalhousie University,Canada,ca,2015,0.0,0.0,12.2,13.1,34.3,17.9,North America,13.71,279
+Dartmouth College,United States,us,2015,17.8,0.0,20.7,14.4,25.4,20.6,North America,15.94,215
+Delft University of Technology,Netherlands,nl,2015,11.5,0.0,8.6,18.1,38.9,21.7,Europe,16.44,202
+Durham University,United Kingdom,gb,2015,0.0,0.0,19.6,14.6,34.5,21.4,Europe,15.88,218
+Ecole Normale Superieure - Lyon,France,fr,2015,0.0,20.0,3.6,14.5,21.8,30.5,Europe,15.03,242
+Florida State University,United States,us,2015,0.0,0.0,14.6,16.2,37.9,19.4,North America,15.68,222
+Harbin Institute of Technology,China,cn,2015,0.0,0.0,8.7,5.4,48.7,15.2,Asia,14.08,264
+Huazhong University of Science and Technology,China,cn,2015,0.0,0.0,0.0,8.7,53.1,16.8,Asia,14.04,266
+Indiana University-Purdue University at Indianapolis,United States,us,2015,0.0,0.0,7.1,12.8,39.8,14.5,North America,13.39,294
+Jilin University,China,cn,2015,0.0,0.0,0.0,8.9,50.7,13.5,Asia,13.27,299
+Karlsruhe Institute of Technology (KIT),Germany,de,2015,0.0,0.0,12.0,14.9,37.2,20.3,Europe,14.85,247
+Korea Advanced Institute of Science and Technology,South Korea,kr,2015,0.0,0.0,8.3,14.1,38.8,28.7,Asia,15.11,241
+Korea University,South Korea,kr,2015,0.0,0.0,8.7,8.7,50.7,22.1,Asia,15.83,220
+KTH Royal Institute of Technology,Sweden,se,2015,0.0,14.9,3.6,10.3,38.3,24.2,Europe,15.84,219
+Kyushu University,Japan,jp,2015,0.0,0.0,13.1,12.3,44.2,17.5,Asia,15.67,223
+Laval University,Canada,ca,2015,0.0,0.0,15.0,8.6,36.7,16.1,North America,13.67,281
+Louisiana State University - Baton Rouge,United States,us,2015,0.0,0.0,13.6,14.3,33.4,14.6,North America,13.72,278
+Maastricht University,Netherlands,nl,2015,0.0,0.0,10.7,5.9,41.4,25.1,Europe,14.11,263
+Macquarie University,Australia,au,2015,0.0,0.0,18.1,13.1,33.6,25.1,Oceania,15.47,231
+Medical University of Vienna,Austria,at,2015,8.9,9.4,8.6,9.3,33.4,18.4,Europe,14.87,245
+Nanjing University,China,cn,2015,0.0,0.0,0.7,9.3,53.7,19.0,Asia,14.64,254
+National Autonomous University of Mexico,Mexico,mx,2015,12.6,0.0,3.3,8.5,47.7,24.0,North America,15.56,227
+National Tsing Hua University,China-Taiwan,tw,2015,12.6,0.0,5.1,12.9,32.6,21.1,Asia,13.49,288
+Newcastle University,United Kingdom,gb,2015,0.0,0.0,12.2,15.2,37.6,18.6,Europe,14.86,246
+Northeastern University,United States,us,2015,0.0,0.0,15.9,16.5,29.9,20.7,North America,14.53,255
+Paul Sabatier University (Toulouse 3),France,fr,2015,0.0,0.0,12.3,20.2,35.5,13.8,Europe,14.98,243
+Polytechnic Institute of Milan,Italy,it,2015,7.3,14.9,5.0,7.0,32.9,20.4,Europe,14.73,252
+Pompeu Fabra University,Spain,es,2015,0.0,0.0,5.0,19.7,26.4,33.6,Europe,13.58,284
+Queen's University,Canada,ca,2015,0.0,0.0,13.1,11.9,32.6,19.0,North America,13.42,292
+RWTH Aachen University,Germany,de,2015,0.0,0.0,16.3,6.3,40.6,21.6,Europe,14.8,250
+Simon Fraser University,Canada,ca,2015,0.0,0.0,12.2,13.2,32.7,18.9,North America,13.51,286
+Stony Brook University,United States,us,2015,0.0,0.0,14.8,18.4,36.0,16.7,North America,15.51,230
+Sungkyunkwan University,South Korea,kr,2015,0.0,0.0,0.0,11.1,47.0,21.4,Asia,13.76,276
+Swedish University of Agricultural Sciences,Sweden,se,2015,0.0,0.0,13.3,14.3,29.1,24.2,Europe,13.76,276
+The George Washington University,United States,us,2015,11.5,0.0,6.3,12.0,35.5,17.9,North America,13.7,280
+The Hong Kong University of Science and Technology,China-Hong Kong,hk,2015,0.0,0.0,17.4,9.2,31.9,24.3,Asia,14.13,261
+The University of Auckland,New Zealand,nz,2015,13.6,0.0,10.1,11.9,41.0,21.3,Oceania,16.09,213
+The University of Calgary,Canada,ca,2015,0.0,0.0,13.8,13.6,44.6,18.0,North America,16.2,208
+The University of Dundee,United Kingdom,gb,2015,0.0,0.0,16.8,16.9,24.5,20.2,Europe,13.66,282
+The University of New Mexico - Albuquerque,United States,us,2015,0.0,0.0,14.9,16.8,36.0,16.1,North America,15.15,240
+The University of Texas Health Science Center at Houston,United States,us,2015,0.0,15.4,13.9,11.3,31.9,16.8,North America,16.18,209
+Toulouse School of Economics,France,fr,2015,0.0,29.8,8.6,0.0,10.0,17.9,Europe,11.47,374
+TU Dresden,Germany,de,2015,0.0,0.0,10.7,14.6,40.8,21.7,Europe,15.39,235
+University at Buffalo - the State University of New York,United States,us,2015,0.0,0.0,13.1,9.3,37.5,15.3,North America,13.51,286
+University of Aberdeen,United Kingdom,gb,2015,0.0,13.3,12.2,12.5,31.3,21.2,Europe,15.98,214
+University of Alabama at Birmingham,United States,us,2015,0.0,0.0,18.1,11.2,40.4,15.3,North America,15.47,231
+University of Bergen,Norway,no,2015,0.0,0.0,10.7,16.5,36.7,20.1,Europe,14.79,251
+University of Bologna,Italy,it,2015,0.0,0.0,13.8,10.0,48.1,18.6,Europe,16.24,206
+University of Bordeaux,France,fr,2015,0.0,0.0,15.9,17.9,39.7,16.0,Europe,16.3,204
+University of Cape Town,South Africa,za,2015,18.5,0.0,12.2,11.5,37.3,20.8,Africa,16.13,212
+University of Cincinnati,United States,us,2015,0.0,0.0,22.6,9.2,37.9,15.0,North America,15.44,234
+University of East Anglia,United Kingdom,gb,2015,13.6,0.0,19.2,15.6,28.3,23.2,Europe,16.3,204
+University of Erlangen-Nuremberg,Germany,de,2015,0.0,0.0,15.9,14.5,39.7,21.9,Europe,16.21,207
+University of Florence,Italy,it,2015,0.0,0.0,15.2,10.1,38.8,18.5,Europe,14.67,253
+University of Guelph,Canada,ca,2015,0.0,0.0,17.5,10.4,31.8,19.4,North America,13.88,271
+University of Houston,United States,us,2015,0.0,0.0,17.3,13.4,35.9,20.2,North America,15.34,236
+University of Innsbruck,Austria,at,2015,0.0,9.4,14.8,18.6,24.1,25.2,Europe,15.9,216
+University of Kansas,United States,us,2015,11.5,0.0,11.3,14.1,39.2,14.7,North America,15.54,229
+University of Kentucky,United States,us,2015,10.3,0.0,3.6,12.1,39.4,13.6,North America,13.41,293
+University of Lausanne,Switzerland,ch,2015,0.0,0.0,14.9,22.0,33.2,21.2,Europe,16.14,211
+University of Leicester,United Kingdom,gb,2015,0.0,0.0,14.6,18.5,31.0,20.0,Europe,14.82,249
+University of Leipzig,Germany,de,2015,11.5,13.3,0.0,9.3,33.8,18.6,Europe,14.29,260
+University of Liege,Belgium,be,2015,7.3,0.0,10.1,13.5,30.8,23.5,Europe,13.96,269
+University of Lisbon,Portugal,pt,2015,0.0,8.1,5.0,12.5,45.0,23.3,Portugal,16.45,201
+University of Lorraine,France,fr,2015,11.5,16.3,0.0,9.8,32.9,18.8,Europe,14.83,248
+University of Mainz,Germany,de,2015,0.0,7.7,8.9,15.9,35.2,20.1,Europe,15.55,228
+University of Marburg,Germany,de,2015,10.3,0.0,14.3,13.4,28.5,17.1,Europe,13.98,268
+University of Maryland - Baltimore,United States,us,2015,0.0,0.0,19.1,13.6,37.1,16.5,North America,15.61,226
+University of Montpellier,France,fr,2015,10.3,0.0,6.3,17.7,35.9,14.1,Europe,14.42,257
+University of Nebraska - Lincoln,United States,us,2015,17.0,0.0,16.8,11.6,33.4,16.7,North America,15.73,221
+University of Notre Dame,United States,us,2015,12.6,0.0,17.5,13.9,31.8,20.0,North America,15.9,216
+University of Otago,New Zealand,nz,2015,0.0,0.0,12.2,10.1,34.1,27.1,Oceania,13.99,267
+University of Ottawa,Canada,ca,2015,0.0,0.0,8.6,14.9,44.0,19.5,North America,15.45,233
+University of South Carolina - Columbia,United States,us,2015,0.0,0.0,16.8,8.4,35.9,16.1,North America,13.83,272
+University of South Florida,United States,us,2015,0.0,0.0,16.3,10.4,40.2,18.5,North America,15.23,238
+University of Southern Denmark,Denmark,dk,2015,0.0,0.0,7.2,11.9,37.6,19.8,Europe,13.32,296
+University of Stuttgart,Germany,de,2015,18.5,0.0,10.1,12.2,26.7,16.3,Europe,13.28,298
+University of Tehran,Iran,ir,2015,12.6,0.0,10.0,0.0,40.0,21.0,Asia,13.36,295
+University of the Witwatersrand,South Africa,za,2015,18.5,0.0,7.1,15.8,33.0,19.5,Africa,14.98,243
+University of Tsukuba,Japan,jp,2015,0.0,19.6,5.8,10.4,34.7,15.6,Asia,15.66,224
+University of Victoria,Canada,ca,2015,0.0,0.0,17.2,11.3,29.7,19.9,North America,13.63,283
+University of Waterloo,Canada,ca,2015,0.0,0.0,14.6,13.8,42.2,22.0,North America,16.32,203
+University of Wollongong,Australia,au,2015,0.0,0.0,17.4,9.2,32.0,24.0,Oceania,14.12,262
+University of York,United Kingdom,gb,2015,0.0,0.0,13.9,15.2,32.5,20.4,Europe,14.36,258
+Virginia Polytechnic Institute and State University,United States,us,2015,11.5,0.0,11.4,11.4,40.9,17.4,North America,15.63,225
+Vrije Universiteit Brussel (VUB),Belgium,be,2015,13.6,0.0,5.0,10.0,31.3,26.9,Europe,13.31,297
+Western University,Canada,ca,2015,0.0,0.0,5.1,13.5,41.5,18.0,North America,13.82,275
+Xian Jiao Tong University,China,cn,2015,0.0,0.0,8.7,7.7,50.1,18.9,Asia,15.19,239
+Yeshiva University,United States,us,2015,0.0,0.0,6.3,21.7,31.5,21.6,North America,14.06,265
+Yonsei University,South Korea,kr,2015,0.0,0.0,8.6,4.9,52.1,21.4,Asia,15.26,237
+Aalborg University,Denmark,dk,2015,0.0,0.0,11.2,4.6,30.4,16.8,Europe,10.92,394
+Beihang University,China,cn,2015,0.0,0.0,8.6,3.9,40.3,16.5,Asia,12.21,340
+Brigham Young University,United States,us,2015,8.9,0.0,12.2,8.4,26.3,12.9,North America,11.56,371
+Central South University,China,cn,2015,0.0,0.0,7.1,2.1,47.7,16.4,Asia,13.02,309
+Chalmers University of Technology,Sweden,se,2015,0.0,0.0,8.9,10.7,29.7,19.9,Europe,11.85,354
+Chiba University,Japan,jp,2015,0.0,0.0,10.0,9.7,29.1,16.4,Asia,11.4,377
+China Agricultural University,China,cn,2015,0.0,0.0,0.0,13.9,39.7,17.2,Asia,12.44,331
+China Medical University,China-Taiwan,tw,2015,0.0,0.0,13.6,2.1,31.3,23.2,Asia,11.72,363
+City University of New York City College,United States,us,2015,31.2,0.0,5.1,6.9,18.0,19.1,North America,11.03,391
+Dalian University of Technology,China,cn,2015,0.0,0.0,5.0,5.0,41.8,16.9,Asia,12.05,350
+Deakin University,Australia,au,2015,0.0,0.0,0.0,8.6,35.4,21.0,Oceania,10.9,397
+Drexel University,United States,us,2015,0.0,0.0,12.3,10.3,29.5,19.2,North America,12.34,335
+Ecole Polytechnique,France,fr,2015,21.8,0.0,5.1,10.9,25.6,22.0,Europe,12.7,324
+Eindhoven University of Technology,Netherlands,nl,2015,0.0,0.0,12.3,9.2,31.1,22.5,Europe,12.77,322
+ESPCI ParisTech,France,fr,2015,7.3,18.8,0.0,10.3,15.0,29.3,Europe,12.48,330
+Federal University of Rio de Janeiro,Brazil,br,2015,0.0,0.0,0.0,6.1,40.6,19.9,South America,11.33,381
+Flinders University,Australia,au,2015,15.4,0.0,5.1,5.1,29.1,22.1,Oceania,11.61,370
+Georgetown University,United States,us,2015,0.0,0.0,11.1,7.5,31.7,17.9,North America,11.85,354
+Griffith University,Australia,au,2015,0.0,0.0,3.6,8.2,37.1,19.6,Oceania,11.74,361
+Hannover Medical School,Germany,de,2015,0.0,0.0,8.7,7.9,31.4,16.8,Europe,11.28,383
+Hanyang University,South Korea,kr,2015,0.0,0.0,0.0,6.9,40.5,21.6,Asia,11.64,367
+Indian Institute of Science,India,in,2015,0.0,0.0,7.2,2.7,36.8,18.6,Asia,11.2,389
+Jagiellonian University,Poland,pl,2015,10.3,0.0,3.6,5.9,33.6,17.1,Europe,11.36,379
+James Cook University,Australia,au,2015,0.0,0.0,10.1,15.4,27.4,23.9,Oceania,12.97,312
+Keio University,Japan,jp,2015,0.0,0.0,10.1,12.2,32.5,13.4,Asia,12.3,336
+King Abdullah University of Science and Technology,Saudi Arabia,sa,2015,0.0,0.0,20.3,9.5,22.4,15.5,Asia,11.99,352
+Kobe University,Japan,jp,2015,14.5,0.0,5.1,11.5,30.8,15.1,Asia,12.44,331
+Kyung Hee University,South Korea,kr,2015,0.0,0.0,5.0,4.4,38.9,18.0,Asia,11.46,375
+Lancaster University,United Kingdom,gb,2015,0.0,0.0,13.9,7.4,30.1,19.2,Europe,12.2,342
+Lanzhou University,China,cn,2015,0.0,0.0,7.1,2.9,38.9,18.9,Asia,11.67,366
+Linkoping University,Sweden,se,2015,0.0,0.0,10.7,9.3,34.0,17.5,Europe,12.55,328
+London School of Hygiene & Tropical Medicine,United Kingdom,gb,2015,7.3,0.0,7.1,7.0,32.4,21.6,Europe,12.19,343
+Nankai University,China,cn,2015,0.0,0.0,5.0,5.6,36.9,14.2,Asia,10.92,394
+National and Kapodistrian University of Athens,Greece,gr,2015,0.0,0.0,10.6,4.4,38.9,19.7,Europe,12.75,323
+National Cheng Kung University (NCKU),China-Taiwan,tw,2015,0.0,0.0,10.1,4.9,40.7,17.2,Asia,12.86,319
+National Chiao Tung University,China-Taiwan,tw,2015,0.0,0.0,8.6,8.8,32.1,19.3,Asia,11.83,357
+Paris Dauphine University (Paris 9),France,fr,2015,20.5,26.6,3.6,0.0,12.7,24.2,Europe,13.05,307
+Pohang University of Science and Technology,South Korea,kr,2015,0.0,0.0,7.1,9.1,29.9,31.9,Asia,12.41,333
+Polytechnic University of Valencia,Spain,es,2015,0.0,0.0,10.4,8.9,32.4,14.7,Europe,11.81,359
+Queen's University Belfast,United Kingdom,gb,2015,17.8,0.0,0.0,10.1,31.4,17.6,Europe,11.84,356
+Rensselaer Polytechnic Institute,United States,us,2015,12.6,0.0,13.9,12.0,22.1,23.5,North America,13.21,302
+Saint Petersburg State University,Russia,ru,2015,26.7,0.0,0.0,6.7,29.7,17.4,Europe,11.69,364
+San Diego State University,United States,us,2015,0.0,0.0,14.3,10.1,24.2,16.2,North America,11.34,380
+Scuola Normale Superiore - Pisa,Italy,it,2015,0.0,0.0,7.2,6.1,17.2,57.2,Europe,11.82,358
+Shandong University,China,cn,2015,0.0,0.0,0.0,3.4,53.1,15.3,Asia,12.83,320
+Sichuan University,China,cn,2015,0.0,0.0,0.0,4.3,54.2,15.2,Asia,13.22,301
+South China University of Technology,China,cn,2015,0.0,0.0,7.1,5.1,40.7,15.5,Asia,12.13,347
+Southeast University,China,cn,2015,0.0,0.0,8.7,5.6,43.6,16.2,Asia,13.2,303
+Swinburne University of Technology,Australia,au,2015,0.0,0.0,11.3,10.7,22.3,22.6,Oceania,11.12,390
+Technical University of Berlin,Germany,de,2015,16.2,0.0,7.8,7.4,29.1,16.5,Europe,12.13,347
+Temple University,United States,us,2015,0.0,0.0,13.3,7.0,34.3,12.6,North America,12.18,344
+The Hong Kong Polytechnic University,China-Hong Kong,hk,2015,0.0,0.0,11.3,4.9,38.7,18.9,Asia,12.87,318
+The University of Newcastle - Australia,Australia,au,2015,0.0,0.0,11.1,5.6,33.0,22.4,Oceania,12.18,344
+The University of Reading,United Kingdom,gb,2015,0.0,0.0,14.3,8.4,26.7,18.5,Europe,11.73,362
+The University of Texas at Dallas,United States,us,2015,0.0,0.0,10.1,11.8,27.6,21.9,North America,12.09,349
+The University of Texas Health Science Center at San Antonio,United States,us,2015,0.0,0.0,20.1,8.5,26.5,15.4,North America,12.56,327
+Thomas Jefferson University,United States,us,2015,0.0,0.0,8.9,7.2,26.7,27.1,North America,11.27,384
+Tianjin University,China,cn,2015,0.0,0.0,0.0,1.5,46.8,17.8,Asia,11.44,376
+Tongji University,China,cn,2015,0.0,0.0,0.0,8.4,46.3,15.7,Asia,12.51,329
+Tulane University,United States,us,2015,0.0,0.0,12.2,8.7,26.1,15.0,North America,10.9,397
+Umea University,Sweden,se,2015,0.0,0.0,12.2,10.4,33.7,16.8,Europe,12.94,314
+Sao Paulo State University,Brazil,br,2015,0.0,0.0,0.0,6.6,44.5,21.8,South America,12.4,334
+University at Albany (State University of New York),United States,us,2015,0.0,0.0,13.1,8.7,25.6,18.4,North America,11.32,382
+University College Dublin,Ireland,ie,2015,0.0,0.0,10.7,9.7,34.1,18.0,Europe,12.7,324
+University of Antwerp,Belgium,be,2015,0.0,0.0,5.1,10.7,35.8,26.8,Europe,13.0,311
+University of Belgrade,Serbia,rs,2015,0.0,0.0,0.0,2.5,43.3,21.0,Europe,11.26,385
+Ruhr University Bochum,Germany,de,2015,0.0,0.0,13.3,7.4,34.9,18.5,Europe,12.97,312
+University of Campinas,Brazil,br,2015,0.0,0.0,3.6,2.9,41.2,20.2,South America,11.56,371
+University of Central Florida,United States,us,2015,0.0,0.0,13.6,10.4,28.6,16.6,North America,12.18,344
+University of Chile,Chile,cl,2015,7.3,0.0,0.0,11.1,33.0,17.1,South America,11.26,385
+University of Colorado at Denver,United States,us,2015,0.0,0.0,15.9,10.8,32.3,12.3,North America,13.03,308
+University of Connecticut,United States,us,2015,11.5,0.0,8.0,8.6,35.0,13.4,North America,12.81,321
+University of Duesseldorf,Germany,de,2015,11.5,0.0,6.1,9.6,31.5,17.0,Europe,12.29,338
+University of Duisburg-Essen,Germany,de,2015,0.0,0.0,8.6,9.7,30.6,16.1,Europe,11.39,378
+University of Giessen,Germany,de,2015,0.0,0.0,12.3,9.9,30.8,17.0,Europe,12.3,336
+University of Granada,Spain,es,2015,0.0,0.0,7.1,7.6,39.7,13.3,Europe,12.21,340
+University of Malaya,Malaysia,my,2015,0.0,0.0,5.0,0.0,43.9,21.6,Asia,11.94,353
+University of Manitoba,Canada,ca,2015,0.0,0.0,8.1,8.0,34.5,15.7,North America,11.69,364
+University of Missouri - Columbia,United States,us,2015,8.9,0.0,3.6,12.5,38.1,13.7,North America,13.1,306
+University of Montana - Missoula,United States,us,2015,5.1,0.0,15.9,13.9,17.5,17.8,North America,11.75,360
+University of Naples Federico II,Italy,it,2015,0.0,0.0,3.6,4.2,42.0,16.6,Europe,11.62,368
+University of New Hampshire - Durham,United States,us,2015,0.0,0.0,14.3,10.3,22.0,15.8,North America,10.9,397
+University of Oregon,United States,us,2015,8.9,0.0,10.1,14.8,27.3,18.3,North America,13.16,304
+University of Oulu,Finland,fi,2015,11.5,0.0,8.6,7.0,28.5,15.4,Europe,11.51,373
+University of Porto,Portugal,pt,2015,0.0,0.0,0.0,10.7,42.2,21.1,Portugal,12.69,326
+University of Saskatchewan,Canada,ca,2015,8.9,0.0,7.9,7.6,32.3,15.6,North America,12.01,351
+University of St Andrews,United Kingdom,gb,2015,10.3,0.0,3.8,17.5,29.3,20.8,Europe,13.23,300
+University of Tasmania,Australia,au,2015,0.0,0.0,10.1,15.1,28.9,22.9,Oceania,13.11,305
+University of Technology - Sydney,Australia,au,2015,0.0,0.0,14.3,3.9,28.5,19.1,Oceania,11.25,387
+University of Turku,Finland,fi,2015,0.0,0.0,6.3,8.2,33.0,17.1,Europe,11.21,388
+University of Twente,Netherlands,nl,2015,0.0,0.0,5.1,8.3,31.4,20.1,Europe,10.97,392
+University of Ulm,Germany,de,2015,0.0,0.0,12.3,12.6,30.9,17.4,Europe,12.9,315
+University of Valencia,Spain,es,2015,0.0,0.0,8.6,7.6,41.1,14.3,Europe,12.89,316
+University of Vermont,United States,us,2015,13.6,0.0,12.2,11.4,26.6,14.8,North America,12.88,317
+University of Warsaw,Poland,pl,2015,15.4,0.0,0.0,8.8,29.9,16.0,Europe,10.88,400
+University of Wyoming,United States,us,2015,0.0,0.0,8.6,14.4,23.3,16.9,North America,10.95,393
+Washington State University,United States,us,2015,0.0,0.0,17.3,8.5,31.0,16.6,North America,13.02,309
+Wayne State University,United States,us,2015,0.0,0.0,3.6,9.3,38.1,14.2,North America,11.62,368
+Wuhan University,China,cn,2015,0.0,0.0,0.0,2.5,45.6,13.0,Asia,10.92,394
+Xiamen University,China,cn,2015,0.0,0.0,5.5,9.2,39.4,14.7,Asia,12.29,338
+Aalto University,Finland,fi,2015,0.0,0.0,0.0,10.4,33.4,17.0,Europe,10.46,428
+Aristotle University of Thessaloniki,Greece,gr,2015,0.0,0.0,4.9,1.5,34.0,16.8,Europe,9.76,472
+Auburn University,United States,us,2015,0.0,0.0,8.6,6.3,28.2,13.3,North America,9.95,462
+Bar-Ilan University,Israel,il,2015,0.0,0.0,7.2,6.9,27.7,14.7,Asia,9.83,470
+Ben-Gurion University of the Negev,Israel,il,2015,0.0,0.0,3.6,5.6,32.9,16.4,Asia,10.06,455
+Bielefeld University,Germany,de,2015,0.0,0.0,11.8,8.6,24.8,14.0,Europe,10.44,429
+Boston College,United States,us,2015,0.0,0.0,8.6,14.1,22.3,15.0,North America,10.5,422
+Brunel University London,United Kingdom,gb,2015,0.0,0.0,12.2,3.6,23.7,15.5,Europe,9.45,489
+Cairo University,Egypt,eg,2015,19.2,0.0,0.0,3.9,31.0,16.5,Africa,10.55,419
+Capital Medical University,China,cn,2015,0.0,0.0,0.0,0.0,36.0,32.2,Asia,10.42,432
+Carleton University,Canada,ca,2015,0.0,0.0,12.2,5.5,26.8,16.0,North America,10.5,422
+Catholic University of Chile,Chile,cl,2015,0.0,0.0,3.6,8.0,30.8,15.6,South America,10.04,456
+Catholic University of Korea,South Korea,kr,2015,0.0,0.0,0.0,1.5,29.8,34.8,Asia,9.74,474
+Catholic University of the Sacred Heart,Italy,it,2015,0.0,0.0,3.6,7.0,29.8,18.1,Europe,9.89,466
+Chang Gung University,China-Taiwan,tw,2015,0.0,0.0,3.6,2.7,34.6,21.7,Asia,10.35,437
+Clemson University,United States,us,2015,0.0,0.0,6.3,7.8,26.3,14.4,North America,9.52,484
+East China University of Science and Technology,China,cn,2015,0.0,0.0,5.0,4.6,34.4,15.8,Asia,10.38,434
+Eotvos Lorand University,Hungary,hu,2015,13.6,0.0,10.1,7.0,23.5,13.7,Europe,10.85,401
+Ewha Womans University,South Korea,kr,2015,0.0,0.0,5.0,8.6,27.7,15.9,Asia,9.85,468
+Federal University of Minas Gerais,Brazil,br,2015,0.0,0.0,3.6,4.4,37.0,18.3,South America,10.83,403
+Federal University of Rio Grande do Sul,Brazil,br,2015,0.0,0.0,0.0,5.0,38.8,19.0,South America,10.66,411
+Florida International University,United States,us,2015,0.0,0.0,5.0,6.2,28.3,15.8,North America,9.48,488
+Hiroshima University,Japan,jp,2015,0.0,0.0,4.8,11.0,31.1,14.0,Asia,10.78,406
+Istanbul University,Turkey,tr,2015,13.6,0.0,0.0,3.4,34.1,17.2,Europe,10.58,416
+Kanazawa University,Japan,jp,2015,0.0,0.0,5.1,10.0,24.6,14.2,Asia,9.36,495
+Kansas State University,United States,us,2015,0.0,0.0,7.1,10.5,27.9,13.9,North America,10.49,424
+King Fahd University of Petroleum & Minerals,Saudi Arabia,sa,2015,0.0,0.0,21.1,4.6,19.9,17.1,Asia,10.83,403
+Kyungpook National University,South Korea,kr,2015,0.0,0.0,0.0,3.3,35.0,17.0,Asia,9.36,495
+Medical University of Graz,Austria,at,2015,0.0,9.4,3.6,4.4,23.4,21.4,Europe,10.3,440
+Medical University of South Carolina,United States,us,2015,0.0,0.0,7.2,3.3,29.7,19.7,North America,10.01,458
+MINES ParisTech,France,fr,2015,13.6,24.9,0.0,3.6,7.8,13.6,Europe,9.98,459
+Nanjing Medical University,China,cn,2015,0.0,0.0,0.0,3.9,34.9,29.7,Asia,10.73,408
+Nara Institute of Science and Technology,Japan,jp,2015,0.0,0.0,13.3,13.5,13.9,11.4,Asia,9.28,499
+National Sun Yat-Sen University,China-Taiwan,tw,2015,0.0,0.0,12.3,2.3,26.5,19.6,Asia,10.18,447
+Okayama University,Japan,jp,2015,0.0,0.0,3.6,9.0,28.3,11.7,Asia,9.35,497
+Oklahoma State University,United States,us,2015,0.0,0.0,8.6,4.6,27.6,13.6,North America,9.52,484
+Peking Union Medical College,China,cn,2015,0.0,0.0,0.0,10.8,33.6,17.1,Asia,10.59,414
+Polytechnic University of Catalonia,Spain,es,2015,0.0,0.0,5.0,9.3,27.9,14.0,Europe,9.84,469
+Pusan National University,South Korea,kr,2015,0.0,0.0,0.0,4.3,35.7,16.1,Asia,9.61,479
+Queensland University of Technology,Australia,au,2015,0.0,0.0,0.0,3.3,34.6,18.5,Oceania,9.43,490
+Rush University,United States,us,2015,0.0,0.0,10.7,6.7,24.9,16.6,North America,10.12,451
+Saint Louis University,United States,us,2015,0.0,11.5,5.1,5.0,24.2,11.8,North America,10.34,438
+Sharif University of Technology,Iran,ir,2015,15.4,0.0,3.6,0.0,29.1,15.3,Asia,9.61,479
+Soochow University,China,cn,2015,0.0,0.0,0.0,4.0,41.3,15.3,Asia,10.59,414
+SUNY Downstate Health Sciences University,United States,us,2015,0.0,15.4,5.1,6.7,15.3,17.3,North America,10.23,443
+Stellenbosch University,South Africa,za,2015,0.0,0.0,5.0,5.3,31.2,15.7,Africa,9.87,467
+Stockholm School of Economics,Sweden,se,2015,0.0,16.3,0.0,0.0,10.2,39.4,Europe,9.24,500
+Syracuse University,United States,us,2015,0.0,0.0,8.1,8.0,25.2,13.4,North America,9.6,481
+Technical University Darmstadt,Germany,de,2015,14.5,0.0,3.6,7.6,27.8,15.0,Europe,10.75,407
+Technical University of Braunschweig,Germany,de,2015,12.6,0.0,3.6,8.6,22.3,12.6,Europe,9.42,492
+Texas Tech University,United States,us,2015,0.0,0.0,5.1,3.3,31.6,15.1,North America,9.51,487
+The University of Texas Medical Branch at Galveston,United States,us,2015,0.0,0.0,13.9,5.5,21.3,13.8,North America,9.52,484
+The University of Tokushima,Japan,jp,2015,13.6,0.0,5.1,8.0,19.7,14.7,Asia,9.39,493
+Tokyo Medical and Dental University,Japan,jp,2015,0.0,0.0,3.6,9.2,23.9,23.2,Asia,9.66,477
+University College Cork,Ireland,ie,2015,0.0,0.0,13.1,7.5,25.3,14.4,Europe,10.62,412
+University of Alaska - Fairbanks,United States,us,2015,0.0,0.0,12.2,11.7,19.3,15.7,North America,10.21,444
+University of Arkansas at Fayetteville,United States,us,2015,0.0,0.0,12.2,6.1,24.4,14.1,North America,9.95,462
+University of Arkansas at Little Rock,United States,us,2015,0.0,0.0,10.7,2.1,24.4,19.9,North America,9.43,490
+University of Auvergne,France,fr,2015,0.0,0.0,7.1,10.5,25.0,16.1,Europe,10.13,450
+University of Bath,United Kingdom,gb,2015,0.0,0.0,5.1,11.7,27.9,19.1,Europe,10.85,401
+University of Bayreuth,Germany,de,2015,0.0,0.0,8.6,13.3,21.5,13.0,Europe,9.98,459
+University of Bremen,Germany,de,2015,0.0,0.0,0.0,14.1,29.1,15.7,Europe,10.21,444
+University of Coimbra,Portugal,pt,2015,0.0,0.0,0.0,7.2,32.9,16.3,Portugal,9.65,478
+University of Eastern Finland,Finland,fi,2015,0.0,0.0,10.7,5.7,28.8,15.3,Europe,10.57,417
+University of Essex,United Kingdom,gb,2015,19.2,0.0,8.6,1.5,20.7,19.9,Europe,10.07,453
+University of Ferrara,Italy,it,2015,0.0,0.0,10.1,5.9,24.9,21.4,Europe,10.32,439
+University of Genoa,Italy,it,2015,0.0,0.0,7.2,4.2,31.7,17.5,Europe,10.37,435
+University of Graz,Austria,at,2015,7.3,9.4,0.0,6.2,19.9,17.0,Europe,9.53,482
+University of Halle-Wittenberg,Germany,de,2015,0.0,6.7,3.6,9.4,25.9,14.0,Europe,10.52,420
+University of Hannover,Germany,de,2015,0.0,0.0,8.6,10.6,24.8,13.8,Europe,10.18,447
+University of Jena,Germany,de,2015,0.0,0.0,0.0,9.3,34.0,17.1,Europe,10.37,435
+University of Jyvaskyla,Finland,fi,2015,0.0,0.0,3.6,10.3,26.7,14.1,Europe,9.53,482
+University of Konstanz,Germany,de,2015,0.0,0.0,12.1,11.4,22.2,13.5,Europe,10.49,424
+University of KwaZulu-Natal,South Africa,za,2015,0.0,0.0,3.6,8.4,32.8,16.6,Africa,10.62,412
+University of Ljubljana,Slovenia,si,2015,0.0,0.0,0.0,7.7,35.1,14.2,Europe,9.98,459
+University of Maryland - Baltimore County,United States,us,2015,0.0,0.0,17.4,6.5,17.8,17.3,North America,10.07,453
+University of Milan - Bicocca,Italy,it,2015,0.0,0.0,5.0,5.6,30.9,21.4,Europe,10.44,429
+University of Nice Sophia Antipolis,France,fr,2015,0.0,0.0,3.6,16.3,26.2,12.7,Europe,10.49,424
+University of Oklahoma - Norman,United States,us,2015,0.0,0.0,5.1,10.0,28.0,14.0,North America,10.02,457
+University of Palermo,Italy,it,2015,0.0,0.0,6.3,6.6,28.2,14.8,Europe,9.7,475
+University of Parma,Italy,it,2015,0.0,0.0,13.6,2.1,26.7,19.6,Europe,10.44,429
+University of Pavia,Italy,it,2015,0.0,0.0,5.0,5.7,30.7,19.7,Europe,10.25,442
+University of Perugia,Italy,it,2015,0.0,0.0,3.6,7.5,29.3,18.5,Europe,9.93,464
+University of Quebec,Canada,ca,2015,0.0,0.0,0.0,9.8,33.3,16.8,North America,10.3,440
+University of Regensburg,Germany,de,2015,0.0,0.0,3.6,13.9,27.7,15.2,Europe,10.56,418
+University of Rennes 1,France,fr,2015,0.0,0.0,3.6,9.2,28.1,11.2,Europe,9.3,498
+University of Rhode Island,United States,us,2015,0.0,0.0,15.2,6.1,21.1,16.0,North America,10.08,452
+University of Roma - Tor Vergata,Italy,it,2015,0.0,0.0,0.0,8.8,33.7,19.2,Europe,10.42,432
+University of Rostock,Germany,de,2015,0.0,0.0,8.6,8.4,25.0,13.5,Europe,9.75,473
+University of Santiago Compostela,Spain,es,2015,0.0,0.0,7.1,6.1,31.1,13.2,Europe,10.18,447
+University of Science - Malaysia,Malaysia,my,2015,0.0,0.0,7.1,3.3,30.6,15.7,Asia,9.77,471
+University of Seville,Spain,es,2015,0.0,0.0,0.0,7.5,33.7,11.3,Europe,9.37,494
+University of Surrey,United Kingdom,gb,2015,0.0,0.0,8.6,4.9,27.0,18.0,Europe,9.9,465
+University of Szeged,Hungary,hu,2015,0.0,13.3,3.6,3.4,21.8,12.8,Europe,9.7,475
+University of the Basque Country,Spain,es,2015,0.0,0.0,3.6,7.1,36.1,13.5,Europe,10.71,409
+University of Trieste,Italy,it,2015,0.0,0.0,5.0,10.9,25.1,20.1,Europe,10.21,444
+University of Zaragoza,Spain,es,2015,0.0,0.0,7.6,5.1,33.3,13.1,Europe,10.51,421
+Utah State University,United States,us,2015,13.6,0.0,3.6,10.8,25.1,15.5,North America,10.81,405
+Vienna University of Technology,Austria,at,2015,0.0,0.0,0.0,12.2,28.8,22.9,Europe,10.49,424
+Wake Forest University,United States,us,2015,0.0,0.0,14.9,7.5,25.0,11.9,North America,10.67,410

@@ -1,0 +1,503 @@
+name,region,region_code,year,Alumni,Award,HiCi,N&S,PUB,PCP,continent,total_score,rank
+Harvard University,United States,us,2004,98.6,100.0,100.0,100.0,100.0,60.6,North America,95.92,1
+Stanford University,United States,us,2004,41.2,72.2,96.1,75.2,72.3,68.1,North America,74.09,2
+University of Cambridge,United Kingdom,gb,2004,100.0,93.4,56.6,58.5,70.2,73.2,Europe,73.06,3
+University of California - Berkeley,United States,us,2004,70.0,76.0,74.1,75.6,72.7,45.1,North America,71.19,4
+Massachusetts Institute of Technology (MIT),United States,us,2004,74.1,78.9,73.6,69.1,64.6,47.5,North America,69.4,5
+California Institute of Technology,United States,us,2004,59.3,66.5,64.8,66.7,53.2,100.0,North America,66.17,6
+Princeton University,United States,us,2004,61.0,76.8,65.4,52.1,46.8,67.3,North America,61.05,7
+University of Oxford,United Kingdom,gb,2004,64.4,59.1,53.1,55.3,65.2,59.0,Europe,58.88,8
+Columbia University,United States,us,2004,77.8,58.8,57.3,51.6,68.3,37.0,North America,58.68,9
+University of Chicago,United States,us,2004,72.2,81.9,55.3,46.6,54.1,32.7,North America,58.07,10
+Yale University,United States,us,2004,52.2,44.5,63.6,58.1,63.6,50.4,North America,56.22,11
+Cornell University,United States,us,2004,46.6,52.4,60.5,47.2,66.2,33.6,North America,53.28,12
+University of California - San Diego,United States,us,2004,17.8,34.7,63.6,59.4,67.2,47.9,North America,51.55,13
+The University of Tokyo,Japan,jp,2004,36.1,14.4,44.5,55.0,91.9,49.8,Asia,49.75,14
+University of Pennsylvania,United States,us,2004,35.6,35.1,61.2,44.6,72.6,34.0,North America,49.66,15
+University of California - Los Angeles,United States,us,2004,27.4,32.8,60.5,48.1,79.9,24.8,North America,49.48,16
+University of California - San Francisco,United States,us,2004,0.0,37.6,59.3,59.5,62.9,48.8,North America,48.74,17
+University of Wisconsin - Madison,United States,us,2004,43.1,36.3,55.3,48.0,69.2,19.0,North America,47.97,18
+University of Michigan - Ann Arbor,United States,us,2004,39.8,19.3,64.8,45.7,76.7,20.1,North America,47.29,19
+University of Washington,United States,us,2004,22.7,30.2,57.3,49.6,78.8,16.2,North America,47.07,20
+Kyoto University,Japan,jp,2004,39.8,34.1,40.0,37.2,77.1,46.4,Asia,46.3,21
+The Johns Hopkins University,United States,us,2004,48.7,28.3,43.7,52.6,71.7,14.2,North America,45.55,22
+The Imperial College of Science,United Kingdom,gb,2004,20.9,38.1,46.2,39.4,65.8,44.5,Europe,44.44,23
+University of Toronto,Canada,ca,2004,28.1,19.7,39.1,41.2,78.4,42.8,North America,42.77,24
+University College London,United Kingdom,gb,2004,30.8,32.9,41.0,41.0,61.1,42.6,Europe,42.54,25
+University of Illinois at Urbana-Champaign,United States,us,2004,41.7,37.4,46.2,36.0,58.2,17.8,North America,41.51,26
+Swiss Federal Institute of Technology Zurich,Switzerland,ch,2004,40.3,37.0,39.1,43.2,47.1,41.5,Europe,41.46,27
+Washington University in St. Louis,United States,us,2004,25.1,26.6,41.9,46.8,56.2,44.9,North America,41.3,28
+Rockefeller University,United States,us,2004,22.7,59.8,31.5,43.6,27.1,38.6,North America,38.53,29
+Northwestern University,United States,us,2004,21.8,19.3,47.9,35.8,57.2,37.0,North America,37.92,30
+Duke University,United States,us,2004,20.9,0.0,48.6,46.8,62.7,36.2,North America,37.33,31
+New York University,United States,us,2004,33.9,25.0,43.7,39.3,50.9,19.1,North America,37.08,32
+University of Minnesota,United States,us,2004,36.1,0.0,53.9,35.9,69.6,12.8,North America,36.77,33
+University of Colorado at Boulder,United States,us,2004,16.6,29.8,43.7,38.3,47.5,27.4,North America,36.26,34
+University of California - Santa Barbara,United States,us,2004,0.0,28.5,45.4,41.4,44.0,36.2,North America,35.48,35
+The University of Texas Southwestern Medical Center at Dallas,United States,us,2004,16.6,33.9,33.8,40.5,40.0,34.9,North America,34.79,37
+University of British Columbia,Canada,ca,2004,20.9,19.3,36.0,31.6,59.5,34.9,North America,34.86,36
+Vanderbilt University,United States,us,2004,12.6,30.2,37.1,23.8,50.2,41.7,North America,33.69,38
+Utrecht University,Netherlands,nl,2004,30.8,21.4,31.5,29.9,58.1,22.1,Europe,33.47,39
+The University of Texas at Austin,United States,us,2004,21.8,17.1,50.2,28.8,53.7,12.8,North America,33.42,40
+Pierre and Marie Curie University - Paris 6,France,fr,2004,35.7,23.9,23.1,24.7,56.7,32.6,Europe,32.51,41
+University of California - Davis,United States,us,2004,0.0,0.0,48.6,37.2,64.7,20.7,North America,32.17,42
+Pennsylvania State University - University Park,United States,us,2004,14.1,0.0,50.2,37.7,58.7,14.2,North America,32.15,43
+Rutgers,United States,us,2004,15.4,20.4,38.1,36.1,48.2,19.5,North America,32.05,44
+Technical University Munich,Germany,de,2004,43.1,24.1,27.6,20.4,50.0,32.0,Europe,31.93,45
+Karolinska Institute,Sweden,se,2004,30.8,27.8,32.7,21.6,49.8,21.5,Europe,31.61,46
+The University of Edinburgh,United Kingdom,gb,2004,22.7,17.1,27.6,36.7,49.1,31.6,Europe,31.53,47
+University of Paris Sud (Paris 11),France,fr,2004,33.3,34.2,21.4,21.3,46.8,31.2,Europe,31.19,48
+University of Pittsburgh,United States,us,2004,18.9,0.0,42.8,26.5,67.0,20.0,North America,31.15,50
+University of Southern California,United States,us,2004,0.0,27.3,41.9,23.0,53.5,20.5,North America,31.19,48
+University of Munich,Germany,de,2004,37.2,21.1,12.4,32.0,56.0,31.1,Europe,31.13,51
+University of Rochester,United States,us,2004,33.3,9.1,30.3,27.2,44.9,50.1,North America,30.64,52
+The Australian National University,Australia,au,2004,17.8,12.9,41.0,31.4,43.6,30.7,Oceania,30.63,53
+Osaka University,Japan,jp,2004,12.6,0.0,26.2,31.2,72.1,30.2,Asia,30.18,54
+University of California - Irvine,United States,us,2004,0.0,25.0,33.8,29.6,47.2,29.9,North America,30.11,55
+University of North Carolina at Chapel Hill,United States,us,2004,12.6,0.0,38.1,34.5,60.5,20.3,North America,29.91,56
+University of Maryland - College Park,United States,us,2004,25.9,0.0,40.0,33.2,54.0,17.4,North America,29.77,58
+University of Zurich,Switzerland,ch,2004,12.6,27.3,21.4,30.3,48.9,29.9,Europe,29.83,57
+University of Copenhagen,Denmark,dk,2004,30.8,24.7,23.1,22.6,48.1,29.8,Europe,29.76,59
+University of Bristol,United Kingdom,gb,2004,10.9,18.2,32.7,26.6,49.1,29.4,Europe,29.35,60
+McGill University,Canada,ca,2004,28.8,0.0,31.5,26.3,59.0,29.2,North America,29.16,61
+Carnegie Mellon University,United States,us,2004,18.9,30.2,32.7,17.4,38.8,34.0,North America,29.11,62
+Leiden University,Netherlands,nl,2004,25.1,15.8,30.3,22.0,47.3,30.3,Europe,28.62,63
+University of Heidelberg,Germany,de,2004,10.9,27.7,23.1,22.1,49.7,28.5,Europe,28.46,64
+Case Western Reserve University,United States,us,2004,37.2,11.8,23.1,22.2,46.1,40.6,North America,28.42,65
+Moscow State University,Russia,ru,2004,51.5,34.9,0.0,8.1,58.5,28.3,Europe,28.28,66
+University of Florida,United States,us,2004,15.4,0.0,33.8,24.3,66.4,16.3,North America,28.07,67
+University of Oslo,Norway,no,2004,25.9,34.1,19.5,17.2,42.1,28.0,Europe,27.97,68
+The University of Sheffield,United Kingdom,gb,2004,23.5,14.4,23.1,28.8,46.2,27.7,Europe,27.62,70
+Tohoku University,Japan,jp,2004,18.9,0.0,19.5,26.1,69.3,27.7,Asia,27.64,69
+Purdue University - West Lafayette,United States,us,2004,18.9,17.1,31.5,22.1,50.5,13.8,North America,27.51,71
+University of Helsinki,Finland,fi,2004,18.9,18.2,15.1,23.7,56.9,27.5,Europe,27.42,72
+The Ohio State University - Columbus,United States,us,2004,17.8,0.0,41.0,20.6,61.3,9.6,North America,27.32,73
+Uppsala University,Sweden,se,2004,25.9,32.9,0.0,30.4,52.5,14.5,Europe,27.2,74
+Rice University,United States,us,2004,21.8,22.3,26.2,23.7,30.2,44.6,North America,27.12,75
+University of Arizona,United States,us,2004,0.0,0.0,31.5,37.7,56.5,18.1,North America,26.95,76
+King's College London,United Kingdom,gb,2004,16.6,23.5,23.1,19.8,46.2,26.9,Europe,26.87,77
+The University of Manchester,United Kingdom,gb,2004,25.9,19.3,21.4,18.2,48.6,26.8,Europe,26.77,78
+University of Goettingen,Germany,de,2004,38.8,20.4,17.5,18.2,42.8,26.3,Europe,26.29,79
+Michigan State University,United States,us,2004,12.6,0.0,39.1,28.4,50.5,10.5,North America,25.91,80
+University of Nottingham,United Kingdom,gb,2004,15.4,20.4,23.1,20.1,45.1,25.9,Europe,25.87,81
+Brown University,United States,us,2004,0.0,13.9,30.3,27.9,41.4,30.4,North America,25.74,82
+University of Melbourne,Australia,au,2004,15.4,14.4,21.4,19.2,53.0,25.8,Oceania,25.72,83
+University of Strasbourg,France,fr,2004,29.5,22.9,21.4,21.3,35.2,25.7,Europe,25.68,84
+Ecole Normale Superieure - Paris,France,fr,2004,47.9,25.0,17.5,18.2,29.6,25.4,Europe,25.39,85
+Boston University,United States,us,2004,15.4,0.0,32.7,29.6,51.5,9.6,North America,25.26,86
+University of Vienna,Austria,at,2004,25.1,15.8,8.7,22.0,54.5,25.3,Europe,25.24,87
+McMaster University,Canada,ca,2004,16.6,19.3,23.1,16.2,45.2,25.0,North America,24.92,89
+University of Freiburg,Germany,de,2004,25.1,21.4,19.5,18.0,40.9,25.0,Europe,24.97,88
+The Hebrew University of Jerusalem,Israel,il,2004,15.4,0.0,26.2,29.5,48.3,24.9,Asia,24.83,90
+University of Basel,Switzerland,ch,2004,25.9,17.5,21.4,24.2,35.5,24.8,Europe,24.79,91
+Lund University,Sweden,se,2004,29.5,0.0,26.2,22.0,54.0,11.2,Europe,24.51,92
+University of Birmingham,United Kingdom,gb,2004,25.1,11.2,24.7,14.0,47.6,24.5,Europe,24.46,93
+University of Roma - La Sapienza,Italy,it,2004,16.6,15.8,12.4,24.3,57.4,7.9,Europe,24.43,94
+Humboldt University of Berlin,Germany,de,2004,29.5,21.9,8.7,14.8,49.7,24.4,Europe,24.41,95
+University of Utah,United States,us,2004,0.0,0.0,32.7,30.7,48.4,20.1,North America,24.37,96
+Nagoya University,Japan,jp,2004,0.0,14.4,15.1,23.7,55.3,24.2,Asia,24.12,98
+Stockholm University,Sweden,se,2004,29.5,30.2,17.5,14.9,35.7,15.3,Europe,24.14,97
+Tufts University,United States,us,2004,18.9,17.1,19.5,19.1,40.6,29.2,North America,24.07,100
+University of Bonn,Germany,de,2004,19.9,20.4,17.5,16.7,43.9,24.1,Europe,24.1,99
+Aarhus University,Denmark,dk,2004,15.4,19.3,8.7,21.3,45.8,22.9,Europe,22.85,110
+Arizona State University - Tempe,United States,us,2004,0.0,0.0,21.4,27.9,39.6,10.2,North America,18.8,151
+Baylor College of Medicine,United States,us,2004,0.0,0.0,17.5,36.2,46.6,22.3,North America,22.29,116
+Catholic University of Leuven,Belgium,be,2004,0.0,0.0,19.5,17.4,50.8,18.1,Europe,19.35,146
+Catholic University of Louvain,Belgium,be,2004,14.1,13.9,15.1,9.7,44.9,29.9,Europe,21.12,126
+Dartmouth College,United States,us,2004,24.3,0.0,19.5,21.9,31.1,36.2,North America,20.55,135
+Emory University,United States,us,2004,0.0,0.0,29.0,22.0,49.8,15.5,North America,21.71,121
+Georgia Institute of Technology,United States,us,2004,16.6,0.0,23.1,17.5,43.8,24.0,North America,20.94,128
+Ghent University,Belgium,be,2004,8.9,15.8,17.5,10.1,47.7,27.3,Europe,21.84,118
+Hokkaido University,Japan,jp,2004,0.0,0.0,17.5,15.5,56.7,20.0,Asia,19.94,142
+Indiana University Bloomington,United States,us,2004,14.1,18.2,26.2,22.1,38.2,13.1,North America,23.66,102
+Kyushu University,Japan,jp,2004,0.0,0.0,15.1,22.3,57.7,21.2,Asia,21.14,125
+National University of Singapore,Singapore,sg,2004,0.0,0.0,17.5,12.7,57.0,19.4,Asia,19.38,145
+North Carolina State University - Raleigh,United States,us,2004,0.0,0.0,32.7,16.9,45.8,12.6,North America,20.34,137
+Oregon State University,United States,us,2004,15.4,0.0,26.2,28.7,38.1,31.4,North America,23.28,104
+State University of New York at Stony Brook,United States,us,2004,0.0,0.0,19.5,31.4,41.6,15.4,North America,20.04,140
+Tel Aviv University,Israel,il,2004,0.0,0.0,26.2,20.7,57.3,23.2,Asia,23.16,107
+Texas A&M University - College Station,United States,us,2004,0.0,0.0,33.8,23.0,55.5,11.6,North America,23.62,103
+The University of Georgia,United States,us,2004,0.0,0.0,30.3,20.1,47.3,11.3,North America,20.67,133
+The University of Glasgow,United Kingdom,gb,2004,10.9,0.0,19.5,16.1,46.4,19.5,Europe,19.44,144
+The University of Queensland,Australia,au,2004,16.6,0.0,8.7,22.1,51.1,20.1,Oceania,20.05,139
+Tokyo Institute of Technology,Japan,jp,2004,16.6,0.0,21.4,21.4,53.5,23.3,Asia,23.25,105
+University Libre Bruxelles,Belgium,be,2004,28.1,19.3,0.0,13.1,38.6,35.4,Europe,20.55,135
+University of Alberta,Canada,ca,2004,15.4,0.0,17.5,20.7,55.4,22.5,North America,22.51,115
+University of Amsterdam,Netherlands,nl,2004,8.9,0.0,21.4,23.5,49.9,17.9,Europe,21.64,122
+University of Bern,Switzerland,ch,2004,16.6,0.0,12.4,26.6,38.6,19.1,Europe,19.09,147
+University of California - Riverside,United States,us,2004,0.0,0.0,31.5,25.1,35.4,27.7,North America,21.17,124
+University of California - Santa Cruz,United States,us,2004,0.0,0.0,29.0,28.6,29.7,33.4,North America,20.8,129
+University of Frankfurt,Germany,de,2004,36.7,9.1,17.5,17.0,40.3,22.7,Europe,22.72,113
+University of Geneva,Switzerland,ch,2004,29.5,0.0,17.5,24.9,36.4,20.8,Europe,20.79,130
+University of Groningen,Netherlands,nl,2004,0.0,20.4,15.1,21.3,45.2,16.6,Europe,22.06,117
+University of Hamburg,Germany,de,2004,16.6,0.0,19.5,22.4,45.2,21.2,Europe,21.2,123
+University of Hawaii at Manoa,United States,us,2004,0.0,0.0,29.0,29.4,36.1,18.0,North America,20.7,132
+University of Illinois at Chicago,United States,us,2004,0.0,0.0,32.7,20.4,47.6,16.1,North America,21.75,120
+University of Iowa,United States,us,2004,0.0,0.0,33.8,23.2,51.4,13.4,North America,23.02,108
+Kiel University,Germany,de,2004,15.4,15.8,8.7,15.2,37.1,18.8,Europe,18.78,152
+University of Leeds,United Kingdom,gb,2004,22.7,0.0,12.4,22.8,44.9,20.3,Europe,20.32,138
+University of Liverpool,United Kingdom,gb,2004,23.5,15.8,15.1,17.6,43.3,23.1,Europe,23.02,108
+University of Massachusetts Amherst,United States,us,2004,17.8,0.0,33.8,24.2,37.3,19.4,North America,22.78,112
+University of Miami,United States,us,2004,0.0,0.0,29.0,15.4,42.9,20.6,North America,19.52,143
+University of Milan,Italy,it,2004,22.7,0.0,17.5,13.9,51.2,12.5,Europe,20.04,140
+University of Muenster,Germany,de,2004,25.1,15.8,12.4,14.4,39.1,21.0,Europe,20.95,127
+University of Paris Diderot (Paris 7),France,fr,2004,18.2,14.1,12.4,14.5,34.7,18.9,Europe,18.85,150
+University of Pisa,Italy,it,2004,18.9,24.1,12.4,9.3,41.3,14.5,Europe,20.76,131
+University of Sussex,United Kingdom,gb,2004,0.0,23.2,21.4,18.0,30.3,20.7,Europe,20.65,134
+University of Sydney,Australia,au,2004,19.9,0.0,19.5,19.0,54.1,22.8,Oceania,22.79,111
+University of Tennessee - Knoxville,United States,us,2004,14.1,0.0,24.7,18.4,38.5,12.5,North America,18.98,148
+University of Tsukuba,Japan,jp,2004,0.0,20.4,8.7,11.7,44.6,19.0,Asia,18.98,148
+University of Tuebingen,Germany,de,2004,29.5,0.0,15.1,22.4,46.0,21.9,Europe,21.84,118
+University of Virginia,United States,us,2004,0.0,0.0,32.7,24.4,49.3,19.1,North America,23.19,106
+University of Wuerzburg,Germany,de,2004,25.1,9.1,24.7,19.2,41.7,23.9,Europe,23.84,101
+Weizmann Institute of Science,Israel,il,2004,0.0,0.0,29.0,37.1,35.3,22.6,Asia,22.54,114
+Autonomous University of Madrid,Spain,es,2004,19.9,0.0,12.4,14.0,37.0,16.3,Europe,16.3,193
+Cardiff University,United Kingdom,gb,2004,0.0,0.0,15.1,16.6,44.9,17.1,Europe,17.03,178
+College of France,France,fr,2004,15.4,37.4,12.4,9.9,16.9,18.8,Europe,18.74,153
+Colorado State University,United States,us,2004,0.0,0.0,27.6,16.6,39.5,19.3,North America,18.67,154
+Erasmus University Rotterdam,Netherlands,nl,2004,0.0,15.8,15.1,13.3,30.7,16.6,Europe,16.64,187
+Florida State University,United States,us,2004,0.0,0.0,24.7,15.7,36.9,13.6,North America,16.82,185
+Iowa State University,United States,us,2004,0.0,0.0,26.2,11.0,46.4,11.8,North America,17.9,164
+Joseph Fourier University (Grenoble 1),France,fr,2004,0.0,15.8,8.7,14.4,34.1,16.2,Europe,16.22,195
+Mount Sinai School of Medicine,United States,us,2004,0.0,0.0,21.4,20.8,37.0,17.6,North America,17.6,168
+National Autonomous University of Mexico,Mexico,mx,2004,16.6,0.0,8.7,16.2,50.4,18.6,North America,18.58,156
+National Taiwan University,China-Taiwan,tw,2004,15.4,0.0,8.7,8.8,52.6,17.3,Asia,17.29,174
+Oregon Health and Science University,United States,us,2004,0.0,0.0,19.5,24.7,36.8,18.0,North America,18.0,161
+Queen's University,Canada,ca,2004,0.0,0.0,21.4,18.2,36.8,17.0,North America,16.98,179
+Rensselaer Polytechnic Institute,United States,us,2004,16.6,0.0,21.4,12.9,27.1,35.9,North America,17.53,170
+Royal Institute of Technology,Sweden,se,2004,0.0,15.8,8.7,11.6,36.7,14.9,Europe,16.05,198
+Seoul National University,South Korea,kr,2004,0.0,0.0,0.0,15.4,62.6,17.4,Asia,17.34,173
+Swiss Federal Institute of Technology of Lausanne,Switzerland,ch,2004,0.0,0.0,17.5,17.6,38.0,16.3,Europe,16.25,194
+Technical University of Denmark,Denmark,dk,2004,8.9,12.9,15.1,11.9,31.5,16.9,Europe,16.86,184
+The University of Alabama at Birmingham,United States,us,2004,0.0,0.0,19.5,14.5,45.4,20.5,North America,17.93,163
+The University of Calgary,Canada,ca,2004,0.0,0.0,12.4,17.5,44.0,16.4,North America,16.42,191
+The University of Connecticut - Storrs,United States,us,2004,15.4,0.0,17.5,14.6,34.9,16.7,North America,16.61,188
+The University of Texas Health Science Center at Houston,United States,us,2004,0.0,15.8,21.4,12.9,31.2,18.1,North America,18.07,160
+The University of Texas M. D. Anderson Cancer Center,United States,us,2004,0.0,0.0,24.7,14.3,42.4,18.1,North America,18.09,159
+The University of Western Australia,Australia,au,2004,0.0,0.0,21.4,15.1,42.2,17.5,Oceania,17.49,171
+University of Cincinnati,United States,us,2004,0.0,0.0,24.7,13.4,43.5,14.5,North America,17.77,167
+University of Cologne,Germany,de,2004,0.0,12.9,8.7,19.6,39.1,17.9,Europe,17.85,166
+University of Delaware,United States,us,2004,14.1,0.0,23.1,18.2,35.6,14.8,North America,18.27,158
+University of Gothenburg,Sweden,se,2004,0.0,15.8,0.0,17.4,42.9,7.7,Europe,15.99,201
+University of Leicester,United Kingdom,gb,2004,0.0,0.0,21.4,20.5,35.5,17.2,Europe,17.2,175
+University of Leipzig,Germany,de,2004,17.8,15.8,0.0,9.7,38.0,16.1,Europe,16.09,197
+University of Mainz,Germany,de,2004,0.0,8.3,15.1,11.0,41.0,16.8,Europe,16.76,186
+University of Marburg,Germany,de,2004,17.8,0.0,17.5,13.1,36.8,17.0,Europe,16.96,180
+University of Maryland - Baltimore,United States,us,2004,0.0,0.0,21.4,17.1,40.7,17.6,North America,17.6,168
+University of Montpellier 2,France,fr,2004,14.1,0.0,12.4,19.8,32.8,16.0,Europe,16.01,200
+University of Montreal,Canada,ca,2004,15.4,0.0,8.7,14.2,45.4,16.9,North America,16.89,182
+University of Nebraska - Lincoln,United States,us,2004,17.8,0.0,15.1,17.6,33.5,14.1,North America,16.43,190
+University of New South Wales,Australia,au,2004,0.0,0.0,17.5,15.2,48.2,18.0,Oceania,17.98,162
+University of Notre Dame,United States,us,2004,16.6,0.0,12.4,22.3,32.0,19.5,North America,16.95,181
+University of Padua,Italy,it,2004,0.0,0.0,15.1,13.9,47.1,10.0,Europe,16.22,195
+University of Sao Paulo,Brazil,br,2004,0.0,0.0,8.7,11.7,63.6,18.7,South America,18.67,154
+University of Southampton,United Kingdom,gb,2004,0.0,0.0,19.5,13.4,44.4,17.2,Europe,17.18,176
+University of Turin,Italy,it,2004,21.8,0.0,12.4,11.0,39.6,12.5,Europe,16.03,199
+University of Wageningen,Netherlands,nl,2004,0.0,0.0,24.7,16.2,36.4,24.4,Europe,17.9,164
+University of Waterloo,Canada,ca,2004,0.0,0.0,23.1,12.3,38.2,16.4,North America,16.36,192
+Virginia Commonwealth University,United States,us,2004,14.1,14.4,21.4,6.4,35.5,15.5,North America,18.5,157
+Virginia Polytechnic Institute and State University,United States,us,2004,15.4,0.0,17.5,14.4,41.6,12.3,North America,17.47,172
+VU University Amsterdam,Netherlands,nl,2004,0.0,0.0,17.5,14.9,44.7,17.5,Europe,17.17,177
+Washington State University - Pullman,United States,us,2004,0.0,0.0,23.1,17.9,34.5,13.8,North America,16.48,189
+Yeshiva University,United States,us,2004,0.0,0.0,15.1,22.5,36.8,20.1,North America,16.89,182
+Brandeis University,United States,us,2004,25.1,0.0,0.0,25.1,19.6,34.0,North America,14.85,230
+Chalmers University of Technology,Sweden,se,2004,0.0,0.0,19.5,10.1,33.8,17.7,Europe,14.45,244
+Claude Bernard University Lyon 1,France,fr,2004,15.4,0.0,0.0,13.9,36.9,13.0,Europe,13.0,286
+Dalhousie University,Canada,ca,2004,0.0,0.0,17.5,18.6,35.7,16.0,North America,15.96,203
+Delft University of Technology,Netherlands,nl,2004,15.4,0.0,0.0,22.9,39.3,10.5,Europe,15.03,224
+Ecole Polytechnique,France,fr,2004,22.7,0.0,8.7,13.3,30.0,14.1,Europe,14.08,252
+Free University of Berlin,Germany,de,2004,0.0,0.0,8.7,19.9,43.0,16.0,Europe,15.92,204
+George Mason University,United States,us,2004,0.0,32.9,12.4,0.0,23.5,14.8,North America,15.24,217
+Georgetown University,United States,us,2004,0.0,0.0,8.7,14.0,34.2,17.6,North America,13.14,282
+Hiroshima University,Japan,jp,2004,0.0,0.0,8.7,9.1,44.4,13.8,Asia,13.82,262
+Indian Institute of Science,India,in,2004,0.0,0.0,12.4,11.5,34.2,12.9,Asia,12.91,290
+Kansas State University,United States,us,2004,0.0,0.0,12.4,14.6,32.3,13.3,North America,13.19,277
+Keio University,Japan,jp,2004,0.0,0.0,8.7,15.7,38.0,13.9,Asia,13.87,258
+Kobe University,Japan,jp,2004,0.0,0.0,15.1,15.5,35.7,14.8,Asia,14.74,234
+Laval University,Canada,ca,2004,0.0,0.0,17.5,11.6,39.0,15.2,North America,15.14,221
+London School of Economics and Political Science,United Kingdom,gb,2004,19.9,0.0,15.1,0.0,21.8,13.4,Europe,10.71,344
+Louisiana State University - Baton Rouge,United States,us,2004,0.0,0.0,17.5,11.8,38.1,10.2,North America,14.5,240
+Monash University,Australia,au,2004,0.0,0.0,8.7,15.9,43.7,15.2,Oceania,15.18,219
+Newcastle University,United Kingdom,gb,2004,0.0,0.0,12.4,20.0,38.5,15.8,Europe,15.76,206
+Okayama University,Japan,jp,2004,0.0,0.0,8.7,10.7,38.6,12.9,Asia,12.89,291
+Paul Sabatier University (Toulouse 3),France,fr,2004,0.0,6.4,8.7,15.9,35.2,14.8,Europe,14.72,235
+Peking University,China,cn,2004,0.0,0.0,0.0,10.0,49.8,7.2,Asia,12.68,296
+Polytechnic Institute of Milan,Italy,it,2004,10.9,15.8,0.0,9.2,28.4,11.2,Europe,12.89,291
+Queen Mary,United Kingdom,gb,2004,24.3,0.0,17.5,9.0,28.5,15.0,Europe,14.93,226
+Radboud University Nijmegen,Netherlands,nl,2004,0.0,0.0,8.7,18.5,41.0,15.6,Europe,15.2,218
+RWTH Aachen University,Germany,de,2004,6.3,0.0,8.7,9.2,37.1,12.9,Europe,12.92,289
+State University of New York at Albany,United States,us,2004,0.0,0.0,24.7,9.7,27.4,19.9,North America,14.35,246
+State University of New York at Buffalo,United States,us,2004,0.0,0.0,15.1,8.8,38.3,9.8,North America,13.42,271
+Swedish University of Agricultural Sciences,Sweden,se,2004,0.0,0.0,12.4,18.6,32.2,11.6,Europe,13.8,264
+Syracuse University,United States,us,2004,0.0,0.0,17.5,15.9,25.5,13.5,North America,13.13,283
+Technical University of Berlin,Germany,de,2004,23.5,0.0,12.4,9.2,31.2,14.3,Europe,14.34,248
+Technion-Israel Institute of Technology,Israel,il,2004,0.0,0.0,8.7,16.3,43.1,15.2,Asia,15.14,221
+The Chinese University of Hong Kong,China-Hong Kong,hk,2004,0.0,0.0,15.1,4.3,43.7,14.0,Asia,14.02,254
+The George Washington University,United States,us,2004,15.4,0.0,12.4,12.3,32.3,15.7,North America,14.51,239
+The Hong Kong University of Science and Technology,China-Hong Kong,hk,2004,0.0,0.0,17.5,11.5,35.2,14.3,Asia,14.27,251
+The University of Adelaide,Australia,au,2004,10.9,0.0,12.4,12.5,36.5,14.9,Oceania,14.86,229
+The University of Auckland,New Zealand,nz,2004,17.8,0.0,12.4,15.3,35.3,16.0,Oceania,15.98,202
+The University of Dundee,United Kingdom,gb,2004,0.0,0.0,15.1,17.3,28.6,13.6,Europe,13.56,268
+The University of Hong Kong,China-Hong Kong,hk,2004,0.0,0.0,8.7,10.1,46.4,14.5,Asia,14.49,241
+The University of New Mexico - Albuquerque,United States,us,2004,0.0,0.0,12.4,20.5,37.6,16.0,North America,15.7,208
+The University of Reading,United Kingdom,gb,2004,0.0,0.0,15.1,19.6,32.0,14.9,Europe,14.83,232
+The University of Texas Health Science Center at San Antonio,United States,us,2004,0.0,0.0,19.5,12.4,31.0,14.0,North America,13.98,255
+The University of Texas Medical Branch at Galveston,United States,us,2004,0.0,0.0,21.4,11.9,31.8,14.5,North America,14.47,243
+Thomas Jefferson University,United States,us,2004,0.0,0.0,17.5,16.3,32.3,14.7,North America,14.69,236
+Trinity College Dublin,Ireland,ie,2004,15.4,14.4,0.0,13.2,27.1,13.9,Europe,13.87,258
+Tsinghua University,China,cn,2004,14.1,0.0,0.0,8.8,56.1,9.2,Asia,15.31,213
+Tulane University,United States,us,2004,0.0,0.0,15.1,12.3,31.2,11.1,North America,12.83,293
+Umea University,Sweden,se,2004,0.0,0.0,12.4,18.0,34.9,9.2,Europe,13.98,255
+University of Alaska - Fairbanks,United States,us,2004,0.0,0.0,17.5,17.6,20.9,36.5,North America,14.85,230
+University of Antwerp,Belgium,be,2004,0.0,0.0,12.4,9.1,33.7,27.3,Europe,13.77,265
+University of Barcelona,Spain,es,2004,0.0,0.0,8.7,13.7,47.4,15.5,Europe,15.51,210
+Ruhr University Bochum,Germany,de,2004,0.0,0.0,12.4,16.2,39.5,15.2,Europe,15.14,221
+University of Bologna,Italy,it,2004,0.0,0.0,8.7,8.4,49.6,7.2,Europe,14.06,253
+University of Bordeaux 1,France,fr,2004,8.9,0.0,15.1,12.7,28.6,13.6,Europe,13.53,269
+University of Buenos Aires,Argentina,ar,2004,21.8,0.0,0.0,9.0,37.6,12.8,South America,12.78,295
+University of Cape Town,South Africa,za,2004,25.1,0.0,12.4,11.6,27.9,14.3,Africa,14.32,249
+University of Colorado Health Science Center,United States,us,2004,0.0,0.0,15.1,17.7,36.1,15.3,North America,15.31,213
+University of Durham,United Kingdom,gb,2004,0.0,0.0,17.5,18.4,33.0,15.3,Europe,15.31,213
+University of East Anglia,United Kingdom,gb,2004,17.8,0.0,15.1,20.9,25.1,15.6,Europe,15.56,209
+University of Erlangen-Nuremberg,Germany,de,2004,0.0,0.0,15.1,10.4,43.7,15.4,Europe,15.38,212
+University of Florence,Italy,it,2004,0.0,0.0,15.1,15.2,41.2,9.9,Europe,15.29,216
+University of Genova,Italy,it,2004,0.0,0.0,17.5,6.6,36.4,9.8,Europe,13.08,284
+University of Graz,Austria,at,2004,12.6,17.1,0.0,5.3,30.5,13.2,Europe,13.16,279
+University of Guelph,Canada,ca,2004,0.0,0.0,15.1,11.3,34.1,13.5,North America,13.45,270
+University of Halle-Wittenberg,Germany,de,2004,6.3,9.1,8.7,9.7,31.5,13.8,Europe,13.81,263
+University of Houston,United States,us,2004,0.0,0.0,24.7,14.4,33.4,13.6,North America,15.86,205
+University of Innsbruck,Austria,at,2004,0.0,11.2,0.0,17.6,29.5,13.0,Europe,12.96,288
+University of Kansas - Lawrence,United States,us,2004,15.4,0.0,8.7,15.9,30.4,10.4,North America,13.58,267
+University of Karlsruhe,Germany,de,2004,6.3,0.0,12.4,13.8,34.9,14.3,Europe,14.28,250
+University of Kentucky,United States,us,2004,14.1,0.0,8.7,9.9,44.5,11.5,North America,15.18,219
+University of Liege,Belgium,be,2004,10.9,0.0,8.7,10.2,32.1,30.6,Europe,14.35,246
+University of Manchester Institute of Science and Technology,United Kingdom,gb,2004,8.9,0.0,15.1,9.5,32.1,13.6,Europe,13.59,266
+University of Manitoba,Canada,ca,2004,0.0,0.0,19.5,6.6,33.1,13.2,North America,13.16,279
+University of Massachusetts Chan Medical School,United States,us,2004,0.0,0.0,15.1,24.4,28.1,15.1,North America,15.03,224
+University of Medicine and Dentistry New Jersey,United States,us,2004,0.0,0.0,24.7,9.0,25.6,13.2,North America,13.18,278
+University of Missouri - Columbia,United States,us,2004,12.6,0.0,8.7,14.1,40.6,8.2,North America,14.76,233
+University of Naples Federico II,Italy,it,2004,0.0,0.0,8.7,10.1,44.3,5.9,Europe,13.21,276
+University of Oregon,United States,us,2004,14.1,0.0,12.4,23.1,27.5,17.4,North America,15.75,207
+University of Otago,New Zealand,nz,2004,0.0,0.0,12.4,9.8,33.9,12.5,Oceania,12.47,298
+University of Ottawa,Canada,ca,2004,0.0,0.0,8.7,13.0,37.8,13.2,North America,13.22,275
+University of Paris Descartes (Paris 5),France,fr,2004,16.0,12.2,0.0,12.7,29.5,13.9,Europe,13.87,258
+University of Regensburg,Germany,de,2004,0.0,0.0,8.7,14.9,32.3,12.5,Europe,12.43,299
+University of Rhode Island,United States,us,2004,0.0,0.0,21.4,15.1,23.6,19.0,North America,13.92,257
+University of Saskatchewan,Canada,ca,2004,12.6,0.0,19.5,6.2,32.7,14.4,North America,14.38,245
+University of South Carolina - Columbia,United States,us,2004,0.0,0.0,15.1,17.2,34.5,13.0,North America,14.66,238
+University of South Florida,United States,us,2004,0.0,0.0,15.1,12.3,34.8,8.0,North America,13.24,274
+University of Southern Denmark,Denmark,dk,2004,0.0,0.0,15.1,13.2,30.2,13.0,Europe,13.0,286
+University of St Andrews,United Kingdom,gb,2004,14.1,0.0,8.7,22.6,28.8,14.9,Europe,14.92,227
+University of Stuttgart,Germany,de,2004,17.8,0.0,8.7,9.5,32.1,13.2,Europe,13.16,279
+University of Szeged,Hungary,hu,2004,0.0,15.8,8.7,9.1,25.1,13.1,Europe,13.05,285
+University of Turku,Finland,fi,2004,0.0,0.0,8.7,12.1,35.5,12.5,Europe,12.51,297
+University of Twente,Netherlands,nl,2004,0.0,0.0,12.4,16.9,29.2,17.0,Europe,13.4,272
+University of Ulm,Germany,de,2004,0.0,0.0,8.7,12.3,34.8,12.4,Europe,12.4,300
+University of Vermont,United States,us,2004,17.8,0.0,15.1,10.8,28.4,22.8,North America,14.92,227
+University of Warwick,United Kingdom,gb,2004,0.0,0.0,12.4,14.5,33.3,13.4,Europe,13.38,273
+University of York,United Kingdom,gb,2004,0.0,0.0,8.7,17.5,31.5,12.8,Europe,12.82,294
+Wake Forest University,United States,us,2004,0.0,0.0,12.4,12.6,34.7,27.4,North America,14.68,237
+Wayne State University,United States,us,2004,0.0,0.0,12.4,10.9,41.9,14.5,North America,14.49,241
+Western University,Canada,ca,2004,0.0,0.0,8.7,18.4,42.3,15.4,North America,15.42,211
+Yonsei University,South Korea,kr,2004,0.0,0.0,8.7,11.2,42.4,13.9,Asia,13.85,261
+Aalto University,Finland,fi,2004,0.0,0.0,0.0,11.8,32.1,9.8,Europe,9.76,384
+Aristotle University of Thessaloniki,Greece,gr,2004,0.0,0.0,8.7,1.6,36.1,10.3,Europe,10.31,361
+Bar-Ilan University,Israel,il,2004,0.0,0.0,8.7,8.3,27.7,10.0,Asia,9.94,377
+Ben-Gurion University of the Negev,Israel,il,2004,0.0,0.0,0.0,13.0,37.7,11.3,Asia,11.27,329
+Carleton University,Canada,ca,2004,0.0,0.0,15.1,5.1,24.5,10.0,North America,9.94,377
+Charles University in Prague,Czech Republic,cz,2004,15.4,0.0,0.0,11.0,36.8,12.3,Europe,12.33,302
+Chiba University,Japan,jp,2004,0.0,0.0,0.0,8.4,38.3,10.4,Asia,10.38,360
+City University of Hong Kong,China-Hong Kong,hk,2004,0.0,0.0,0.0,10.2,37.9,10.7,Asia,10.69,345
+City University of New York City College,United States,us,2004,37.2,0.0,12.4,6.2,16.5,11.9,North America,11.93,314
+Clemson University,United States,us,2004,0.0,0.0,15.1,9.6,29.0,11.0,North America,11.84,317
+Complutense University of Madrid,Spain,es,2004,0.0,0.0,0.0,12.7,40.9,11.9,Europe,11.91,316
+Dresden University of Technology,Germany,de,2004,0.0,0.0,8.7,6.5,34.2,11.0,Europe,10.98,338
+Ecole National Superieure Mines - Paris,France,fr,2004,18.9,25.8,0.0,0.0,10.1,10.1,Europe,10.08,372
+Ecole Normale Superieure - Lyon,France,fr,2004,0.0,0.0,8.7,16.6,21.0,10.3,Europe,10.29,365
+Eindhoven University of Technology,Netherlands,nl,2004,0.0,0.0,0.0,10.6,32.8,11.9,Europe,9.87,380
+Federal University of Rio de Janeiro,Brazil,br,2004,0.0,0.0,0.0,9.1,36.6,10.2,South America,10.16,370
+Fudan University,China,cn,2004,0.0,0.0,0.0,8.0,38.3,8.1,Asia,10.07,373
+Gifu University,Japan,jp,2004,0.0,0.0,8.7,5.3,28.3,9.4,Asia,9.4,400
+Gunma University,Japan,jp,2004,0.0,0.0,8.7,9.1,27.6,10.1,Asia,10.09,371
+Henri Poincare University (Nancy 1),France,fr,2004,15.4,19.3,0.0,2.5,25.2,12.2,Europe,12.16,306
+Indiana University-Purdue University at Indianapolis,United States,us,2004,0.0,0.0,0.0,9.0,40.6,5.1,North America,10.43,356
+Industrial Physics and Chemistry Higher Educational Institution - Paris,France,fr,2004,10.9,19.3,0.0,5.9,17.9,10.8,Europe,10.79,340
+Jagiellonian University,Poland,pl,2004,0.0,0.0,8.7,3.6,33.7,10.2,Europe,10.22,367
+Kanazawa University,Japan,jp,2004,0.0,0.0,8.7,8.1,32.7,11.0,Asia,11.0,337
+Korea Advanced Institute of Science and Technology,South Korea,kr,2004,0.0,0.0,0.0,8.0,42.3,11.2,Asia,11.18,332
+Lancaster University,United Kingdom,gb,2004,0.0,0.0,17.5,10.3,24.7,11.7,Europe,11.67,321
+Lehigh University,United States,us,2004,0.0,0.0,12.4,5.6,21.2,18.5,North America,9.69,389
+Macquarie University,Australia,au,2004,0.0,0.0,12.4,13.6,23.8,11.1,Oceania,11.07,334
+Medical College of Georgia,United States,us,2004,0.0,0.0,8.7,9.3,24.2,9.4,North America,9.38,402
+Medical College of Wisconsin,United States,us,2004,0.0,0.0,8.7,6.9,31.3,10.5,North America,10.43,356
+Medical University of South Carolina,United States,us,2004,0.0,0.0,12.4,2.5,31.0,10.2,North America,10.2,368
+Michigan Technological University,United States,us,2004,12.6,0.0,8.7,6.4,16.9,20.7,North America,9.73,388
+Nagasaki University,Japan,jp,2004,0.0,0.0,12.4,1.6,28.7,9.5,Asia,9.49,396
+Nanjing University,China,cn,2004,0.0,0.0,0.0,8.2,43.9,8.1,Asia,11.23,330
+Nanyang Technological University,Singapore,sg,2004,0.0,0.0,0.0,0.0,42.3,9.4,Asia,9.4,400
+National and Kapodistrian University of Athens,Greece,gr,2004,0.0,0.0,8.7,7.1,38.6,12.1,Europe,12.09,309
+National Tsing Hua University,China-Taiwan,tw,2004,16.6,0.0,0.0,5.0,34.0,10.5,Asia,10.51,353
+Nihon University,Japan,jp,2004,0.0,0.0,8.7,5.1,29.8,9.7,Asia,9.69,389
+Niigata University,Japan,jp,2004,0.0,0.0,15.1,7.1,32.9,12.3,Asia,12.25,304
+Norwegian University of Science and Technology,Norway,no,2004,18.9,0.0,0.0,13.1,29.4,11.6,Europe,11.55,324
+Pohang University of Science and Technology,South Korea,kr,2004,0.0,0.0,8.7,11.5,32.2,11.7,Asia,11.65,322
+Queen's University Belfast,United Kingdom,gb,2004,23.5,0.0,0.0,9.9,33.1,12.2,Europe,12.17,305
+Saint Louis University,United States,us,2004,0.0,12.9,0.0,2.3,26.6,14.0,North America,9.76,384
+Saint Petersburg State University,Russia,ru,2004,24.3,0.0,0.0,5.9,32.7,11.3,Europe,11.28,328
+San Diego State University,United States,us,2004,0.0,0.0,15.1,9.1,23.6,9.0,North America,10.46,355
+Simon Fraser University,Canada,ca,2004,0.0,0.0,12.4,10.7,28.7,11.5,North America,11.51,325
+Southern Methodist University,United States,us,2004,15.4,0.0,8.7,8.4,17.4,15.6,North America,10.0,374
+State University of Campinas,Brazil,br,2004,0.0,0.0,8.7,6.4,37.9,11.8,South America,11.78,319
+Sungkyunkwan University,South Korea,kr,2004,0.0,0.0,0.0,5.7,36.5,9.4,Asia,9.38,402
+Technical University Darmstadt,Germany,de,2004,10.9,0.0,8.7,9.7,27.3,11.4,Europe,11.37,326
+Technical University of Braunschweig,Germany,de,2004,16.6,0.0,8.7,5.9,24.2,10.5,Europe,10.47,354
+Temple University,United States,us,2004,0.0,0.0,12.4,3.9,29.2,7.4,North America,9.84,382
+Texas Tech University,United States,us,2004,0.0,0.0,12.4,10.3,29.9,10.6,North America,11.58,323
+The Hong Kong Polytechnic University,China-Hong Kong,hk,2004,0.0,0.0,8.7,0.0,39.3,10.7,Asia,10.67,347
+The Open University,United Kingdom,gb,2004,0.0,0.0,12.4,13.5,21.5,10.5,Europe,10.53,352
+The Royal Veterinary and Agricultural University,Denmark,dk,2004,0.0,0.0,8.7,7.6,27.2,9.7,Europe,9.67,391
+The University of Connecticut Health Center,United States,us,2004,0.0,0.0,8.7,12.9,21.9,9.7,North America,9.67,391
+The University of Montana - Missoula,United States,us,2004,8.9,0.0,0.0,17.7,16.6,17.1,North America,9.46,397
+The University of Tokushima,Japan,jp,2004,0.0,0.0,12.4,5.1,28.4,10.2,Asia,10.2,368
+Tokyo Medical and Dental University,Japan,jp,2004,0.0,0.0,8.7,8.8,30.3,10.6,Asia,10.62,348
+Tokyo Metropolitan University,Japan,jp,2004,0.0,0.0,8.7,10.7,27.0,10.3,Asia,10.31,361
+Tokyo University of Agriculture and Technology,Japan,jp,2004,0.0,0.0,8.7,7.8,27.8,9.9,Asia,9.85,381
+University of Aberdeen,United Kingdom,gb,2004,0.0,0.0,0.0,17.2,33.6,11.3,Europe,11.29,327
+University of Bath,United Kingdom,gb,2004,0.0,0.0,8.7,17.9,29.2,12.4,Europe,12.4,300
+University of Bayreuth,Germany,de,2004,0.0,0.0,12.4,16.5,25.0,12.0,Europe,11.98,313
+University of Bergen,Norway,no,2004,0.0,0.0,0.0,12.2,34.2,10.3,Europe,10.31,361
+University of Bielefeld,Germany,de,2004,0.0,0.0,15.1,13.2,25.7,12.0,Europe,12.0,312
+University of Cagliari,Italy,it,2004,0.0,0.0,12.4,9.7,24.6,12.5,Europe,10.59,349
+University of Chile,Chile,cl,2004,10.9,0.0,0.0,8.1,30.6,9.8,South America,9.81,383
+University of Duesseldorf,Germany,de,2004,0.0,0.0,8.7,10.1,36.5,12.3,Europe,12.29,303
+University of Essex,United Kingdom,gb,2004,17.8,0.0,8.7,5.9,19.3,9.5,Europe,9.51,394
+University of Ferrara,Italy,it,2004,0.0,0.0,8.7,5.7,28.7,16.1,Europe,10.23,366
+University of Giessen,Germany,de,2004,0.0,0.0,0.0,9.3,35.7,10.0,Europe,10.0,374
+University of Greifswald,Germany,de,2004,0.0,9.1,8.7,8.8,23.9,11.2,Europe,11.22,331
+University of Jena,Germany,de,2004,0.0,0.0,0.0,9.5,35.1,9.9,Europe,9.91,379
+University of Jyvaskyla,Finland,fi,2004,0.0,0.0,8.7,9.3,24.8,9.5,Europe,9.51,394
+University of Konstanz,Germany,de,2004,0.0,0.0,12.4,17.8,23.5,11.9,Europe,11.93,314
+University of Lausanne,Switzerland,ch,2004,0.0,0.0,0.0,17.0,30.4,10.6,Europe,10.54,350
+University of Nevada - Reno,United States,us,2004,0.0,0.0,8.7,13.7,25.2,14.4,North America,10.96,339
+University of New Hampshire - Durham,United States,us,2004,0.0,0.0,17.5,11.8,22.8,17.3,North America,12.15,308
+University of Newcastle,Australia,au,2004,0.0,0.0,15.1,0.0,27.4,9.5,Oceania,9.45,398
+University of Oklahoma - Norman,United States,us,2004,0.0,0.0,8.7,15.2,27.1,8.4,North America,11.04,335
+University of Palermo,Italy,it,2004,0.0,0.0,15.1,6.2,27.1,7.5,Europe,10.43,356
+University of Paris Dauphine (Paris 9),France,fr,2004,0.0,27.3,8.7,0.0,12.1,10.7,Europe,10.69,345
+University of Pavia,Italy,it,2004,0.0,0.0,8.7,10.4,32.9,13.2,Europe,11.72,320
+University of Perugia,Italy,it,2004,0.0,0.0,8.7,9.1,29.8,12.1,Europe,10.73,342
+University of Roma - Tor Vergata,Italy,it,2004,0.0,0.0,0.0,7.8,35.6,10.6,Europe,9.74,387
+University of Science and Technology of China,China,cn,2004,0.0,0.0,0.0,10.8,40.1,9.8,Asia,11.16,333
+University of Tasmania,Australia,au,2004,0.0,0.0,8.7,8.4,25.3,9.4,Oceania,9.42,399
+University of the Mediterranean (Aix-Marseille 2),France,fr,2004,0.0,0.0,15.1,13.2,25.9,12.1,Europe,12.05,310
+University of the Witwatersrand,South Africa,za,2004,25.1,0.0,0.0,7.6,26.2,10.3,Africa,10.3,364
+University of Valencia,Spain,es,2004,0.0,0.0,0.0,9.5,37.4,10.4,Europe,10.42,359
+University of Victoria,Canada,ca,2004,0.0,0.0,12.4,13.0,29.3,12.2,North America,12.16,306
+University of Warsaw,Poland,pl,2004,17.8,0.0,0.0,8.2,36.1,11.8,Europe,11.82,318
+University of Wyoming,United States,us,2004,0.0,0.0,8.7,11.8,22.4,13.9,North America,9.97,376
+Utah State University,United States,us,2004,0.0,0.0,8.7,15.2,23.2,13.0,North America,10.72,343
+Victor Segalen Bordeaux 2 University,France,fr,2004,0.0,0.0,8.7,11.9,23.3,9.8,Europe,9.76,384
+Vienna University of Technology,Austria,at,2004,0.0,0.0,8.7,13.9,31.6,12.1,Europe,12.05,310
+Vrije University Brussel,Belgium,be,2004,0.0,0.0,0.0,9.2,28.1,21.8,Europe,9.64,393
+Waseda University,Japan,jp,2004,0.0,0.0,12.4,6.6,29.5,10.8,Asia,10.78,341
+Yamaguchi University,Japan,jp,2004,0.0,0.0,17.5,5.1,27.0,11.0,Asia,11.02,336
+Zhejiang University,China,cn,2004,0.0,0.0,0.0,3.9,46.6,4.4,Asia,10.54,350
+Auburn University,United States,us,2004,0.0,0.0,8.7,0.0,30.0,6.7,North America,8.41,456
+Autonomous University of Barcelona,Spain,es,2004,0.0,0.0,0.0,5.9,35.6,9.2,Europe,9.22,408
+Birkbeck,United Kingdom,gb,2004,0.0,0.0,8.7,9.0,18.4,8.1,Europe,8.03,480
+Boston College,United States,us,2004,0.0,0.0,8.7,10.5,20.3,12.2,North America,9.12,417
+Brigham Young University,United States,us,2004,12.6,0.0,12.4,0.0,24.5,5.3,North America,9.17,412
+Budapest University of Technology and Economics,Hungary,hu,2004,24.3,0.0,0.0,0.0,22.8,7.8,Europe,7.77,498
+Drexel University,United States,us,2004,0.0,0.0,0.0,13.3,26.6,11.5,North America,9.13,416
+Ehime University,Japan,jp,2004,0.0,0.0,8.7,7.4,24.9,9.1,Asia,9.11,418
+Eotvos Lorand University,Hungary,hu,2004,0.0,0.0,0.0,12.2,24.7,8.2,Europe,8.2,470
+Flinders University,Australia,au,2004,0.0,0.0,8.7,6.6,22.3,8.4,Oceania,8.36,457
+Florida International University,United States,us,2004,0.0,0.0,8.7,7.6,20.0,10.1,North America,8.27,465
+Hannover Medical School,Germany,de,2004,0.0,0.0,0.0,5.7,30.0,7.9,Europe,7.93,490
+Hanyang University,South Korea,kr,2004,0.0,0.0,0.0,0.0,35.8,8.0,Asia,7.96,488
+Himeji Institute of Technology,Japan,jp,2004,0.0,0.0,8.7,5.1,22.2,8.0,Asia,8.0,484
+Howard University,United States,us,2004,15.4,0.0,8.7,7.8,17.7,7.6,North America,9.14,415
+Indian Institute of Technology Kharagpur,India,in,2004,0.0,0.0,12.4,5.1,24.3,9.3,Asia,9.29,406
+Jichi Medical School,Japan,jp,2004,0.0,0.0,15.1,0.0,19.7,7.8,Asia,7.74,500
+Jilin University,China,cn,2004,0.0,0.0,0.0,6.2,32.3,3.4,Asia,8.04,479
+Juntendo University,Japan,jp,2004,0.0,0.0,12.4,6.0,21.6,8.9,Asia,8.89,431
+Kagoshima University,Japan,jp,2004,0.0,0.0,8.7,5.3,25.7,8.9,Asia,8.83,435
+Kaiserslautern University of Technology,Germany,de,2004,0.0,0.0,8.7,5.7,21.5,8.0,Europe,7.98,487
+Kent State University,United States,us,2004,0.0,0.0,8.7,8.9,22.2,9.8,North America,8.94,427
+Korea University,South Korea,kr,2004,0.0,0.0,0.0,0.0,36.0,8.0,Asia,8.0,484
+Kumamoto University,Japan,jp,2004,0.0,0.0,0.0,8.1,29.4,8.3,Asia,8.33,459
+Kyungpook National University,South Korea,kr,2004,0.0,0.0,0.0,5.1,32.1,8.3,Asia,8.27,465
+La Trobe University,Australia,au,2004,0.0,0.0,8.7,7.6,23.8,8.9,Oceania,8.91,429
+Linkoping University,Sweden,se,2004,0.0,0.0,0.0,6.6,33.1,6.5,Europe,8.59,444
+London School of Hygiene and Tropical Medicine,United Kingdom,gb,2004,10.9,0.0,0.0,12.6,19.4,8.3,Europe,8.32,461
+Loyola University Chicago,United States,us,2004,0.0,0.0,8.7,3.0,26.0,7.9,North America,8.33,459
+Massey University,New Zealand,nz,2004,0.0,0.0,8.7,7.2,22.5,8.6,Oceania,8.54,447
+Medical University of Innsbruck,Austria,at,2004,0.0,0.0,12.4,5.9,20.4,8.6,Europe,8.6,442
+Memorial University of Newfoundland,Canada,ca,2004,0.0,0.0,8.7,6.4,22.9,8.5,North America,8.45,453
+Montana State University - Bozeman,United States,us,2004,0.0,0.0,8.7,8.8,22.4,8.9,North America,8.87,433
+Murdoch University,Australia,au,2004,0.0,0.0,12.4,3.6,19.0,7.8,Oceania,7.78,494
+Nara Institute of Science and Technology,Japan,jp,2004,0.0,0.0,8.7,12.1,20.2,9.1,Asia,9.11,418
+National Cheng Kung University (NCKU),China-Taiwan,tw,2004,0.0,0.0,0.0,1.6,39.8,9.2,Asia,9.2,409
+New Jersey Institute of Technology,United States,us,2004,0.0,0.0,8.7,5.6,19.8,16.5,North America,8.47,452
+New Mexico State University,United States,us,2004,0.0,0.0,8.7,6.8,21.4,11.0,North America,8.48,451
+Northeastern University,United States,us,2004,0.0,0.0,8.7,8.1,23.3,9.9,North America,9.01,424
+Northern Arizona University,United States,us,2004,0.0,0.0,12.4,10.1,15.2,10.6,North America,8.6,442
+Oklahoma State University,United States,us,2004,0.0,0.0,0.0,7.4,27.9,7.2,North America,7.78,494
+Old Dominion University,United States,us,2004,0.0,0.0,12.4,4.3,18.2,11.6,North America,8.14,473
+Osaka City University,Japan,jp,2004,0.0,0.0,0.0,8.3,32.7,9.1,Asia,9.11,418
+Osaka Prefecture University,Japan,jp,2004,0.0,0.0,12.4,2.3,26.7,9.2,Asia,9.2,409
+Polytechnic Institute of New York University,United States,us,2004,14.1,0.0,0.0,5.1,14.2,32.5,North America,8.52,448
+Polytechnic University of Turin,Italy,it,2004,0.0,0.0,8.7,1.6,26.1,9.0,Europe,8.18,471
+Royal Holloway,United Kingdom,gb,2004,0.0,0.0,8.7,12.1,20.4,9.2,Europe,9.16,413
+Saarland University,Germany,de,2004,0.0,0.0,0.0,11.4,30.6,9.4,Europe,9.34,404
+UNESP,Brazil,br,2004,0.0,0.0,0.0,2.3,34.1,8.1,South America,8.09,475
+Scuola Normale Superiore - Pisa,Italy,it,2004,0.0,0.0,8.7,9.2,16.9,7.8,Europe,7.74,500
+Shanghai Jiao Tong University,China,cn,2004,0.0,0.0,0.0,1.6,37.0,6.0,Asia,8.32,461
+Shinshu University,Japan,jp,2004,0.0,0.0,0.0,4.1,30.9,7.8,Asia,7.78,494
+Swansea Univ,United Kingdom,gb,2004,0.0,0.0,8.7,4.3,23.2,8.1,Europe,8.05,478
+The Catholic University of America,United States,us,2004,0.0,0.0,8.7,9.0,13.7,17.3,North America,8.01,483
+The College of William and Mary,United States,us,2004,0.0,0.0,8.7,10.7,19.9,13.7,North America,9.23,407
+The University of Akron,United States,us,2004,0.0,0.0,12.4,0.0,23.2,9.0,North America,8.02,481
+University College Cork,Ireland,ie,2004,0.0,0.0,15.1,3.9,21.8,9.1,Europe,9.07,423
+University College Dublin,Ireland,ie,2004,0.0,0.0,0.0,9.0,27.3,8.1,Europe,8.07,476
+University of Arkansas at Little Rock,United States,us,2004,0.0,0.0,0.0,7.6,27.7,7.9,North America,7.85,493
+University of Bari,Italy,it,2004,0.0,0.0,0.0,4.7,32.2,7.3,Europe,8.11,474
+University of Bradford,United Kingdom,gb,2004,0.0,0.0,12.4,6.1,18.7,8.3,Europe,8.27,465
+University of Bremen,Germany,de,2004,0.0,0.0,0.0,14.5,25.9,9.0,Europe,8.98,425
+University of Calcutta,India,in,2004,15.4,12.9,0.0,0.0,15.1,8.0,Asia,7.94,489
+University of Central Florida,United States,us,2004,0.0,0.0,15.1,0.0,25.2,7.3,North America,8.79,436
+University of Duisburg-Essen,Germany,de,2004,0.0,0.0,0.0,7.0,33.2,8.9,Europe,8.93,428
+University of Exeter,United Kingdom,gb,2004,0.0,0.0,0.0,11.1,26.5,8.4,Europe,8.36,457
+University of Fribourg,Switzerland,ch,2004,0.0,0.0,12.4,11.1,16.8,9.0,Europe,8.96,426
+University of Granada,Spain,es,2004,0.0,0.0,0.0,6.7,33.4,8.9,Europe,8.91,429
+University of Haifa,Israel,il,2004,0.0,0.0,8.7,5.1,22.2,8.0,Asia,8.0,484
+University of Idaho,United States,us,2004,0.0,0.0,8.7,7.6,22.8,13.6,North America,9.18,411
+University of Kansas Medical Center,United States,us,2004,0.0,0.0,15.1,3.9,19.8,8.7,North America,8.63,440
+University of KwaZulu-Natal,South Africa,za,2004,0.0,0.0,8.7,7.6,23.7,8.9,Africa,8.89,431
+University of Lisbon,Portugal,pt,2004,0.0,9.1,0.0,3.0,22.7,7.7,Portugal,7.73,502
+University of Louisville,United States,us,2004,0.0,0.0,0.0,7.6,32.4,10.9,North America,9.09,422
+University of Maastricht,Netherlands,nl,2004,0.0,0.0,0.0,5.1,32.8,12.1,Europe,8.79,436
+University of Maine,United States,us,2004,0.0,0.0,0.0,13.0,19.5,12.6,North America,7.76,499
+University of Maryland - Baltimore County,United States,us,2004,0.0,0.0,8.7,5.7,21.4,15.0,North America,8.66,439
+University of Massachusetts Boston,United States,us,2004,0.0,0.0,0.0,5.3,26.6,14.8,North America,7.86,492
+University of Mississippi,United States,us,2004,0.0,0.0,8.7,5.1,23.2,8.2,North America,8.22,469
+University of Nebraska Medical Center,United States,us,2004,0.0,0.0,17.5,1.6,21.9,9.1,North America,9.11,418
+University of Oulu,Finland,fi,2004,0.0,0.0,0.0,8.9,31.0,8.9,Europe,8.87,433
+University of Parma,Italy,it,2004,0.0,0.0,0.0,7.9,28.8,9.4,Europe,8.28,464
+University of Pretoria,South Africa,za,2004,0.0,0.0,0.0,10.3,26.0,8.1,Africa,8.07,476
+University of Provence (Aix-Marseille 1),France,fr,2004,8.9,0.0,8.7,3.4,21.8,8.5,Europe,8.52,448
+University of Quebec,Canada,ca,2004,0.0,0.0,0.0,7.4,31.2,8.6,North America,8.58,445
+University of Rennes 1,France,fr,2004,0.0,0.0,0.0,7.4,29.3,8.2,Europe,8.16,472
+University of Santiago Compostela,Spain,es,2004,0.0,0.0,0.0,5.1,33.4,8.6,Europe,8.56,446
+University of Sevilla,Spain,es,2004,0.0,0.0,0.0,7.4,30.6,8.5,Europe,8.45,453
+University of Sherbrooke,Canada,ca,2004,0.0,0.0,8.7,10.0,23.2,9.3,North America,9.31,405
+University of Siena,Italy,it,2004,0.0,0.0,0.0,6.1,28.2,14.0,Europe,8.26,468
+University of Surrey,United Kingdom,gb,2004,0.0,0.0,0.0,6.6,29.5,8.0,Europe,8.02,481
+University of Tennessee Health Science Center,United States,us,2004,0.0,0.0,8.7,1.6,27.6,8.4,North America,8.42,455
+University of Trento,Italy,it,2004,0.0,0.0,0.0,6.7,21.9,30.2,Europe,8.74,438
+University of Trieste,Italy,it,2004,0.0,0.0,0.0,10.1,29.1,13.1,Europe,9.15,414
+University of Tromso,Norway,no,2004,0.0,0.0,8.7,3.0,23.3,7.8,Europe,7.78,494
+University of Wuppertal,Germany,de,2004,0.0,0.0,12.4,6.9,18.1,8.3,Europe,8.31,463
+University of Zaragoza,Spain,es,2004,0.0,0.0,8.7,2.5,27.6,8.7,Europe,8.63,440
+West Virginia University,United States,us,2004,0.0,0.0,0.0,6.4,28.6,8.7,North America,7.87,491
+York University,Canada,ca,2004,0.0,0.0,0.0,12.8,25.5,8.5,North America,8.51,450

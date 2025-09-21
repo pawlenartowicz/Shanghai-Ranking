@@ -1,0 +1,501 @@
+name,region,region_code,year,Alumni,Award,HiCi,N&S,PUB,PCP,continent,total_score,rank
+Harvard University,United States,us,2012,100.0,100.0,100.0,100.0,100.0,71.1,North America,97.11,1
+Stanford University,United States,us,2012,38.0,79.7,88.9,71.6,69.6,49.2,North America,70.68,2
+Massachusetts Institute of Technology (MIT),United States,us,2012,69.0,83.2,68.2,69.2,61.6,64.1,North America,69.75,3
+University of California - Berkeley,United States,us,2012,67.5,80.9,69.7,68.5,68.1,53.4,North America,69.53,4
+University of Cambridge,United Kingdom,gb,2012,80.3,97.2,54.6,55.0,65.9,52.1,Europe,67.78,5
+California Institute of Technology,United States,us,2012,48.5,68.8,57.4,64.8,46.2,100.0,North America,62.29,6
+Princeton University,United States,us,2012,52.3,91.3,62.2,44.4,44.5,66.3,North America,60.34,7
+Columbia University,United States,us,2012,64.2,68.0,57.4,51.2,67.8,31.0,North America,58.4,8
+University of Chicago,United States,us,2012,61.8,85.3,52.2,40.6,49.2,38.9,North America,55.53,9
+University of Oxford,United Kingdom,gb,2012,51.2,56.6,48.9,52.1,68.9,40.3,Europe,54.45,10
+Yale University,United States,us,2012,45.7,45.5,59.7,58.0,62.3,35.9,North America,53.26,11
+University of California - Los Angeles,United States,us,2012,27.7,43.4,57.7,51.5,72.2,30.1,North America,50.74,12
+Cornell University,United States,us,2012,38.7,51.3,54.9,47.0,55.5,37.2,North America,49.33,13
+University of Pennsylvania,United States,us,2012,33.4,34.9,57.9,49.3,67.9,37.0,North America,49.04,14
+University of California - San Diego,United States,us,2012,20.3,36.6,60.3,52.8,64.0,34.1,North America,48.18,15
+University of Washington,United States,us,2012,22.4,32.5,55.1,51.2,71.3,27.2,North America,46.98,16
+The Johns Hopkins University,United States,us,2012,39.9,34.6,42.2,49.9,69.5,28.3,North America,46.06,17
+University of California - San Francisco,United States,us,2012,0.0,41.2,53.7,54.1,60.6,33.1,North America,45.23,18
+University of Wisconsin - Madison,United States,us,2012,32.5,35.9,52.1,39.8,64.2,24.7,North America,44.12,19
+The University of Tokyo,Japan,jp,2012,32.5,14.6,42.5,52.0,73.7,27.7,Asia,42.58,20
+University College London,United Kingdom,gb,2012,29.7,30.4,39.6,44.6,67.1,30.8,Europe,42.39,21
+University of Michigan - Ann Arbor,United States,us,2012,33.9,0.0,60.5,44.6,76.2,24.8,North America,42.13,22
+Swiss Federal Institute of Technology Zurich,Switzerland,ch,2012,31.2,36.6,36.7,44.6,53.9,45.6,Europe,42.04,23
+The Imperial College of Science,United Kingdom,gb,2012,15.3,36.9,41.6,39.6,62.5,35.6,Europe,41.21,24
+University of Illinois at Urbana-Champaign,United States,us,2012,31.6,37.4,43.3,36.9,56.1,27.8,North America,40.68,25
+Kyoto University,Japan,jp,2012,31.2,35.1,38.9,36.4,63.0,23.0,Asia,40.1,26
+New York University,United States,us,2012,29.7,32.9,42.2,41.0,55.7,22.6,North America,39.59,28
+University of Toronto,Canada,ca,2012,21.0,17.7,39.0,38.4,79.1,27.0,North America,39.64,27
+University of Minnesota,United States,us,2012,27.7,16.8,51.1,33.5,65.0,24.9,North America,38.54,29
+Northwestern University,United States,us,2012,16.3,22.8,48.5,37.9,58.1,26.4,North America,37.73,30
+Washington University in St. Louis,United States,us,2012,19.6,25.7,39.0,43.7,52.1,24.7,North America,36.53,31
+Rockefeller University,United States,us,2012,18.0,61.6,28.9,41.8,20.2,36.0,North America,35.9,32
+University of Colorado at Boulder,United States,us,2012,13.3,31.6,39.6,39.9,44.1,31.8,North America,35.55,33
+University of California - Santa Barbara,United States,us,2012,15.3,36.2,42.7,32.4,40.0,37.0,North America,35.49,34
+The University of Texas at Austin,United States,us,2012,17.1,16.8,45.7,34.6,56.0,24.9,North America,34.82,35
+Duke University,United States,us,2012,16.3,0.0,46.5,42.1,62.7,22.3,North America,34.12,36
+University of Paris Sud (Paris 11),France,fr,2012,32.1,55.9,16.2,20.0,48.8,25.4,Europe,33.93,37
+University of Maryland - College Park,United States,us,2012,20.3,20.6,41.5,31.9,51.7,25.9,North America,33.76,38
+University of British Columbia,Canada,ca,2012,16.3,19.4,32.4,32.6,64.2,22.8,North America,33.63,39
+The University of Manchester,United Kingdom,gb,2012,19.6,33.6,27.7,25.3,56.5,23.7,Europe,32.95,40
+University of North Carolina at Chapel Hill,United States,us,2012,9.4,16.8,39.6,30.8,59.2,22.9,North America,32.51,41
+Karolinska Institute,Sweden,se,2012,23.6,27.4,32.4,23.2,49.5,35.6,Europe,32.42,43
+Pierre and Marie Curie University - Paris 6,France,fr,2012,32.5,19.4,25.1,31.0,59.9,21.5,Europe,32.48,42
+University of Copenhagen,Denmark,dk,2012,23.0,19.4,25.9,29.3,58.6,32.3,Europe,32.17,44
+University of California - Irvine,United States,us,2012,0.0,30.2,36.9,29.5,46.4,26.6,North America,31.26,45
+University of Southern California,United States,us,2012,0.0,27.4,39.6,26.3,52.1,19.2,North America,31.0,46
+University of California - Davis,United States,us,2012,0.0,0.0,47.3,33.9,60.4,25.3,North America,30.85,47
+The University of Texas Southwestern Medical Center at Dallas,United States,us,2012,19.6,35.5,30.6,29.5,37.0,21.9,North America,30.67,48
+Pennsylvania State University - University Park,United States,us,2012,10.8,0.0,47.1,34.7,54.8,22.1,North America,30.61,49
+Vanderbilt University,United States,us,2012,16.3,29.9,32.4,21.9,51.0,18.8,North America,30.55,50
+Carnegie Mellon University,United States,us,2012,33.4,32.5,30.7,16.7,35.1,33.4,North America,29.68,52
+The University of Edinburgh,United Kingdom,gb,2012,21.7,13.7,27.1,34.8,50.0,24.7,Europe,29.76,51
+Technical University Munich,Germany,de,2012,36.8,22.2,24.6,21.3,47.2,28.8,Europe,29.62,55
+The Hebrew University of Jerusalem,Israel,il,2012,33.9,29.1,25.1,23.0,40.2,28.0,Asia,29.67,53
+Utrecht University,Netherlands,nl,2012,24.3,20.6,29.9,26.0,47.3,24.8,Europe,29.67,53
+Purdue University - West Lafayette,United States,us,2012,14.3,23.8,28.9,25.6,50.8,20.8,North America,29.33,56
+University of Melbourne,Australia,au,2012,18.0,13.7,24.0,22.7,63.0,27.1,Oceania,29.19,57
+University of Pittsburgh,United States,us,2012,19.6,0.0,42.2,23.5,60.9,18.0,North America,29.08,58
+University of Zurich,Switzerland,ch,2012,5.4,24.7,25.9,29.2,50.1,25.0,Europe,29.02,59
+University of Munich,Germany,de,2012,27.1,19.7,16.2,28.8,51.4,28.9,Europe,28.82,60
+Rutgers,United States,us,2012,10.8,19.4,38.9,26.0,43.2,21.9,North America,28.77,61
+University of Heidelberg,Germany,de,2012,14.3,26.1,19.1,27.0,49.4,28.4,Europe,28.59,62
+McGill University,Canada,ca,2012,32.1,0.0,31.5,24.6,57.8,24.5,North America,28.44,63
+The Australian National University,Australia,au,2012,14.3,19.8,32.3,24.4,43.1,28.9,Oceania,28.24,64
+Brown University,United States,us,2012,15.3,13.7,32.4,28.3,42.9,31.9,North America,28.18,66
+The Ohio State University - Columbus,United States,us,2012,13.3,0.0,40.5,25.5,59.5,17.7,North America,28.2,65
+University of Oslo,Norway,no,2012,18.8,33.6,17.7,15.9,51.1,25.4,Europe,28.08,67
+King's College London,United Kingdom,gb,2012,13.3,21.7,30.7,17.7,50.9,22.3,Europe,27.76,68
+University of Geneva,Switzerland,ch,2012,23.0,29.1,20.5,26.7,37.0,26.9,Europe,27.65,69
+University of Bristol,United Kingdom,gb,2012,7.7,16.8,28.9,29.6,45.3,27.3,Europe,27.62,70
+Boston University,United States,us,2012,12.1,11.9,29.8,26.6,51.2,20.8,North America,27.19,71
+University of Florida,United States,us,2012,18.0,0.0,37.4,20.0,60.4,17.1,North America,27.07,72
+Ecole Normale Superieure - Paris,France,fr,2012,50.0,24.4,12.4,17.4,27.3,55.0,Europe,26.8,74
+Leiden University,Netherlands,nl,2012,18.8,9.7,28.9,22.2,47.6,32.0,Europe,26.76,76
+University of Helsinki,Finland,fi,2012,13.3,16.8,24.0,20.0,52.7,27.7,Europe,26.8,74
+Uppsala University,Sweden,se,2012,18.8,28.3,14.5,22.0,48.1,23.9,Europe,26.85,73
+University of Arizona,United States,us,2012,15.3,0.0,29.8,35.9,49.3,20.7,North America,26.6,77
+Technion-Israel Institute of Technology,Israel,il,2012,21.0,38.8,16.2,16.9,35.3,25.6,Asia,26.1,78
+Arizona State University - Tempe,United States,us,2012,0.0,20.6,27.1,29.2,43.1,18.6,North America,25.86,79
+Moscow State University,Russia,ru,2012,43.7,34.1,0.0,9.1,48.1,29.0,Europe,25.53,80
+Stockholm University,Sweden,se,2012,25.4,28.3,16.2,19.8,38.2,23.1,Europe,25.35,81
+University of Utah,United States,us,2012,0.0,11.9,30.7,25.9,46.4,23.0,North America,25.28,82
+Osaka University,Japan,jp,2012,9.4,0.0,27.1,28.7,55.2,20.5,Asia,25.19,83
+Indiana University Bloomington,United States,us,2012,10.8,22.2,27.1,21.1,39.1,19.6,North America,24.94,84
+University of Basel,Switzerland,ch,2012,20.3,16.8,24.9,17.9,37.7,33.3,Europe,24.82,85
+Aarhus University,Denmark,dk,2012,12.1,22.8,7.2,23.9,50.8,26.6,Europe,24.81,87
+University of Nottingham,United Kingdom,gb,2012,12.1,20.6,24.0,17.7,45.8,19.9,Europe,24.82,85
+University of Rochester,United States,us,2012,26.0,7.9,28.0,22.4,41.5,21.7,North America,24.73,88
+Ghent University,Belgium,be,2012,5.4,13.7,17.7,18.7,55.6,30.0,Europe,24.68,89
+The University of Queensland,Australia,au,2012,13.3,0.0,21.7,23.1,58.7,25.7,Oceania,24.6,90
+Rice University,United States,us,2012,17.1,22.4,21.5,23.9,30.6,30.0,North America,24.39,91
+McMaster University,Canada,ca,2012,13.3,19.4,24.0,15.6,45.2,21.5,North America,24.32,92
+Texas A&M University - College Station,United States,us,2012,0.0,0.0,33.9,22.5,53.2,19.2,North America,23.84,95
+University of Sydney,Australia,au,2012,15.3,0.0,19.1,18.7,62.3,23.7,Oceania,23.92,93
+Weizmann Institute of Science,Israel,il,2012,13.3,16.8,24.0,32.0,28.4,22.8,Asia,23.85,94
+Michigan State University,United States,us,2012,9.4,0.0,36.9,16.3,51.5,18.0,North America,23.68,97
+Nagoya University,Japan,jp,2012,23.0,14.6,16.2,21.5,44.7,20.0,Asia,23.7,96
+The University of Western Australia,Australia,au,2012,14.3,14.6,25.8,13.3,44.2,26.7,Oceania,23.68,97
+Case Western Reserve University,United States,us,2012,32.1,11.2,21.7,18.7,39.3,22.2,North America,23.61,99
+University of Freiburg,Germany,de,2012,19.6,19.4,15.9,24.0,37.5,22.9,Europe,23.61,99
+Aix Marseille University,France,fr,2012,14.3,0.0,16.2,22.1,44.3,15.3,Europe,19.48,147
+Baylor College of Medicine,United States,us,2012,0.0,0.0,19.1,32.3,39.0,19.3,North America,20.01,136
+Catholic University of Leuven,Belgium,be,2012,0.0,0.0,22.9,15.2,53.3,25.0,Europe,20.78,124
+Catholic University of Louvain,Belgium,be,2012,10.8,13.7,17.7,10.8,39.8,26.6,Europe,20.14,132
+Emory University,United States,us,2012,0.0,0.0,32.4,24.3,49.4,17.5,North America,22.97,109
+Georgia Institute of Technology,United States,us,2012,13.3,0.0,26.0,19.3,44.2,25.1,North America,21.74,115
+Hokkaido University,Japan,jp,2012,12.1,16.8,14.5,18.0,45.3,18.8,Asia,22.01,113
+Joseph Fourier University (Grenoble 1),France,fr,2012,0.0,15.3,10.2,22.8,39.4,18.1,Europe,19.35,149
+London School of Economics and Political Science,United Kingdom,gb,2012,21.0,16.8,16.2,0.0,28.5,26.0,Europe,17.0,189
+Lund University,Sweden,se,2012,22.4,0.0,25.1,14.1,48.9,19.5,Europe,21.81,114
+Mayo Medical School,United States,us,2012,0.0,0.0,25.1,14.8,47.5,24.0,North America,19.88,138
+Monash University,Australia,au,2012,0.0,0.0,14.5,20.4,53.8,21.7,Oceania,19.91,137
+National Taiwan University,China-Taiwan,tw,2012,12.1,0.0,17.7,12.7,59.5,19.5,Asia,21.14,121
+National University of Singapore,Singapore,sg,2012,0.0,0.0,10.2,17.1,57.5,26.3,Asia,19.59,145
+Radboud University Nijmegen,Netherlands,nl,2012,17.1,0.0,7.2,17.8,50.0,30.3,Europe,19.74,140
+Seoul National University,South Korea,kr,2012,0.0,0.0,7.2,16.2,66.4,21.2,Asia,20.08,133
+Swiss Federal Institute of Technology of Lausanne,Switzerland,ch,2012,0.0,0.0,24.0,23.5,40.8,33.1,Europe,20.97,123
+Tel Aviv University,Israel,il,2012,0.0,0.0,24.0,16.6,48.4,24.4,Asia,20.24,130
+The University of Georgia,United States,us,2012,0.0,0.0,27.0,21.0,41.2,17.9,North America,19.63,142
+The University of Sheffield,United Kingdom,gb,2012,18.8,13.7,19.5,18.8,44.0,21.8,Europe,23.26,106
+Tohoku University,Japan,jp,2012,15.3,0.0,21.4,23.2,55.1,20.7,Asia,23.54,101
+Tokyo Institute of Technology,Japan,jp,2012,13.3,0.0,21.7,20.2,40.3,25.1,Asia,20.28,128
+Tufts University,United States,us,2012,15.3,16.8,22.9,14.1,36.6,24.7,North America,22.08,111
+University of Alberta,Canada,ca,2012,12.1,0.0,21.4,22.1,55.0,20.7,North America,22.98,108
+University of Amsterdam,Netherlands,nl,2012,5.4,0.0,19.1,18.0,52.8,25.8,Europe,21.1,122
+University of Birmingham,United Kingdom,gb,2012,19.6,9.7,21.6,16.1,44.7,20.5,Europe,22.43,110
+University of Bonn,Germany,de,2012,16.3,20.4,14.7,21.1,40.9,23.2,Europe,23.37,104
+University of California - Riverside,United States,us,2012,0.0,0.0,28.9,34.8,30.5,32.1,North America,22.05,112
+University of California - Santa Cruz,United States,us,2012,13.3,0.0,27.1,27.4,33.5,27.2,North America,21.65,116
+University of Delaware,United States,us,2012,10.8,16.8,22.9,11.6,31.4,18.6,North America,19.48,147
+University of Frankfurt,Germany,de,2012,32.1,0.0,19.1,21.3,38.5,22.9,Europe,21.28,119
+University of Goettingen,Germany,de,2012,28.7,15.3,16.2,18.9,39.6,23.0,Europe,23.17,107
+University of Groningen,Netherlands,nl,2012,0.0,19.4,17.7,18.3,48.2,26.9,Europe,23.41,103
+University of Hawaii at Manoa,United States,us,2012,0.0,0.0,26.1,26.3,36.1,18.1,North America,19.51,146
+University of Iowa,United States,us,2012,0.0,0.0,30.7,23.2,43.9,17.8,North America,21.34,118
+University of Liverpool,United Kingdom,gb,2012,18.0,13.7,12.5,18.4,39.8,20.4,Europe,20.72,125
+University of Massachusetts Amherst,United States,us,2012,14.3,0.0,33.9,15.1,36.1,22.0,North America,20.65,126
+University of Massachusetts Chan Medical School,United States,us,2012,0.0,20.6,14.5,27.6,27.5,20.1,North America,20.05,134
+University of Montreal,Canada,ca,2012,12.1,0.0,14.5,19.9,50.4,19.8,North America,20.15,131
+University of Muenster,Germany,de,2012,20.3,13.7,12.2,15.7,36.4,19.9,Europe,19.62,143
+University of New South Wales,Australia,au,2012,0.0,0.0,20.4,14.2,53.5,20.8,Oceania,19.7,141
+University of Paris Diderot (Paris 7),France,fr,2012,12.1,9.7,12.5,26.8,44.3,17.1,Europe,21.58,117
+University of Pisa,Italy,it,2012,14.3,23.8,14.5,5.4,37.0,20.3,Europe,19.6,144
+University of Roma - La Sapienza,Italy,it,2012,12.1,13.7,10.2,15.3,48.9,15.5,Europe,20.38,127
+University of Sao Paulo,Brazil,br,2012,0.0,0.0,10.2,10.8,72.8,14.9,South America,20.25,129
+University of Strasbourg,France,fr,2012,26.6,22.1,17.7,17.6,36.0,19.3,Europe,23.27,105
+University of Sussex,United Kingdom,gb,2012,0.0,23.1,20.5,13.9,28.5,26.3,Europe,19.83,139
+University of Virginia,United States,us,2012,0.0,0.0,33.9,29.0,45.1,19.1,North America,23.51,102
+University of Wageningen,Netherlands,nl,2012,0.0,0.0,28.2,17.4,39.3,30.5,Europe,20.03,135
+VU University Amsterdam,Netherlands,nl,2012,0.0,0.0,24.0,16.8,51.3,28.3,Europe,21.25,120
+Cardiff University,United Kingdom,gb,2012,0.0,16.8,7.2,20.0,40.6,17.9,Europe,18.71,159
+Colorado State University,United States,us,2012,0.0,0.0,30.7,13.0,34.8,19.8,North America,17.68,178
+Dartmouth College,United States,us,2012,18.8,0.0,24.0,16.4,29.0,21.5,North America,17.91,174
+Erasmus University Rotterdam,Netherlands,nl,2012,0.0,15.3,21.7,6.3,35.1,24.5,Europe,18.13,168
+George Mason University,United States,us,2012,0.0,32.9,10.2,10.2,27.6,17.6,North America,17.94,173
+Iowa State University,United States,us,2012,0.0,0.0,22.9,17.8,41.8,19.9,North America,18.49,163
+Kyushu University,Japan,jp,2012,0.0,0.0,16.2,17.8,46.0,17.5,Asia,17.75,175
+Mount Sinai School of Medicine,United States,us,2012,0.0,0.0,20.5,23.5,34.8,18.6,North America,17.62,179
+National Autonomous University of Mexico,Mexico,mx,2012,13.3,0.0,6.6,11.6,47.3,21.6,North America,16.59,195
+North Carolina State University - Raleigh,United States,us,2012,0.0,0.0,28.0,12.3,41.6,18.1,North America,18.19,167
+Oregon Health and Science University,United States,us,2012,0.0,0.0,19.1,22.0,35.2,20.9,North America,17.35,184
+Oregon State University,United States,us,2012,10.8,0.0,26.1,20.5,33.6,21.4,North America,19.26,151
+Peking University,China,cn,2012,0.0,0.0,0.0,15.2,61.9,17.4,Asia,17.16,188
+Shanghai Jiao Tong University,China,cn,2012,0.0,0.0,7.9,9.1,58.8,17.9,Asia,16.95,191
+State University of New York at Stony Brook,United States,us,2012,0.0,0.0,19.6,21.7,36.4,16.8,North America,17.22,187
+Technical University of Denmark,Denmark,dk,2012,5.4,11.9,17.6,14.6,38.3,20.0,Europe,19.02,155
+The Chinese University of Hong Kong,China-Hong Kong,hk,2012,0.0,14.6,16.1,6.5,42.6,21.6,Asia,18.12,169
+The University of Auckland,New Zealand,nz,2012,14.3,0.0,10.2,16.7,38.5,19.4,Oceania,16.45,201
+The University of Glasgow,United Kingdom,gb,2012,7.7,0.0,21.5,17.2,41.1,20.1,Europe,18.74,158
+The University of Hong Kong,China-Hong Kong,hk,2012,0.0,0.0,12.7,14.3,46.0,21.6,Asia,16.76,194
+The University of Texas Health Science Center at Houston,United States,us,2012,0.0,15.8,17.7,13.7,30.5,26.9,North America,18.23,166
+The University of Texas M. D. Anderson Cancer Center,United States,us,2012,0.0,0.0,21.7,19.3,41.9,27.4,North America,19.32,150
+Tsinghua University,China,cn,2012,10.8,0.0,0.0,17.3,57.0,16.4,Asia,17.58,180
+University Libre Bruxelles,Belgium,be,2012,17.1,16.8,12.5,13.5,31.8,25.0,Europe,19.13,153
+University of Bern,Switzerland,ch,2012,13.3,0.0,12.5,21.0,39.6,24.8,Europe,18.43,165
+University of Buenos Aires,Argentina,ar,2012,15.3,24.7,0.0,8.0,36.0,19.7,South America,17.24,186
+University of Cologne,Germany,de,2012,0.0,11.9,7.2,19.8,35.9,18.7,Europe,16.83,193
+University of Gothenburg,Sweden,se,2012,0.0,15.8,7.2,10.9,40.4,17.0,Europe,16.56,196
+University of Hamburg,Germany,de,2012,12.1,0.0,17.7,16.9,34.9,18.8,Europe,16.99,190
+University of Illinois at Chicago,United States,us,2012,0.0,0.0,27.8,13.7,44.6,17.4,North America,18.96,156
+Kiel University,Germany,de,2012,10.8,13.7,10.2,15.2,31.6,17.2,Europe,16.94,192
+University of Leeds,United Kingdom,gb,2012,18.0,0.0,14.5,19.3,43.9,18.8,Europe,19.22,152
+University of Mainz,Germany,de,2012,0.0,7.9,17.7,16.1,37.1,19.4,Europe,17.7,177
+University of Maryland - Baltimore,United States,us,2012,0.0,0.0,24.0,17.2,37.1,16.7,North America,17.33,185
+University of Miami,United States,us,2012,0.0,0.0,24.0,20.0,41.2,14.9,North America,18.53,162
+University of Milan,Italy,it,2012,18.0,0.0,18.4,11.2,44.8,19.2,Europe,18.6,161
+University of Nebraska - Lincoln,United States,us,2012,18.0,0.0,16.2,14.9,34.7,15.8,North America,16.54,197
+University of Padua,Italy,it,2012,0.0,0.0,12.5,18.1,47.5,19.4,Europe,17.56,181
+University of Paris Descartes (Paris 5),France,fr,2012,12.1,9.7,10.2,17.6,42.1,15.3,Europe,18.66,160
+University of Southampton,United Kingdom,gb,2012,0.0,0.0,19.3,19.3,43.2,21.3,Europe,18.49,163
+University of Tennessee - Knoxville,United States,us,2012,10.8,0.0,21.7,14.3,38.2,14.4,North America,17.36,182
+University of Tsukuba,Japan,jp,2012,0.0,20.2,11.7,10.8,36.5,15.2,Asia,17.36,182
+University of Tuebingen,Germany,de,2012,23.6,0.0,14.5,18.6,39.9,21.3,Europe,19.09,154
+University of Vienna,Austria,at,2012,14.3,0.0,14.5,20.7,37.3,21.7,Europe,18.1,170
+University of Warwick,United Kingdom,gb,2012,0.0,0.0,25.1,15.3,37.7,20.9,Europe,17.71,176
+University of Waterloo,Canada,ca,2012,0.0,0.0,19.1,12.3,41.0,20.5,North America,16.53,198
+University of Wuerzburg,Germany,de,2012,20.3,0.0,23.6,16.0,34.0,20.2,Europe,18.77,157
+Virginia Commonwealth University,United States,us,2012,10.8,14.6,17.7,11.7,33.5,14.1,North America,17.99,172
+Virginia Polytechnic Institute and State University,United States,us,2012,12.1,0.0,22.9,12.3,40.2,17.5,North America,18.04,171
+Zhejiang University,China,cn,2012,0.0,0.0,0.0,12.3,61.8,17.1,Asia,16.53,198
+Autonomous University of Madrid,Spain,es,2012,0.0,0.0,12.5,13.7,39.0,16.6,Europe,14.7,235
+Brandeis University,United States,us,2012,20.3,0.0,7.2,19.9,18.8,23.6,North America,13.57,276
+Charles University in Prague,Czech Republic,cz,2012,9.4,0.0,0.0,12.3,42.9,18.1,Europe,13.79,270
+City University of Hong Kong,China-Hong Kong,hk,2012,0.0,0.0,16.2,0.0,38.4,21.1,Asia,13.03,300
+Claude Bernard University Lyon 1,France,fr,2012,10.8,0.0,0.0,19.9,40.4,13.8,Europe,14.52,240
+Complutense University of Madrid,Spain,es,2012,20.3,0.0,0.0,8.2,42.9,11.0,Europe,13.35,282
+Dalhousie University,Canada,ca,2012,0.0,0.0,14.5,14.2,33.6,16.8,North America,14.14,253
+Delft University of Technology,Netherlands,nl,2012,12.1,0.0,7.2,18.2,37.7,19.5,Europe,15.78,214
+Dresden University of Technology,Germany,de,2012,0.0,0.0,7.2,12.3,37.9,17.5,Europe,13.23,289
+Florida State University,United States,us,2012,0.0,0.0,19.1,14.7,38.5,18.3,North America,16.29,203
+Fudan University,China,cn,2012,0.0,0.0,7.1,13.1,51.5,18.3,Asia,16.17,205
+Karlsruhe Institute of Technology (KIT),Germany,de,2012,0.0,0.0,9.8,14.7,36.1,17.3,Europe,13.85,268
+King Saud University,Saudi Arabia,sa,2012,0.0,0.0,31.6,5.2,39.6,11.4,Asia,16.42,202
+Korea Advanced Institute of Science and Technology,South Korea,kr,2012,0.0,0.0,6.6,15.2,39.8,27.2,Asia,15.04,231
+Lancaster University,United Kingdom,gb,2012,0.0,0.0,17.7,9.6,29.4,18.8,Europe,13.22,290
+Laval University,Canada,ca,2012,0.0,0.0,15.9,9.5,36.5,15.0,North America,13.88,265
+Louisiana State University - Baton Rouge,United States,us,2012,0.0,0.0,17.3,16.7,35.4,14.5,North America,15.33,222
+Macquarie University,Australia,au,2012,0.0,0.0,16.2,12.3,30.1,21.2,Oceania,13.84,269
+Medical University of Vienna,Austria,at,2012,9.4,9.7,7.2,7.5,32.2,16.5,Europe,13.91,264
+Nanjing University,China,cn,2012,0.0,0.0,1.4,10.0,47.1,16.3,Asia,13.33,284
+Nanyang Technological University,Singapore,sg,2012,0.0,0.0,0.0,7.0,48.5,21.1,Asia,13.21,291
+National Cheng Kung University (NCKU),China-Taiwan,tw,2012,0.0,0.0,10.2,2.1,45.9,18.0,Asia,13.44,279
+National Tsing Hua University,China-Taiwan,tw,2012,13.3,0.0,10.2,8.5,34.4,20.5,Asia,14.0,258
+Newcastle University,United Kingdom,gb,2012,0.0,0.0,14.5,18.7,36.4,17.5,Europe,15.67,216
+Norwegian University of Science and Technology,Norway,no,2012,14.3,0.0,10.2,14.3,36.1,16.5,Europe,15.2,225
+Paul Sabatier University (Toulouse 3),France,fr,2012,0.0,0.0,7.2,19.2,37.7,12.7,Europe,14.09,257
+Polytechnic Institute of Milan,Italy,it,2012,7.7,15.3,0.0,7.1,30.4,17.1,Europe,13.04,299
+Queen Mary,United Kingdom,gb,2012,18.8,0.0,16.2,14.3,30.2,18.9,Europe,15.91,210
+Queen's University,Canada,ca,2012,0.0,0.0,16.2,13.7,33.9,18.7,North America,14.63,237
+Rensselaer Polytechnic Institute,United States,us,2012,13.3,0.0,17.7,12.0,23.3,22.1,North America,14.14,253
+Royal Institute of Technology,Sweden,se,2012,0.0,15.3,7.2,10.8,35.8,21.4,Europe,15.96,208
+RWTH Aachen University,Germany,de,2012,0.0,0.0,10.2,9.2,40.2,18.4,Europe,13.76,272
+Scuola Normale Superiore - Pisa,Italy,it,2012,0.0,0.0,14.5,7.5,17.3,57.9,Europe,13.65,275
+Simon Fraser University,Canada,ca,2012,0.0,0.0,14.5,12.1,34.0,18.1,North America,13.93,263
+State University of Campinas,Brazil,br,2012,0.0,0.0,7.2,8.0,42.0,18.7,South America,13.31,285
+State University of New York at Buffalo,United States,us,2012,0.0,0.0,16.2,6.2,39.0,14.8,North America,13.76,272
+Sungkyunkwan University,South Korea,kr,2012,0.0,0.0,0.0,11.1,44.7,19.3,Asia,13.09,297
+Technical University of Berlin,Germany,de,2012,17.1,0.0,15.6,6.0,29.4,15.5,Europe,13.46,278
+The George Washington University,United States,us,2012,12.1,0.0,12.5,10.4,33.8,15.9,North America,14.14,253
+The Hong Kong Polytechnic University,China-Hong Kong,hk,2012,0.0,0.0,12.5,3.4,41.0,19.6,Asia,13.34,283
+The Hong Kong University of Science and Technology,China-Hong Kong,hk,2012,0.0,0.0,17.6,8.3,30.8,22.2,Asia,13.56,277
+The University of Adelaide,Australia,au,2012,15.3,0.0,10.2,10.7,37.7,21.4,Oceania,15.39,221
+The University of Alabama at Birmingham,United States,us,2012,0.0,0.0,16.2,18.0,40.8,14.7,North America,16.47,200
+The University of Calgary,Canada,ca,2012,0.0,0.0,10.2,18.4,44.1,16.4,North America,16.18,204
+The University of Connecticut - Storrs,United States,us,2012,12.1,0.0,15.9,10.2,34.2,13.2,North America,14.59,238
+The University of New Mexico - Albuquerque,United States,us,2012,0.0,0.0,12.5,17.9,34.9,14.5,North America,14.51,241
+The University of Reading,United Kingdom,gb,2012,0.0,0.0,14.5,14.8,27.7,17.9,Europe,13.19,293
+Thomas Jefferson University,United States,us,2012,0.0,0.0,17.7,6.9,27.3,27.2,North America,13.1,296
+Trinity College Dublin,Ireland,ie,2012,10.8,13.7,7.2,12.2,31.4,16.3,Europe,15.61,218
+Umea University,Sweden,se,2012,0.0,0.0,14.5,13.0,33.1,15.9,Europe,13.71,274
+University of Aberdeen,United Kingdom,gb,2012,0.0,13.7,10.2,12.3,32.3,19.3,Europe,15.63,217
+University of Antwerp,Belgium,be,2012,0.0,0.0,10.2,10.6,35.8,25.6,Europe,13.88,265
+University of Barcelona,Spain,es,2012,0.0,0.0,10.2,10.6,50.4,15.7,Europe,15.81,213
+University of Bergen,Norway,no,2012,0.0,0.0,7.2,15.7,36.8,18.3,Europe,13.77,271
+Ruhr University Bochum,Germany,de,2012,0.0,0.0,12.5,8.3,36.1,16.9,Europe,13.07,298
+University of Bologna,Italy,it,2012,0.0,0.0,10.2,11.3,46.4,15.8,Europe,15.16,226
+University of Cape Town,South Africa,za,2012,19.6,0.0,10.2,13.0,34.1,17.4,Africa,15.16,226
+University of Central Florida,United States,us,2012,0.0,0.0,17.1,11.5,28.8,16.5,North America,13.13,294
+University of Cincinnati,United States,us,2012,0.0,0.0,22.9,8.2,39.4,14.2,North America,15.52,219
+University of Colorado at Denver,United States,us,2012,0.0,0.0,17.7,9.9,37.2,13.1,North America,14.27,248
+University of Duesseldorf,Germany,de,2012,12.1,0.0,12.1,10.6,30.7,15.4,Europe,13.43,280
+University of Durham,United Kingdom,gb,2012,0.0,0.0,19.1,17.3,32.9,20.6,Europe,15.92,209
+University of East Anglia,United Kingdom,gb,2012,14.3,0.0,16.0,16.4,28.6,21.2,Europe,15.75,215
+University of Erlangen-Nuremberg,Germany,de,2012,0.0,0.0,14.5,15.6,40.3,19.7,Europe,16.05,207
+University of Exeter,United Kingdom,gb,2012,0.0,0.0,7.2,18.9,30.7,19.1,Europe,13.27,287
+University of Florence,Italy,it,2012,0.0,0.0,16.2,13.8,37.3,16.3,Europe,15.09,229
+University of Guelph,Canada,ca,2012,0.0,0.0,17.7,12.8,31.9,18.3,North America,14.31,244
+University of Houston,United States,us,2012,0.0,0.0,20.5,12.5,35.0,18.9,North America,15.49,220
+University of Innsbruck,Austria,at,2012,0.0,9.7,7.2,14.3,24.7,20.3,Europe,13.21,291
+University of Kansas - Lawrence,United States,us,2012,12.1,0.0,12.5,9.9,40.0,13.8,North America,15.07,230
+University of Kentucky,United States,us,2012,10.8,0.0,7.2,10.8,40.6,13.1,North America,14.11,256
+University of Lausanne,Switzerland,ch,2012,0.0,0.0,12.4,21.7,32.5,19.2,Europe,15.24,224
+University of Leicester,United Kingdom,gb,2012,0.0,0.0,19.1,18.2,33.6,19.9,Europe,16.17,205
+University of Leipzig,Germany,de,2012,12.1,13.7,0.0,8.0,33.9,16.6,Europe,13.99,259
+University of Liege,Belgium,be,2012,7.7,0.0,10.2,14.7,31.5,22.4,Europe,14.29,246
+University of Lorraine,France,fr,2012,12.1,16.8,0.0,11.3,32.4,11.4,Europe,14.45,242
+University of Maastricht,Netherlands,nl,2012,0.0,0.0,7.2,7.8,40.2,22.3,Europe,13.27,287
+University of Manitoba,Canada,ca,2012,0.0,0.0,16.2,7.8,34.8,15.3,North America,13.29,286
+University of Marburg,Germany,de,2012,10.8,0.0,14.5,14.9,30.0,16.1,Europe,14.57,239
+University of Medicine and Dentistry New Jersey,United States,us,2012,0.0,0.0,21.7,12.1,30.0,14.0,North America,14.16,252
+University of Missouri - Columbia,United States,us,2012,9.4,0.0,7.2,14.9,38.1,13.2,North America,14.3,245
+University of Montpellier 2,France,fr,2012,10.8,0.0,12.5,15.5,30.2,16.5,Europe,14.37,243
+University of Notre Dame,United States,us,2012,13.3,0.0,17.7,13.7,31.9,18.9,North America,15.88,212
+University of Oregon,United States,us,2012,9.4,0.0,10.2,18.5,27.3,18.1,North America,13.95,260
+University of Otago,New Zealand,nz,2012,0.0,0.0,14.5,12.2,35.1,26.4,Oceania,15.0,232
+University of Ottawa,Canada,ca,2012,0.0,0.0,7.2,14.5,41.0,16.9,North America,14.23,249
+University of Paris Dauphine (Paris 9),France,fr,2012,16.3,27.4,7.2,0.0,11.9,22.0,Europe,13.13,294
+University of Saskatchewan,Canada,ca,2012,9.4,0.0,15.7,8.1,33.4,15.6,North America,13.94,261
+University of Science and Technology of China,China,cn,2012,0.0,0.0,7.2,11.9,44.6,21.3,Asia,14.87,233
+University of South Carolina - Columbia,United States,us,2012,0.0,0.0,16.2,11.5,34.6,14.8,North America,13.94,261
+University of South Florida,United States,us,2012,0.0,0.0,12.5,11.4,39.5,16.1,North America,14.29,246
+University of Southern Denmark,Denmark,dk,2012,0.0,0.0,14.5,10.8,33.6,16.5,Europe,13.43,280
+University of St Andrews,United Kingdom,gb,2012,10.8,0.0,7.6,17.9,27.9,21.2,Europe,13.88,265
+University of Stuttgart,Germany,de,2012,19.6,0.0,10.2,15.2,28.0,15.6,Europe,14.2,250
+University of Turin,Italy,it,2012,16.3,0.0,12.4,8.1,39.3,17.4,Europe,15.33,222
+University of York,United Kingdom,gb,2012,0.0,0.0,17.7,14.2,31.9,20.5,Europe,14.81,234
+Washington State University - Pullman,United States,us,2012,0.0,0.0,20.5,11.9,30.5,15.9,North America,14.17,251
+Western University,Canada,ca,2012,0.0,0.0,10.2,16.6,43.7,18.0,North America,15.9,211
+Yeshiva University,United States,us,2012,0.0,0.0,12.5,17.7,33.2,19.7,North America,14.65,236
+Yonsei University,South Korea,kr,2012,0.0,0.0,7.2,7.6,50.9,19.6,Asia,15.1,228
+Aristotle University of Thessaloniki,Greece,gr,2012,0.0,0.0,9.8,3.2,35.5,16.0,Europe,11.3,361
+Autonomous University of Barcelona,Spain,es,2012,0.0,0.0,0.0,11.9,43.2,16.6,Europe,12.68,312
+Bar-Ilan University,Israel,il,2012,0.0,0.0,14.5,8.1,27.0,13.7,Asia,11.29,362
+Ben-Gurion University of the Negev,Israel,il,2012,0.0,0.0,7.2,7.3,33.2,15.0,Asia,11.04,374
+Brigham Young University,United States,us,2012,9.4,0.0,14.5,4.9,27.2,12.3,North America,11.49,351
+Chalmers University of Technology,Sweden,se,2012,0.0,0.0,17.7,9.7,27.0,18.2,Europe,12.7,310
+Chang Gung University,China-Taiwan,tw,2012,0.0,0.0,7.2,3.0,34.2,19.6,Asia,10.84,390
+China Agricultural University,China,cn,2012,0.0,0.0,0.0,8.5,38.6,15.3,Asia,10.95,382
+City University of New York City College,United States,us,2012,30.2,0.0,10.2,8.4,15.7,17.2,North America,11.6,348
+Clemson University,United States,us,2012,0.0,0.0,12.5,8.9,28.1,14.5,North America,11.35,355
+Drexel University,United States,us,2012,0.0,0.0,7.2,8.8,29.6,16.9,North America,10.81,393
+Ecole Polytechnique,France,fr,2012,18.0,0.0,10.2,8.3,26.9,20.2,Europe,12.9,306
+Eindhoven University of Technology,Netherlands,nl,2012,0.0,0.0,7.2,5.7,32.1,19.5,Europe,10.95,382
+Eotvos Lorand University,Hungary,hu,2012,14.3,0.0,10.2,10.1,22.8,12.4,Europe,11.29,362
+Federal University of Minas Gerais,Brazil,br,2012,0.0,0.0,7.2,3.7,36.3,16.1,South America,11.05,373
+Federal University of Rio de Janeiro,Brazil,br,2012,0.0,0.0,0.0,10.1,40.0,17.8,South America,11.8,340
+Flinders University,Australia,au,2012,16.3,0.0,10.2,5.2,25.6,19.8,Oceania,11.81,338
+Georgetown University,United States,us,2012,0.0,0.0,12.2,7.8,31.2,16.6,North America,11.9,331
+Griffith University,Australia,au,2012,0.0,0.0,7.2,7.3,32.2,16.8,Oceania,11.02,376
+Hanyang University,South Korea,kr,2012,0.0,0.0,0.0,7.2,39.2,19.4,Asia,11.22,367
+Hiroshima University,Japan,jp,2012,0.0,0.0,9.6,13.7,33.7,14.5,Asia,12.85,308
+Huazhong University of Science and Technology,China,cn,2012,0.0,0.0,0.0,4.8,44.8,13.1,Asia,11.23,365
+Indian Institute of Science,India,in,2012,0.0,0.0,14.5,4.8,33.7,16.0,Asia,12.2,324
+Indiana University-Purdue University at Indianapolis,United States,us,2012,0.0,0.0,0.0,9.0,38.6,12.4,North America,10.76,399
+Industrial Physics and Chemistry Higher Educational Institution - Paris,France,fr,2012,7.7,19.4,0.0,9.5,16.1,27.9,Europe,12.56,316
+Jagiellonian University,Poland,pl,2012,10.8,0.0,7.2,7.5,31.2,14.6,Europe,11.72,342
+James Cook University,Australia,au,2012,0.0,0.0,10.2,12.9,25.5,20.9,Oceania,11.81,338
+Jilin University,China,cn,2012,0.0,0.0,0.0,7.0,44.0,11.1,Asia,11.31,360
+Kanazawa University,Japan,jp,2012,0.0,0.0,10.2,11.5,25.5,14.1,Asia,10.85,389
+Kansas State University,United States,us,2012,0.0,0.0,14.2,8.3,28.8,13.6,North America,11.62,346
+Keio University,Japan,jp,2012,0.0,0.0,10.2,14.1,33.8,13.0,Asia,12.92,304
+King Abdulaziz University,Saudi Arabia,sa,2012,0.0,0.0,31.6,0.0,23.2,8.7,Asia,11.83,337
+King Fahd University of Petroleum & Minerals,Saudi Arabia,sa,2012,0.0,0.0,25.9,4.8,19.9,17.6,Asia,11.88,333
+Kobe University,Japan,jp,2012,0.0,0.0,10.2,14.0,30.4,13.9,Asia,12.31,320
+Korea University,South Korea,kr,2012,0.0,0.0,0.0,7.2,48.0,19.1,Asia,12.95,303
+Linkoping University,Sweden,se,2012,0.0,0.0,7.2,6.4,32.8,14.9,Europe,10.77,398
+Medical University of South Carolina,United States,us,2012,0.0,0.0,14.5,6.3,29.4,18.1,North America,11.85,336
+National and Kapodistrian University of Athens,Greece,gr,2012,0.0,0.0,11.3,3.7,40.8,18.3,Europe,12.99,301
+National Chiao Tung University,China-Taiwan,tw,2012,0.0,0.0,7.2,6.7,36.5,19.6,Asia,12.04,327
+Northeastern University,United States,us,2012,0.0,0.0,7.2,14.8,28.2,16.2,North America,11.66,345
+Okayama University,Japan,jp,2012,0.0,0.0,7.2,12.2,30.7,12.1,Asia,11.23,365
+Pohang University of Science and Technology,South Korea,kr,2012,0.0,0.0,0.0,12.2,31.8,31.0,Asia,11.9,331
+Polytechnic University of Valencia,Spain,es,2012,0.0,0.0,6.6,11.7,32.6,14.0,Europe,11.58,349
+Queen's University Belfast,United Kingdom,gb,2012,18.8,0.0,0.0,11.4,31.3,16.2,Europe,12.04,327
+Saint Louis University,United States,us,2012,0.0,11.9,10.2,4.8,23.6,11.4,North America,11.24,364
+San Diego State University,United States,us,2012,0.0,0.0,14.5,13.0,26.5,16.6,North America,12.46,317
+UNESP,Brazil,br,2012,0.0,0.0,0.0,6.2,43.9,19.1,South America,11.93,330
+Shandong University,China,cn,2012,0.0,0.0,0.0,4.9,45.5,12.5,Asia,11.33,357
+Sichuan University,China,cn,2012,0.0,0.0,0.0,2.6,47.1,12.8,Asia,11.22,367
+State University of New York at Albany,United States,us,2012,0.0,0.0,16.2,7.5,26.1,17.4,North America,11.7,344
+SUNY Downstate Health Sciences University,United States,us,2012,0.0,15.8,10.2,6.0,15.7,16.7,North America,11.21,369
+Stockholm School of Economics,Sweden,se,2012,0.0,16.8,0.0,0.0,10.6,37.6,Europe,9.24,478
+Sun Yat-sen University,China,cn,2012,0.0,0.0,0.0,6.1,47.7,15.0,Asia,12.26,321
+Swedish University of Agricultural Sciences,Sweden,se,2012,0.0,0.0,12.5,11.5,28.4,21.1,Europe,12.59,314
+Swinburne University of Technology,Australia,au,2012,0.0,0.0,12.5,12.6,20.0,20.6,Oceania,11.08,372
+Syracuse University,United States,us,2012,0.0,0.0,16.2,6.7,24.7,13.0,North America,10.82,392
+Technical University Darmstadt,Germany,de,2012,15.3,0.0,7.2,5.5,27.6,13.4,Europe,10.93,384
+Temple University,United States,us,2012,0.0,0.0,12.5,7.6,31.5,10.8,North America,11.4,352
+The University of Dundee,United Kingdom,gb,2012,0.0,0.0,16.2,12.7,25.8,17.5,Europe,12.69,311
+The University of Montana - Missoula,United States,us,2012,5.4,0.0,14.5,13.9,16.4,15.4,North America,11.04,374
+The University of Texas at Dallas,United States,us,2012,0.0,0.0,10.2,15.0,26.1,21.4,North America,12.4,318
+The University of Texas Health Science Center at San Antonio,United States,us,2012,0.0,0.0,22.9,5.4,28.0,16.6,North America,12.92,304
+The University of Texas Medical Branch at Galveston,United States,us,2012,0.0,0.0,17.7,4.9,23.8,15.1,North America,10.79,394
+Tokyo Medical and Dental University,Japan,jp,2012,0.0,0.0,7.2,14.0,24.0,23.4,Asia,11.38,354
+Tulane University,United States,us,2012,0.0,0.0,14.5,12.6,26.3,15.4,North America,12.22,322
+University College Cork,Ireland,ie,2012,0.0,0.0,16.2,6.7,25.0,13.2,Europe,10.9,387
+University College Dublin,Ireland,ie,2012,0.0,0.0,7.2,11.9,35.9,16.6,Europe,12.66,313
+University of Alaska - Fairbanks,United States,us,2012,0.0,0.0,14.5,12.1,20.4,15.8,North America,10.98,379
+University of Bath,United Kingdom,gb,2012,0.0,0.0,10.2,13.7,28.3,19.0,Europe,12.34,319
+University of Bordeaux 1,France,fr,2012,0.0,0.0,12.5,17.5,21.5,14.1,Europe,11.71,343
+University of Genova,Italy,it,2012,0.0,0.0,14.5,4.5,30.2,15.6,Europe,11.4,352
+University of Giessen,Germany,de,2012,0.0,0.0,7.2,10.1,31.2,14.5,Europe,11.15,371
+University of Halle-Wittenberg,Germany,de,2012,0.0,6.9,7.2,12.7,25.9,13.2,Europe,11.86,334
+University of Konstanz,Germany,de,2012,0.0,0.0,14.2,10.5,23.0,12.5,Europe,10.79,394
+University of Naples Federico II,Italy,it,2012,0.0,0.0,7.2,5.6,40.2,14.3,Europe,12.03,329
+University of Nebraska Medical Center,United States,us,2012,0.0,0.0,16.2,7.4,23.6,14.0,North America,10.84,390
+University of New Hampshire - Durham,United States,us,2012,0.0,0.0,14.5,12.5,21.6,14.9,North America,11.21,369
+University of Newcastle,Australia,au,2012,0.0,0.0,12.2,6.1,28.7,19.5,Oceania,11.35,355
+University of Oklahoma - Norman,United States,us,2012,0.0,0.0,10.2,9.0,28.9,13.7,North America,10.99,378
+University of Oulu,Finland,fi,2012,12.1,0.0,7.2,7.7,28.8,13.7,Europe,11.32,358
+University of Porto,Portugal,pt,2012,0.0,0.0,0.0,7.5,38.5,16.9,Portugal,10.89,388
+University of Regensburg,Germany,de,2012,0.0,0.0,7.2,10.3,29.5,13.8,Europe,10.78,397
+University of Rhode Island,United States,us,2012,0.0,0.0,20.5,8.7,20.6,16.6,North America,11.62,346
+University of Roma - Tor Vergata,Italy,it,2012,0.0,0.0,0.0,11.9,34.0,17.4,Europe,10.92,386
+University of Tasmania,Australia,au,2012,0.0,0.0,10.2,13.3,26.9,19.8,Oceania,12.06,326
+University of Tehran,Iran,ir,2012,13.3,0.0,0.0,0.0,38.7,17.2,Asia,10.79,394
+University of the Basque Country,Spain,es,2012,0.0,0.0,7.2,8.8,33.0,11.3,Europe,10.93,384
+University of the Witwatersrand,South Africa,za,2012,19.6,0.0,0.0,14.5,30.7,15.8,Africa,12.58,315
+University of Turku,Finland,fi,2012,0.0,0.0,12.5,7.2,32.0,15.2,Europe,11.86,334
+University of Twente,Netherlands,nl,2012,0.0,0.0,10.2,7.1,31.1,18.2,Europe,11.5,350
+University of Ulm,Germany,de,2012,0.0,0.0,7.2,9.4,31.1,14.4,Europe,10.98,379
+University of Valencia,Spain,es,2012,0.0,0.0,7.2,11.0,40.3,12.9,Europe,12.99,301
+University of Vermont,United States,us,2012,14.3,0.0,14.5,5.8,26.5,14.3,North America,12.22,322
+University of Victoria,Canada,ca,2012,0.0,0.0,14.5,9.9,30.3,17.9,North America,12.73,309
+University of Warsaw,Poland,pl,2012,16.3,0.0,0.0,8.5,35.6,16.6,Europe,12.11,325
+University of Wollongong,Australia,au,2012,0.0,0.0,10.2,9.3,27.8,18.6,Oceania,11.32,358
+Wake Forest University,United States,us,2012,0.0,0.0,12.5,8.2,31.4,13.1,North America,11.73,341
+Waseda University,Japan,jp,2012,0.0,0.0,12.2,9.5,28.0,10.2,Asia,10.96,381
+Wayne State University,United States,us,2012,0.0,0.0,7.2,12.3,38.2,13.5,North America,12.89,307
+Xian Jiao Tong University,China,cn,2012,0.0,0.0,0.0,6.0,41.6,14.8,Asia,11.0,377
+Auburn University,United States,us,2012,0.0,0.0,7.2,6.3,28.4,12.0,North America,9.58,464
+Beihang University,China,cn,2012,0.0,0.0,7.2,3.4,33.7,13.0,Asia,10.16,429
+Beijing Normal University,China,cn,2012,0.0,0.0,0.0,6.7,34.0,12.7,Asia,9.41,470
+Boston College,United States,us,2012,0.0,0.0,7.2,13.2,23.5,14.1,North America,10.19,428
+Cairo University,Egypt,eg,2012,20.3,0.0,0.0,2.4,28.5,13.8,Africa,9.59,463
+Carleton University,Canada,ca,2012,0.0,0.0,14.5,2.1,26.7,15.0,North America,10.16,429
+Catholic University of Chile,Chile,cl,2012,0.0,0.0,7.2,9.7,28.4,13.3,South America,10.39,415
+Catholic University of the Sacred Heart,Italy,it,2012,0.0,0.0,7.2,5.0,29.3,15.8,Europe,9.88,448
+Central South University,China,cn,2012,0.0,0.0,0.0,0.0,39.7,12.4,Asia,9.18,483
+Chiba University,Japan,jp,2012,0.0,0.0,0.0,9.8,29.1,13.7,Asia,9.15,485
+China Medical University,China-Taiwan,tw,2012,0.0,0.0,7.2,1.5,30.4,19.5,Asia,9.77,453
+Curtin University of Technology,Australia,au,2012,0.0,0.0,0.0,9.9,31.9,17.3,Oceania,10.09,433
+Dalian University of Technology,China,cn,2012,0.0,0.0,0.0,3.5,38.5,14.9,Asia,9.89,447
+Ecole National Superieure Mines - Paris,France,fr,2012,14.3,25.7,0.0,3.4,9.1,12.6,Europe,10.33,417
+Federal University of Rio Grande do Sul,Brazil,br,2012,0.0,0.0,0.0,4.8,38.1,16.6,South America,10.24,422
+Harbin Institute of Technology,China,cn,2012,0.0,0.0,0.0,0.0,43.5,12.5,Asia,9.95,443
+Istanbul University,Turkey,tr,2012,14.3,0.0,0.0,3.0,32.8,14.9,Europe,10.08,435
+Kent State University,United States,us,2012,0.0,0.0,10.2,13.6,21.8,13.5,North America,10.47,412
+Kyung Hee University,South Korea,kr,2012,0.0,0.0,0.0,2.1,39.1,19.7,Asia,10.21,425
+Kyungpook National University,South Korea,kr,2012,0.0,0.0,0.0,4.3,34.3,15.5,Asia,9.27,477
+La Trobe University,Australia,au,2012,0.0,0.0,7.2,4.0,27.2,16.7,Oceania,9.35,474
+Lanzhou University,China,cn,2012,0.0,0.0,0.0,5.7,34.9,16.1,Asia,9.73,455
+Lehigh University,United States,us,2012,0.0,0.0,12.4,10.1,19.7,16.4,North America,10.08,435
+London School of Hygiene and Tropical Medicine,United Kingdom,gb,2012,7.7,0.0,0.0,4.8,30.5,18.6,Europe,9.69,459
+Massey University,New Zealand,nz,2012,0.0,0.0,10.2,4.3,26.8,14.9,Oceania,9.75,454
+Medical College of Wisconsin,United States,us,2012,0.0,0.0,7.2,7.8,27.8,11.7,North America,9.73,455
+Medical University of Graz,Austria,at,2012,0.0,9.7,7.2,3.7,22.8,20.2,Europe,10.7,402
+Medical University of Innsbruck,Austria,at,2012,0.0,0.0,12.5,5.6,23.9,21.6,Europe,10.56,408
+Montana State University - Bozeman,United States,us,2012,0.0,0.0,7.2,12.3,19.8,15.4,North America,9.4,471
+Nagasaki University,Japan,jp,2012,12.1,0.0,10.2,2.8,22.6,10.4,Asia,9.37,472
+Nankai University,China,cn,2012,0.0,0.0,0.0,8.5,35.0,12.5,Asia,9.95,443
+Nara Institute of Science and Technology,Japan,jp,2012,0.0,0.0,12.5,13.9,14.6,10.2,Asia,9.22,479
+National Central University,China-Taiwan,tw,2012,0.0,0.0,0.0,6.4,30.2,16.7,Asia,8.99,494
+National Sun Yat-Sen University,China-Taiwan,tw,2012,0.0,0.0,7.2,2.4,27.6,17.8,Asia,9.22,479
+National Yang Ming University,China-Taiwan,tw,2012,0.0,0.0,0.0,7.9,32.0,22.9,Asia,10.27,421
+Niigata University,Japan,jp,2012,0.0,0.0,12.5,5.4,24.5,11.2,Asia,9.6,462
+Peking Union Medical College,China,cn,2012,0.0,0.0,0.0,8.9,28.9,15.1,Asia,9.07,490
+Polytechnic University of Turin,Italy,it,2012,0.0,0.0,14.5,0.0,26.6,18.7,Europe,10.09,433
+Pusan National University,South Korea,kr,2012,0.0,0.0,0.0,6.1,34.2,14.5,Asia,9.51,466
+Saint Petersburg State University,Russia,ru,2012,28.2,0.0,0.0,4.5,27.3,14.7,Europe,10.65,405
+South China University of Technology,China,cn,2012,0.0,0.0,0.0,5.1,34.7,12.5,Asia,9.21,482
+Southeast University,China,cn,2012,0.0,0.0,0.0,6.0,36.6,12.7,Asia,9.79,451
+Southern Methodist University,United States,us,2012,12.1,0.0,7.2,6.4,18.4,13.4,North America,8.95,498
+Swansea Univ,United Kingdom,gb,2012,0.0,0.0,7.2,5.4,25.0,14.9,Europe,9.01,493
+Technical University of Braunschweig,Germany,de,2012,13.3,0.0,7.2,8.2,22.1,11.4,Europe,9.97,442
+Technical University of Lisbon,Portugal,pt,2012,0.0,0.0,0.0,6.0,32.4,14.2,Portugal,9.1,487
+Texas Tech University,United States,us,2012,0.0,0.0,10.2,4.6,30.0,13.6,North America,10.32,418
+The Open University,United Kingdom,gb,2012,0.0,0.0,12.5,10.5,22.1,11.9,Europe,10.21,425
+The University of Texas at San Antonio,United States,us,2012,0.0,0.0,7.2,9.1,22.3,13.7,North America,9.09,488
+The University of Tokushima,Japan,jp,2012,0.0,0.0,10.2,10.2,21.5,14.4,Asia,9.82,450
+Tianjin University,China,cn,2012,0.0,0.0,0.0,3.7,34.9,12.7,Asia,8.99,494
+Tilburg University,Netherlands,nl,2012,0.0,0.0,0.0,0.0,27.4,19.0,Europe,7.38,500
+Tongji University,China,cn,2012,0.0,0.0,0.0,3.7,36.3,11.8,Asia,9.18,483
+University of Arkansas at Fayetteville,United States,us,2012,0.0,0.0,10.2,10.4,24.0,12.9,North America,10.21,425
+University of Bari,Italy,it,2012,0.0,0.0,0.0,8.5,29.9,14.0,Europe,9.08,489
+University of Bayreuth,Germany,de,2012,0.0,0.0,7.2,14.4,23.4,12.3,Europe,10.23,424
+University of Belgrade,Serbia,rs,2012,0.0,0.0,0.0,1.5,39.2,16.9,Europe,9.83,449
+University of Bielefeld,Germany,de,2012,0.0,0.0,13.6,9.1,24.3,12.7,Europe,10.67,403
+University of Bremen,Germany,de,2012,0.0,0.0,0.0,14.8,29.8,14.4,Europe,10.36,416
+University of Canterbury,New Zealand,nz,2012,0.0,0.0,7.2,7.9,25.9,18.6,Oceania,10.06,439
+University of Chile,Chile,cl,2012,7.7,0.0,0.0,8.0,31.7,14.3,South America,10.14,431
+University of Duisburg-Essen,Germany,de,2012,0.0,0.0,7.2,8.9,29.4,13.6,Europe,10.46,413
+University of Eastern Finland,Finland,fi,2012,0.0,0.0,7.2,7.2,29.1,13.3,Europe,10.03,441
+University of Essex,United Kingdom,gb,2012,20.3,0.0,7.2,1.5,20.5,18.6,Europe,9.73,455
+University of Ferrara,Italy,it,2012,0.0,0.0,10.2,8.4,22.9,18.1,Europe,10.11,432
+University of Granada,Spain,es,2012,0.0,0.0,0.0,8.5,39.2,12.0,Europe,10.74,400
+University of Graz,Austria,at,2012,7.7,9.7,0.0,8.5,20.0,16.4,Europe,10.05,440
+University of Hannover,Germany,de,2012,0.0,0.0,7.2,10.5,25.1,12.2,Europe,9.78,452
+University of Jena,Germany,de,2012,0.0,0.0,0.0,10.5,34.1,15.4,Europe,10.46,413
+University of Jyvaskyla,Finland,fi,2012,0.0,0.0,7.2,8.1,24.2,11.5,Europe,9.05,492
+University of KwaZulu-Natal,South Africa,za,2012,0.0,0.0,7.2,6.4,29.3,13.3,Africa,9.91,446
+University of Lille 1,France,fr,2012,0.0,0.0,7.2,10.1,22.9,9.5,Europe,8.99,494
+University of Lisbon,Portugal,pt,2012,0.0,8.4,0.0,9.6,28.1,13.3,Portugal,10.55,410
+University of Ljubljana,Slovenia,si,2012,0.0,0.0,0.0,5.6,35.3,13.0,Europe,9.48,468
+University of Louisville,United States,us,2012,0.0,0.0,0.0,10.6,29.3,10.9,North America,9.07,490
+University of Malaya,Malaysia,my,2012,0.0,0.0,0.0,3.4,38.6,16.7,Asia,10.07,438
+University of Milan - Bicocca,Italy,it,2012,0.0,0.0,0.0,8.6,29.3,18.4,Europe,9.42,469
+University of Nice Sophia Antipolis,France,fr,2012,0.0,0.0,7.2,13.0,25.5,11.0,Europe,10.24,422
+University of Palermo,Italy,it,2012,0.0,0.0,12.5,6.5,27.2,13.0,Europe,10.54,411
+University of Parma,Italy,it,2012,0.0,0.0,7.2,5.3,25.6,15.2,Europe,9.14,486
+University of Perugia,Italy,it,2012,0.0,0.0,7.2,10.2,28.1,16.2,Europe,10.72,401
+University of Pompeu Fabra,Spain,es,2012,0.0,0.0,0.0,15.6,24.7,25.5,Europe,10.61,406
+University of Quebec,Canada,ca,2012,0.0,0.0,0.0,10.2,33.8,15.2,North America,10.32,418
+University of Rennes 1,France,fr,2012,0.0,0.0,7.2,12.4,27.8,10.8,Europe,10.56,408
+University of Sherbrooke,Canada,ca,2012,0.0,0.0,7.2,11.3,24.3,11.6,North America,9.72,458
+University of Surrey,United Kingdom,gb,2012,0.0,0.0,7.2,6.2,26.1,16.7,Europe,9.57,465
+University of Szeged,Hungary,hu,2012,0.0,13.7,7.2,4.8,21.8,11.7,Europe,10.67,403
+University of Technology,Australia,au,2012,0.0,0.0,14.5,2.4,23.5,15.7,Oceania,9.65,460
+University of Tromso,Norway,no,2012,0.0,0.0,10.2,7.4,24.5,15.0,Europe,9.92,445
+University of Vigo,Spain,es,2012,0.0,0.0,7.2,5.8,25.3,13.3,Europe,8.99,494
+University of Wyoming,United States,us,2012,0.0,0.0,7.2,14.3,22.4,15.1,North America,10.29,420
+University of Zagreb,Croatia,hr,2012,0.0,0.0,0.0,3.4,35.1,15.2,Europe,9.22,479
+University of Zaragoza,Spain,es,2012,0.0,0.0,5.1,1.5,33.9,11.9,Europe,9.29,476
+Utah State University,United States,us,2012,0.0,0.0,7.2,9.7,24.2,14.3,North America,9.65,460
+Victoria University of Wellington,New Zealand,nz,2012,12.1,0.0,0.0,7.5,24.6,16.9,Oceania,9.32,475
+Vienna University of Technology,Austria,at,2012,0.0,0.0,0.0,9.8,27.6,20.2,Europe,9.5,467
+Vrije University Brussel,Belgium,be,2012,14.3,0.0,0.0,7.4,27.5,21.7,Europe,10.58,407
+Wuhan University,China,cn,2012,0.0,0.0,0.0,2.6,37.0,10.1,Asia,8.93,499
+Xiamen University,China,cn,2012,0.0,0.0,1.0,8.9,34.4,12.2,Asia,10.08,435
+York University,Canada,ca,2012,0.0,0.0,0.0,11.1,30.0,11.5,North America,9.37,472
